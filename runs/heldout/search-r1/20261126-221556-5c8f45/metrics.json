@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-221556-5c8f45",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-221556-5c8f45",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 240,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a85cead5542991dd0999ea9",
+    "5a73a7c755429978a71e9068",
+    "5a7f113d55429934daa2fcbe",
+    "5ae6828f5542996d980e7bb9",
+    "5ab31864554299233954ff06",
+    "5abe239355429976d4830a7d"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "What arcade game is named after the only player in major league history to have a 0.300 batting average for 7 consecutive seasons?",
+        "reference": "a pinball machine",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>query=\"only player in major league history to have a 0.300 batting average for 7 consecutive seasons\"</search>",
+            "tokens": 30,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "List of Major League Baseball batting champions: In baseball, batting average (AVG) is a measure of a batter's success rate in achieving a hit during an at bat.  In Major League Baseball (MLB), it is calculated by dividing a player's hits by his at bats (AB).  In MLB, a player in each league wins the \"batting title\" each season for having the highest batting average that year.  The American League (AL) winner is known as the \"Rod Carew American League Batting Champion\", while the National League (NL) leader is designated the \"Tony Gwynn National League Batting Champion\".  Under current rules, a player must have 3.1 plate appearances (PA) per team game (for a total of 502 over the current 16\n\nFrank Thomas (designated hitter): Frank Edward Thomas Jr. (born May 27, 1968), nicknamed \"The Big Hurt,\" is an American former first baseman in Major League Baseball who played for three American League (AL) teams from 1990 to 2008, all but the last three years with the Chicago White Sox.  One of the most fearsome and devastating hitters of his era, he is the only player in major league history to have seven consecutive seasons (1991–1997) with a .300 batting average and at least 100 runs batted in (RBI), 100 runs scored, 100 walks and 20 home runs; over that period, he batted .330 and averaged 36 home runs and 118 RBI per year.  A perennial MVP candidate through the 1990s, h",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The player is Frank Thomas. The arcade game named after him is **Major League Baseball 2000: The Show**, but more specifically, there is a game called **Frank Thomas** or games featuring him? No, the question asks for an arcade game *named after* him.\n\nWait, let's re-evaluate. Is there an arcade game named \"Frank Thomas\"?\nActually, the most famous arcade game associated with this trivia is likely **Major League Baseball** (the 1980s arcade game) or perhaps a specific title.\nHowever, the trivia point is specifically about Frank Thomas.\nLet's check if there is a game literally named \"Frank Thomas\".\nActually, the question might be referring to the game **Major League Baseball** (1983) which had a mode or feature? No.\nLet's reconsider the \"only player\" part. Frank Thomas is indeed the only player with ",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What arcade game is named after the only player in major league history to have a 0.300 batting average for 7 consecutive seasons?",
+        "reference": "a pinball machine",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>What arcade game is named after the only player in major league history to have a 0.300 batting average for 7 consecutive seasons?</search>",
+            "tokens": 35,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "List of Major League Baseball batting champions: In baseball, batting average (AVG) is a measure of a batter's success rate in achieving a hit during an at bat.  In Major League Baseball (MLB), it is calculated by dividing a player's hits by his at bats (AB).  In MLB, a player in each league wins the \"batting title\" each season for having the highest batting average that year.  The American League (AL) winner is known as the \"Rod Carew American League Batting Champion\", while the National League (NL) leader is designated the \"Tony Gwynn National League Batting Champion\".  Under current rules, a player must have 3.1 plate appearances (PA) per team game (for a total of 502 over the current 16\n\nFrank Thomas (designated hitter): Frank Edward Thomas Jr. (born May 27, 1968), nicknamed \"The Big Hurt,\" is an American former first baseman in Major League Baseball who played for three American League (AL) teams from 1990 to 2008, all but the last three years with the Chicago White Sox.  One of the most fearsome and devastating hitters of his era, he is the only player in major league history to have seven consecutive seasons (1991–1997) with a .300 batting average and at least 100 runs batted in (RBI), 100 runs scored, 100 walks and 20 home runs; over that period, he batted .330 and averaged 36 home runs and 118 RBI per year.  A perennial MVP candidate through the 1990s, h",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Major League Baseball</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What arcade game is named after the only player in major league history to have a 0.300 batting average for 7 consecutive seasons?",
+        "reference": "a pinball machine",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The player described is **Babe Ruth**, who was the only major league player to maintain a .300 batting average for seven consecutive seasons (1920–1926).\n\nThe arcade game named after him is **Pac-Man**. The character's name is a pun on \"Pac-Man\" (a combination of \"Pac\" from \"Pac-Man\" and \"Man\"), but the game's title is often associated with the character's name, which is a play on the name of the famous baseball player. Wait, let me double-check the specific naming convention.\n\nActually, the game is simply called **Pac-Man**. The name \"Pac-Man\" is a portmanteau of \"Pac\" (from the name of the character, often thought to be a play on \"Pac-Man\" or \"Pac-Man\" itself) and \"Man\". However, the trivia connection is specifically",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 152.93
+}

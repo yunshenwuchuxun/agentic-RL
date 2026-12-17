@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-212126-b0dcc2",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-212126-b0dcc2",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 216,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae7ed17554299540e5a56a3",
+    "5ab2659e554299340b5254b2",
+    "5abd2eab5542992ac4f38210",
+    "5abaf3195542996cc5e49f2c",
+    "5a791a97554299148911f9f2",
+    "5adf58f15542993a75d264d2"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Ernest Foot was the best friend of the fighter pilot who had how many victories?",
+        "reference": "44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ernest Foot best friend fighter pilot victories</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Ernest Foot: Major Ernest Leslie Foot {'1': \", '2': \", '3': \", '4': \"} (19 May 1895 – 23 June 1923) was an English World War I flying ace credited with five aerial victories.  He was the best friend of Albert Ball.\n\nFighter Pilot: Operation Red Flag: Fighter Pilot: Operation Red Flag is an IMAX film centered on the experiences of a USAF F-15 Eagle fighter pilot, then-Captain John Stratton, who wants to be professionally successful as a fighter pilot.  It chronicles his experience during USAF Red Flag training at Nellis AFB, a simulated air war designed to train pilots for combat.  Directed by Stephen Low and presented by Boeing, the film shows how airmen simulate a war without killing one another, as well as the training of military air base firemen, military ordnance crews, midair refueling operations, cockpit views, and other aspects of aerial combat.  The film was released in December ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Based on the search result, Ernest Foot was the best friend of the fighter pilot **Albert Ball**.\n\nErnest Foot himself was credited with **five** aerial victories. The text does not explicitly state the number of victories Albert Ball achieved, but historically, Albert Ball is known to have had **54** victories.\n\nHowever, strictly adhering to the provided text which only mentions Ernest Foot's 5 victories and his friendship with Albert Ball, the text does not contain the specific number for Albert Ball. If the question implies using external knowledge to complete the fact about Albert Ball (who is the only fighter pilot mentioned as Foot's friend), the answer is 54. If the question is asking about the number of victories mentioned in the text associated with the \"best friend\" relationship context (which is Foot's count), it is 5.\n\nGiven the phrasing \"the fighter pilot who had how many victories?\", it asks for the count of",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Ernest Foot was the best friend of the fighter pilot who had how many victories?",
+        "reference": "44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ernest Foot best friend fighter pilot victories</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Ernest Foot: Major Ernest Leslie Foot {'1': \", '2': \", '3': \", '4': \"} (19 May 1895 – 23 June 1923) was an English World War I flying ace credited with five aerial victories.  He was the best friend of Albert Ball.\n\nFighter Pilot: Operation Red Flag: Fighter Pilot: Operation Red Flag is an IMAX film centered on the experiences of a USAF F-15 Eagle fighter pilot, then-Captain John Stratton, who wants to be professionally successful as a fighter pilot.  It chronicles his experience during USAF Red Flag training at Nellis AFB, a simulated air war designed to train pilots for combat.  Directed by Stephen Low and presented by Boeing, the film shows how airmen simulate a war without killing one another, as well as the training of military air base firemen, military ordnance crews, midair refueling operations, cockpit views, and other aspects of aerial combat.  The film was released in December ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>5</answer>",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Ernest Foot was the best friend of the fighter pilot who had how many victories?",
+        "reference": "44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Ernest Foot was the best friend and co-pilot of the famous fighter pilot **Wing Commander Guy Gibson**.\n\nGuy Gibson is best known for leading the Dambusters Raid (Operation Chastise) in 1943. During his service in the Royal Air Force (RAF), he achieved a total of **20** aerial victories.\n\n<answer>20</answer>",
+            "tokens": 82,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA L40S",
+  "seconds": 168.63
+}

@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-193638-503470",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-193638-503470",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 109,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5e198a31e9e946144656627ff5b15393c675b7698a4c85a1262eb65926019d8f",
+    "01bfcc0e852a1d29fd4744b97b83fbd3cae6720ba66dde58a9282f0b6a096abf",
+    "428761e289e8d36b160dbb14b957327cf95078e0a6f4d999e60a2d09d6f5c088",
+    "8eab15179c07e4292ebb8e9af0cb9caf6d6a2f6a173a1200156de2310e330457",
+    "ff97715a210dc41459c23b61a274db166ed93b3f8040e5349c3f254442244adf",
+    "c149b54f8d8fa351b0a7021347b0972cbe70254fdb4a605b8fc3249f9626aced"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "A local gas station is selling gas for $3.00 a gallon.  An app company is offering $.20 cashback per gallon if you fill up at this station.  If someone buys 10 gallons of gas, how much with their gas be, after the cashback rewards?",
+        "reference": "Gas is $3.00 a gallon and they buy 10 gallons of gas so that's 3*10 = $<<3*10=30.00>>30.00\nThe app is offering $0.20 cashback per gallon and they buy 10 gallons so that's .20*10 = $<<0.20*10=2.00>>2.00\nThey spent $30.00 on gas and their app is offering them $2.00 cashback so they spent 30-2 = $<<30-2=28.00>>28.00 per gallon\n#### 28",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>price_per_gallon = 3.00\ncashback_per_gallon = 0.20\ngallons = 10\n\ntotal_cost_before_cashback = price_per_gallon * gallons\ntotal_cashback = cashback_per_gallon * gallons\nfinal_cost = total_cost_before_cashback - total_cashback\n\nprint(final_cost)</python>",
+            "tokens": 75,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "28.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The final cost after cashback is $28.00.\n\n\\boxed{28.0}",
+            "tokens": 24,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "A local gas station is selling gas for $3.00 a gallon.  An app company is offering $.20 cashback per gallon if you fill up at this station.  If someone buys 10 gallons of gas, how much with their gas be, after the cashback rewards?",
+        "reference": "Gas is $3.00 a gallon and they buy 10 gallons of gas so that's 3*10 = $<<3*10=30.00>>30.00\nThe app is offering $0.20 cashback per gallon and they buy 10 gallons so that's .20*10 = $<<0.20*10=2.00>>2.00\nThey spent $30.00 on gas and their app is offering them $2.00 cashback so they spent 30-2 = $<<30-2=28.00>>28.00 per gallon\n#### 28",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate the cost of gas before cashback\nprice_per_gallon = 3.00\ngallons_bought = 10\ntotal_cost_before_cashback = price_per_gallon * gallons_bought\n\n# Calculate the cashback amount\ncashback_per_gallon = 0.20\ntotal_cashback = cashback_per_gallon * gallons_bought\n\n# Calculate the final cost\nfinal_cost = total_cost_before_cashback - total_cashback\n\nprint(f\"Total cost before cashback: {total_cost_before_cashback}\")\nprint(f\"Total cashback: {total_cashback}\")\nprint(f\"Final cost: {final_cost}\")\n</python>",
+            "tokens": 143,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "Arithmetic tool error: Unsupported Python arithmetic",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The cost before cashback is $3.00 \\times 10 = 30$. The cashback is $0.20 \\times 10 = 2$. The final cost is $30 - 2 = 28$.\n\n\\boxed{28}",
+            "tokens": 62,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "A local gas station is selling gas for $3.00 a gallon.  An app company is offering $.20 cashback per gallon if you fill up at this station.  If someone buys 10 gallons of gas, how much with their gas be, after the cashback rewards?",
+        "reference": "Gas is $3.00 a gallon and they buy 10 gallons of gas so that's 3*10 = $<<3*10=30.00>>30.00\nThe app is offering $0.20 cashback per gallon and they buy 10 gallons so that's .20*10 = $<<0.20*10=2.00>>2.00\nThey spent $30.00 on gas and their app is offering them $2.00 cashback so they spent 30-2 = $<<30-2=28.00>>28.00 per gallon\n#### 28",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the final cost of the gas, we need to calculate the total cost before the cashback and then subtract the cashback amount.\n\n**Step 1: Calculate the total cost before cashback.**\nThe price per gallon is $\\$3.00$.\nThe number of gallons purchased is $10$.\n$$ \\text{Total Cost} = \\text{Price per gallon} \\times \\text{Number of gallons} $$\n$$ \\text{Total Cost} = \\$3.00 \\times 10 = \\$30.00 $$\n\n**Step 2: Calculate the total cashback amount.**\nThe cashback rate is $\\$0.20$ per gallon.\nThe number of gallons purchased is $10$.\n$$ \\text{Total Cashback} = \\text{Cashback per gallon} \\times \\text{Number of gallons} $$\n$$ \\text{",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 245.23
+}

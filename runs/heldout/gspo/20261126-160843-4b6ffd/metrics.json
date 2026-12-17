@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261126-160843-4b6ffd",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261126-160843-4b6ffd",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 34,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "b4f3ad0e24f221d083ec0a2152090ffc3bd9714bd080a1bbac465162d4e5f6e8",
+    "a27c00492da7960bf4ff718ba6c9c25bfd67127df2cac096ce03ad50de44c2b1",
+    "e861738e0c5013ff1ccce47d6b4858cc47e994db2ddf49eabc832a823562e562",
+    "bfa26e430b44d5e644c4dcf9223d88ef17bbc9928fa5be31c2321d184786a1da",
+    "917565ed017a384e2cbbb8ad1206a47105bb37837f70d572eecc6a88335f7d03",
+    "abc4bc90358d1be1f98e123d11516dfd785dcdae0a91b01c83f9da924181666c",
+    "80049d4dd366051c10907157ba009f9d72e7371edc9acf571937a84637d82b6e",
+    "30384332aecb8a01dc93c256982910b4fb3e755c04f177bbe6747535ebd5bc97"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raymond's jewels. If Raymond has 40 jewels, how many jewels does Siobhan have?",
+        "reference": "Half of Raymond's jewels is 40/2 = <<40/2=20>>20\nSince Aaron has 5 more jewels than half of Raymond's jewels, he has 20+5 = <<5+20=25>>25 jewels.\nIf Siobhan has 2 fewer jewels than Aaron, he has 25-2 = 23 jewels.\n#### 23",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Find the number of jewels Raymond has:**\n    The problem states that Raymond has 40 jewels.\n    $$R = 40$$\n\n2.  **Find the number of jewels Aaron has:**\n    Aaron has 5 more jewels than half of Raymond's jewels.\n    First, calculate half of Raymond's jewels:\n    $$ \\frac{40}{2} = 20 $$\n    Then, add 5 to this amount:\n    $$ A = 20 + 5 = 25 $$\n    So, Aaron has 25 jewels.\n\n3.  **Find the number of jewels Siobhan has:**\n    Siobhan has 2 fewer jewels than Aaron.\n    $$ S = A - 2 $$\n    $$ S = 25 - 2 = 23 $$\n\nSo, Siobhan has 23 jewels.\n\n\\boxed{23}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 points.  In the second 20 minutes, he scores 25% more points.  How many total points did he score?",
+        "reference": "He scored 4*.25=<<4*.25=1>>1 point more in the second 20 minutes\nSo he scored 4+1=<<4+1=5>>5 points in the second 20 minutes\nSo in total, he scored 4+5=<<4+5=9>>9 points in the 40 minutes\n#### 9",
+        "answer": "To find the total points Mike scored, let's break down the scoring in each time interval:\n\n1.  **First 20 minutes:**\n    Mike scores 4 points.\n\n2.  **Second 20 minutes:**\n    He scores 25% more points than in the first interval.\n    First, calculate 25% of the points scored in the first interval:\n    $25\\% \\text{ of } 4 = 0.25 \\times 4 = 1$.\n    Now, add this increase to the original amount:\n    $4 + 1 = 5$ points.\n\n3.  **Total points:**\n    Add the points from both intervals:\n    $4 \\text{ (first interval)} + 5 \\text{ (second interval)} = 9$.\n\n\\boxed{9}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00.  How much does he spend on yogurt over 30 days?",
+        "reference": "He eats 2 yogurts a day so over 30 days he will need 2*30 = <<2*30=60>>60 yogurts\nThe yogurt is sold as 4 units for $5.00 and he needs 60 yogurts so that’s 60/4 = <<60/4=15>>15 4-packs\nEach 4-pack is $5.00 and he needs 15 4-packs so he will spend $5*15 = $<<5*15=75.00>>75.00 on yogurt\n#### 75",
+        "answer": "To find the total cost Terry spends on yogurt over 30 days, we can follow these steps:\n\n1.  **Calculate the cost per yogurt:**\n    The sale price is 4 yogurts for $5.00.\n    Cost per yogurt = $5.00 / 4 = $1.25.\n\n2.  **Calculate the total number of yogurts needed:**\n    Terry eats 2 yogurts a day for 30 days.\n    Total yogurts = 2 yogurts/day * 30 days = 60 yogurts.\n\n3.  **Calculate the total cost:**\n    Total cost = Total yogurts * Cost per yogurt\n    Total cost = 60 * $1.25 = $75.00.\n\nAlternatively, we can calculate how many packs he buys:\n- He needs 60 yogurts.\n- Each pack contains 4 yogurts.\n- Number of packs = 60 / 4 = 15 packs.\n- Cost per pack is $5.00.\n- Total cost = 15 packs * $5.00/pack = $75.00.\n\nThe numerical answer is 75.\n\n\\boxed{75}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Siobhan has 2 fewer jewels than Aaron. Aaron has 5 more jewels than half of Raymond's jewels. If Raymond has 40 jewels, how many jewels does Siobhan have?",
+        "reference": "Half of Raymond's jewels is 40/2 = <<40/2=20>>20\nSince Aaron has 5 more jewels than half of Raymond's jewels, he has 20+5 = <<5+20=25>>25 jewels.\nIf Siobhan has 2 fewer jewels than Aaron, he has 25-2 = 23 jewels.\n#### 23",
+        "answer": "Let's break down the information given:\n\n1.  **Raymond's jewels**: We are told Raymond has 40 jewels.\n    $$R = 40$$\n\n2.  **Aaron's jewels**: Aaron has 5 more jewels than half of Raymond's jewels.\n    First, find half of Raymond's jewels:\n    $$\\frac{R}{2} = \\frac{40}{2} = 20$$\n    Then, add 5 to this amount:\n    $$A = 20 + 5 = 25$$\n    So, Aaron has 25 jewels.\n\n3.  **Siobhan's jewels**: Siobhan has 2 fewer jewels than Aaron.\n    $$S = A - 2$$\n    Substitute Aaron's amount:\n    $$S = 25 - 2 = 23$$\n\nSo, Siobhan has 23 jewels.\n\n\\boxed{23}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 points.  In the second 20 minutes, he scores 25% more points.  How many total points did he score?",
+        "reference": "He scored 4*.25=<<4*.25=1>>1 point more in the second 20 minutes\nSo he scored 4+1=<<4+1=5>>5 points in the second 20 minutes\nSo in total, he scored 4+5=<<4+5=9>>9 points in the 40 minutes\n#### 9",
+        "answer": "To find the total points Mike scored, let's break down the scoring in each time interval:\n\n1.  **First 20 minutes:**\n    Mike scores **4** points.\n\n2.  **Second 20 minutes:**\n    He scores 25% more points than in the first interval.\n    First, calculate 25% of the points scored in the first interval:\n    $25\\% \\text{ of } 4 = 0.25 \\times 4 = 1$ point.\n    \n    Now, add this increase to the original amount to get the points for the second interval:\n    $4 + 1 = 5$ points.\n\n3.  **Total points:**\n    Add the points from both intervals:\n    $4 \\text{ (first interval)} + 5 \\text{ (second interval)} = 9$ points.\n\n\\boxed{9}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Terry eats 2 yogurts a day.  They are currently on sale at 4 yogurts for $5.00.  How much does he spend on yogurt over 30 days?",
+        "reference": "He eats 2 yogurts a day so over 30 days he will need 2*30 = <<2*30=60>>60 yogurts\nThe yogurt is sold as 4 units for $5.00 and he needs 60 yogurts so that’s 60/4 = <<60/4=15>>15 4-packs\nEach 4-pack is $5.00 and he needs 15 4-packs so he will spend $5*15 = $<<5*15=75.00>>75.00 on yogurt\n#### 75",
+        "answer": "To find the total cost Terry spends on yogurt over 30 days, we can follow these steps:\n\n1.  **Calculate the cost per single yogurt:**\n    The sale price is 4 yogurts for $5.00.\n    Cost per yogurt = $\\frac{5.00}{4} = 1.25$ dollars.\n\n2.  **Calculate the total number of yogurts Terry eats in 30 days:**\n    Terry eats 2 yogurts per day.\n    Total yogurts = $2 \\text{ yogurts/day} \\times 30 \\text{ days} = 60$ yogurts.\n\n3.  **Calculate the total cost:**\n    Total cost = Total yogurts $\\times$ Cost per yogurt\n    Total cost = $60 \\times 1.25 = 75.00$ dollars.\n\nAlternatively, we can calculate how many sets of 4 yogurts he buys:\n- Total yogurts needed: 60\n- Yogurts per set: 4\n- Number of sets: $60 / 4 = 15$ sets\n- Cost per set: $5.00\n- Total cost: $15 \\times 5.00 = 75.00$\n\nThe numerical answer is 75.\n\n\\boxed{75}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10G",
+  "seconds": 342.09
+}

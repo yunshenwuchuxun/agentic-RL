@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261126-132631-f36174",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261126-132631-f36174",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 10,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "e526372b2e960c6d1575e76cca4759a9c393a66949d1fd1a727a3ff239b13f03",
+    "cd592c76560429690583f9a79b8a7c0c6ea234b4053d964b41323a6eb2dac2cf",
+    "4451889603253c7c1ec40de0f19ef03b7f718c15b9e130df18b15f07f5141b36",
+    "0f494281748adc026d7361db6898808fd97dfe58ffa65f7b91193bfa437474e9",
+    "8aba72e5533aaf2c7e62b0a22bcef10ca8b597ce2b045683dd4489528d1d0d3d",
+    "149e6bcf771ff89fc0cf3387830bf7add1d859fec98d9f07a9d284e3c8b5cfd4",
+    "3ee80dabaf97dbcfd78b5695fc00d3ba2e9e1f072ee837d2310c9aaef9d08257",
+    "43177c162ef15f623d9e71244f9a264b48153bbbf34d9af1912e797fb9a5b863"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "A new program had 60 downloads in the first month. The number of downloads in the second month was three times as many as the downloads in the first month, but then reduced by 30% in the third month. How many downloads did the program have total over the three months?",
+        "reference": "The number of downloads of the program in the second month increased to 3*60 = <<3*60=180>>180\nIn the first two months, the total number of downloads of the program was 180+60 = <<180+60=240>>240\nIn the third month, the number of downloads of the program reduced by 30/100*180 = <<30/100*180=54>>54\nThere were 180-54 = <<180-54=126>>126 downloads in the third month.\nIn the three months, the total number of downloads of the program was 126+240 = <<126+240=366>>366\n#### 366",
+        "answer": "Let's break down the problem step by step:\n\n1.  **First Month**: The number of downloads is given as **60**.\n2.  **Second Month**: The downloads are three times the first month.\n    $$60 \\times 3 = 180$$\n3.  **Third Month**: The downloads are reduced by 30% from the second month's amount.\n    *   First, calculate the reduction amount: $180 \\times 0.30 = 54$.\n    *   Next, subtract the reduction from the second month's total: $180 - 54 = 126$.\n    *   Alternatively, calculate 70% of 180: $180 \\times 0.70 = 126$.\n4.  **Total Downloads**: Sum the downloads from all three months.\n    $$60 \\text{ (Month 1)} + 180 \\text{ (Month 2)} + 126 \\text{ (Month 3)} = 366$$\n\n\\boxed{366}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Toula went to the bakery and bought various types of pastries. She bought 3 dozen donuts which cost $68 per dozen, 2 dozen mini cupcakes which cost $80 per dozen, and 6 dozen mini cheesecakes for $55 per dozen. How much was the total cost?",
+        "reference": "The total charge for the doughnuts was 3 x $68 = $<<3*68=204>>204.\nThe total charge for the mini cupcakes was 2 x $80 = $<<2*80=160>>160.\nThe total charge for the mini cheesecakes was 6 x $55 = $<<6*55=330>>330.\nTherefore the total amount Toula paid for the pastries was $204 + $160 + $330 = $<<204+160+330=694>>694.\n#### 694",
+        "answer": "To find the total cost, we calculate the cost for each type of pastry separately and then sum them up.\n\n1.  **Donuts**:\n    *   Quantity: 3 dozen\n    *   Price per dozen: $68\n    *   Cost: $3 \\times 68 = 204$\n\n2.  **Mini Cupcakes**:\n    *   Quantity: 2 dozen\n    *   Price per dozen: $80\n    *   Cost: $2 \\times 80 = 160$\n\n3.  **Mini Cheesecakes**:\n    *   Quantity: 6 dozen\n    *   Price per dozen: $55\n    *   Cost: $6 \\times 55 = 330$\n\n**Total Cost**:\n$$204 + 160 + 330 = 694$$\n\n\\boxed{694}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it will grow 7 lemons, which he can sell for $1.5 each. It costs $3 a year to water and feed the tree. How many years will it take before he starts earning money on the lemon tree?",
+        "reference": "He makes $10.5 selling lemons each year because 7 x 1.5 = <<7*1.5=10.5>>10.5\nHe earns $7.5 each year from the lemon tree because 10.5 - 3 = <<10.5-3=7.5>>7.5\nIt will take 12 years to earn enough to pay off the tree because 90 / 7.5 = <<90/7.5=12>>12\nHe will make money in year 13 because 12 + 1 = <<12+1=13>>13\n#### 13",
+        "answer": "To determine how many years it takes for Carlos to start earning money, we need to find the point where his total annual profit becomes positive.\n\n1.  **Calculate the annual revenue:**\n    The tree produces 7 lemons per year, and each lemon sells for $1.5.\n    $$ \\text{Revenue} = 7 \\times 1.5 = 10.5 \\text{ dollars} $$\n\n2.  **Calculate the annual cost:**\n    It costs $3 per year to water and feed the tree.\n    $$ \\text{Annual Cost} = 3 \\text{ dollars} $$\n\n3.  **Calculate the annual net profit (excluding the initial planting cost):**\n    $$ \\text{Net Profit per year} = \\text{Revenue} - \\text{Annual Cost} $$\n    $$ \\text{Net Profit per year} = 10.5 - 3 = 7.5 \\text{ dollars} $$\n\n4.  **Determine the break-even point:**\n    The initial cost to plant the tree is $90. Carlos starts earning money when the cumulative net profit equals or exceeds the initial cost.\n    $$ \\text{Years} = \\frac{\\text{Initial Cost}}{\\text{Net Profit per year}} $$\n    $$ \\text{Years} = \\frac{90}{7.5} $$\n\n    Let's perform the division:\n    $$ 90 \\div 7.5 = 900 \\div 75 $$\n    $$ 900 \\div 75 = 12 $$\n\n    So, after 12 years, he has earned exactly $90 in net profit, which covers the initial cost. In the 13th year, he will have a positive balance. However",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "A new program had 60 downloads in the first month. The number of downloads in the second month was three times as many as the downloads in the first month, but then reduced by 30% in the third month. How many downloads did the program have total over the three months?",
+        "reference": "The number of downloads of the program in the second month increased to 3*60 = <<3*60=180>>180\nIn the first two months, the total number of downloads of the program was 180+60 = <<180+60=240>>240\nIn the third month, the number of downloads of the program reduced by 30/100*180 = <<30/100*180=54>>54\nThere were 180-54 = <<180-54=126>>126 downloads in the third month.\nIn the three months, the total number of downloads of the program was 126+240 = <<126+240=366>>366\n#### 366",
+        "answer": "Let's break down the problem step by step:\n\n1.  **First Month:**\n    The number of downloads is given as 60.\n    $$D_1 = 60$$\n\n2.  **Second Month:**\n    The number of downloads is three times as many as the first month.\n    $$D_2 = 3 \\times D_1 = 3 \\times 60 = 180$$\n\n3.  **Third Month:**\n    The number of downloads is reduced by 30% compared to the second month.\n    First, calculate the reduction amount:\n    $$\\text{Reduction} = 30\\% \\text{ of } 180 = 0.30 \\times 180 = 54$$\n    Now, subtract the reduction from the second month's downloads to get the third month's downloads:\n    $$D_3 = 180 - 54 = 126$$\n    *(Alternatively, $D_3 = 180 \\times (1 - 0.30) = 180 \\times 0.70 = 126$)*\n\n4.  **Total Downloads:**\n    Sum the downloads from all three months:\n    $$\\text{Total} = D_1 + D_2 + D_3$$\n    $$\\text{Total} = 60 + 180 + 126$$\n    $$\\text{Total} = 240 + 126 = 366$$\n\n\\boxed{366}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Toula went to the bakery and bought various types of pastries. She bought 3 dozen donuts which cost $68 per dozen, 2 dozen mini cupcakes which cost $80 per dozen, and 6 dozen mini cheesecakes for $55 per dozen. How much was the total cost?",
+        "reference": "The total charge for the doughnuts was 3 x $68 = $<<3*68=204>>204.\nThe total charge for the mini cupcakes was 2 x $80 = $<<2*80=160>>160.\nThe total charge for the mini cheesecakes was 6 x $55 = $<<6*55=330>>330.\nTherefore the total amount Toula paid for the pastries was $204 + $160 + $330 = $<<204+160+330=694>>694.\n#### 694",
+        "answer": "To find the total cost, we need to calculate the cost for each type of pastry separately and then sum them up.\n\n1.  **Donuts:**\n    *   Quantity: 3 dozen\n    *   Price per dozen: $68\n    *   Cost: $3 \\times 68 = 204$\n\n2.  **Mini Cupcakes:**\n    *   Quantity: 2 dozen\n    *   Price per dozen: $80\n    *   Cost: $2 \\times 80 = 160$\n\n3.  **Mini Cheesecakes:**\n    *   Quantity: 6 dozen\n    *   Price per dozen: $55\n    *   Cost: $6 \\times 55 = 330$\n\n**Total Cost:**\n$$204 + 160 + 330 = 694$$\n\n\\boxed{694}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Carlos is planting a lemon tree. The tree will cost $90 to plant. Each year it will grow 7 lemons, which he can sell for $1.5 each. It costs $3 a year to water and feed the tree. How many years will it take before he starts earning money on the lemon tree?",
+        "reference": "He makes $10.5 selling lemons each year because 7 x 1.5 = <<7*1.5=10.5>>10.5\nHe earns $7.5 each year from the lemon tree because 10.5 - 3 = <<10.5-3=7.5>>7.5\nIt will take 12 years to earn enough to pay off the tree because 90 / 7.5 = <<90/7.5=12>>12\nHe will make money in year 13 because 12 + 1 = <<12+1=13>>13\n#### 13",
+        "answer": "To determine how many years it takes for Carlos to start earning money, we need to find the point where his total annual profit becomes positive.\n\n**1. Calculate the annual revenue:**\nCarlos grows 7 lemons per year and sells each for $1.5.\n$$ \\text{Annual Revenue} = 7 \\times \\$1.5 = \\$10.50 $$\n\n**2. Calculate the annual cost:**\nThe cost to water and feed the tree is $3 per year.\n$$ \\text{Annual Cost} = \\$3.00 $$\n\n**3. Calculate the annual net profit (excluding the initial planting cost):**\n$$ \\text{Annual Net Profit} = \\text{Annual Revenue} - \\text{Annual Cost} $$\n$$ \\text{Annual Net Profit} = \\$10.50 - \\$3.00 = \\$7.50 $$\n\n**4. Determine the break-even point:**\nThe initial cost to plant the tree is $90. Carlos starts earning money when the cumulative net profit exceeds the initial investment.\n$$ \\text{Years to Break Even} = \\frac{\\text{Initial Cost}}{\\text{Annual Net Profit}} $$\n$$ \\text{Years} = \\frac{90}{7.5} $$\n\nLet's perform the division:\n$$ 90 \\div 7.5 = 900 \\div 75 $$\n$$ 900 \\div 75 = 12 $$\n\nSo, it takes exactly 12 years to recover the initial cost.\n- After 11 years: $11 \\times 7.50 = 82.50$ (Still $7.50 short of the $90 investment).\n- After 12 years: $12",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L40S",
+  "seconds": 334.32
+}

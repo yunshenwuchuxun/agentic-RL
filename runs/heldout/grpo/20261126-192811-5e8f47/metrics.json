@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-192811-5e8f47",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261126-192811-5e8f47",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 66,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "60b3bdde0ef3178112ad091b3d5ce77be3cb7df9256a3027ce12479e80b43d80",
+    "213b455e43607094e6ea5fd1da8f3f35ad606004febda7c903b665296c9d555a",
+    "c3a98d978c2bb7d406c7abffb21c12dd9eb7711638c7f6ddce23024c0fb632f6",
+    "1b7fa8e51258ba2cf0fd72b44f52cff7ec20258f56da314edac72842eb02f6e4",
+    "a1e05c1512a24d6227fab529b40972a4ec15995fc0ca7ee8c1ff50361491114e",
+    "a80a2f35ac31460e8b2875d6f76da679d74176e30990f0fd1d2bdd91a8f76ee6",
+    "bfd3566a5a978c0c7b052db32e6d037d44175c41da0f38f5cfec0ccc5e77b179",
+    "039b584a1bcb7af96a16461fc5a6863404331c03187ec56d1135f1eb26b8f1c3"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "There are four schools competing at a basketball tournament. Each school has sent a girls’ basketball team and a boys’ basketball team and each team has 5 players each. Each school has also sent a coach for each team. In total, how many people have all of the schools sent?",
+        "reference": "Each school has sent 1 girls’ basketball team + 1 boys’ basketball team = <<1+1=2>>2 teams.\nSo each school has sent 2 teams * 5 players per team = <<2*5=10>>10 players.\nThey have also each sent 2 teams * 1 coach per team = <<2*1=2>>2 coaches.\nIn total, each school has sent 10 players + 2 coaches = <<10+2=12>>12 people.\nTherefore, the schools have sent a total of 12 people per school * 4 schools = <<12*4=48>>48 people.\n#### 48",
+        "answer": "To find the total number of people sent by the schools, let's break down the composition of the teams and staff for one school first, and then multiply by the number of schools.\n\n1.  **Analyze one school's contribution:**\n    *   **Girls' team:** 5 players + 1 coach = 6 people.\n    *   **Boys' team:** 5 players + 1 coach = 6 people.\n    *   **Total per school:** $6 + 6 = 12$ people.\n\n2.  **Calculate the total for all schools:**\n    *   There are 4 schools.\n    *   Total people = (People per school) $\\times$ (Number of schools)\n    *   Total people = $12 \\times 4 = 48$.\n\nAlternatively, we can sum the components directly:\n*   **Players:** 4 schools $\\times$ 2 teams/school $\\times$ 5 players/team = $4 \\times 10 = 40$ players.\n*   **Coaches:** 4 schools $\\times$ 2 teams/school $\\times$ 1 coach/team = $4 \\times 2 = 8$ coaches.\n*   **Total:** $40 + 8 = 48$.\n\n\\boxed{48}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A treasure hunter found a buried treasure chest filled with gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than the rubies.   How many of the gems were there in the chest?",
+        "reference": "There were 175 - 35 = <<175-35=140>>140 rubies in the treasure chest.\nThere were 140 x 2 = <<140*2=280>>280 emeralds in the treasure chest.\nSo, the total number of gems in the treasure chest is 175 + 140 + 280 = <<175+140+280=595>>595.\n#### 595",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Diamonds**: The problem states there are **175** diamonds.\n2.  **Rubies**: There are 35 fewer rubies than diamonds.\n    *   Calculation: $175 - 35 = 140$.\n    *   So, there are **140** rubies.\n3.  **Emeralds**: There are twice the number of emeralds than the rubies.\n    *   Calculation: $140 \\times 2 = 280$.\n    *   So, there are **280** emeralds.\n\nNow, we sum the number of all gems to find the total:\n*   Total = Diamonds + Rubies + Emeralds\n*   Total = $175 + 140 + 280$\n*   Total = $315 + 280$\n*   Total = $595$\n\n\\boxed{595}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "There are twice as many boys as girls at Dr. Wertz's school. If there are 60 girls and 5 students to every teacher, how many teachers are there?",
+        "reference": "There are twice as many boys as girls, so if there are 60 girls, there are 2*60 = <<2*60=120>>120 boys\nThere are 120 + 60 = <<120+60=180>>180 students in total\nIf there are 5 students to each teacher, then 180 students would need 180/5 = <<180/5=36>>36 teachers\n#### 36",
+        "answer": "To find the number of teachers, we need to determine the total number of students first.\n\n1.  **Find the number of boys:**\n    The problem states there are twice as many boys as girls.\n    Number of girls = 60.\n    Number of boys = $2 \\times 60 = 120$.\n\n2.  **Find the total number of students:**\n    Total students = Number of girls + Number of boys\n    Total students = $60 + 120 = 180$.\n\n3.  **Find the number of teachers:**\n    The problem states there are 5 students to every teacher.\n    Number of teachers = Total students / 5\n    Number of teachers = $180 / 5 = 36$.\n\n\\boxed{36}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "There are four schools competing at a basketball tournament. Each school has sent a girls’ basketball team and a boys’ basketball team and each team has 5 players each. Each school has also sent a coach for each team. In total, how many people have all of the schools sent?",
+        "reference": "Each school has sent 1 girls’ basketball team + 1 boys’ basketball team = <<1+1=2>>2 teams.\nSo each school has sent 2 teams * 5 players per team = <<2*5=10>>10 players.\nThey have also each sent 2 teams * 1 coach per team = <<2*1=2>>2 coaches.\nIn total, each school has sent 10 players + 2 coaches = <<10+2=12>>12 people.\nTherefore, the schools have sent a total of 12 people per school * 4 schools = <<12*4=48>>48 people.\n#### 48",
+        "answer": "To find the total number of people sent by the schools, let's break down the composition of the teams and staff for each school:\n\n1.  **Teams per school**:\n    *   One girls' basketball team with 5 players.\n    *   One boys' basketball team with 5 players.\n    *   Total players per school = $5 + 5 = 10$ players.\n\n2.  **Coaches per school**:\n    *   One coach for the girls' team.\n    *   One coach for the boys' team.\n    *   Total coaches per school = $1 + 1 = 2$ coaches.\n\n3.  **Total people per school**:\n    *   Players + Coaches = $10 + 2 = 12$ people per school.\n\n4.  **Total people for all schools**:\n    *   There are 4 schools competing.\n    *   Total people = $4 \\text{ schools} \\times 12 \\text{ people/school} = 48$ people.\n\n\\boxed{48}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A treasure hunter found a buried treasure chest filled with gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than the rubies.   How many of the gems were there in the chest?",
+        "reference": "There were 175 - 35 = <<175-35=140>>140 rubies in the treasure chest.\nThere were 140 x 2 = <<140*2=280>>280 emeralds in the treasure chest.\nSo, the total number of gems in the treasure chest is 175 + 140 + 280 = <<175+140+280=595>>595.\n#### 595",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Number of diamonds**: Given as 175.\n2.  **Number of rubies**: There are 35 fewer rubies than diamonds.\n    $$ \\text{Rubies} = 175 - 35 = 140 $$\n3.  **Number of emeralds**: There are twice the number of emeralds than the rubies.\n    $$ \\text{Emeralds} = 2 \\times 140 = 280 $$\n4.  **Total number of gems**: Sum of diamonds, rubies, and emeralds.\n    $$ \\text{Total} = 175 + 140 + 280 $$\n    $$ \\text{Total} = 315 + 280 = 595 $$\n\n\\boxed{595}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "There are twice as many boys as girls at Dr. Wertz's school. If there are 60 girls and 5 students to every teacher, how many teachers are there?",
+        "reference": "There are twice as many boys as girls, so if there are 60 girls, there are 2*60 = <<2*60=120>>120 boys\nThere are 120 + 60 = <<120+60=180>>180 students in total\nIf there are 5 students to each teacher, then 180 students would need 180/5 = <<180/5=36>>36 teachers\n#### 36",
+        "answer": "First, determine the number of boys.\nThe problem states there are twice as many boys as girls.\nNumber of girls = 60.\nNumber of boys = $2 \\times 60 = 120$.\n\nNext, calculate the total number of students.\nTotal students = Number of girls + Number of boys\nTotal students = $60 + 120 = 180$.\n\nFinally, calculate the number of teachers.\nThe ratio is 5 students to every 1 teacher.\nNumber of teachers = Total students / 5\nNumber of teachers = $180 / 5 = 36$.\n\n\\boxed{36}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 287.57
+}

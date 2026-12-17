@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-063833-e41dad",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-063833-e41dad",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 486,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adeffa85542992d7e9f926f",
+    "5adfd2f255429925eb1afaa5",
+    "5ae5b301554299546bf82f2d",
+    "5ab1eac95542993be8fa987f",
+    "5ae15e125542990adbacf773",
+    "5a77beae5542992a6e59dfae"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "What genre of music was played by both Tappi Tíkarrass and INXS?",
+        "reference": "rock",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>query=Tappi Tíkarrass INXS genre music</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Tappi Tíkarrass: Tappi Tíkarrass was an Icelandic punk band which added elements of funk, rock and jazz to their music, marking a difference from other traditional bands at that time.  The band is also considered the first serious music project of now renowned singer Björk Guðmundsdóttir.\n\nINXS: INXS ( ) were an Australian rock band, formed as The Farriss Brothers in 1977 in Sydney, New South Wales.  They began playing covers in Western Australian pubs and clubs, occasionally playing some of their original music.  Mainstays were main composer and keyboardist Andrew Farriss, drummer Jon Farriss, guitarists Tim Farriss and Kirk Pengilly, bassist Garry Gary Beers and main lyricist and vocalist Michael Hutchence.  For twenty years, INXS was fronted by Hutchence, whose \"sultry good looks\" and magnetic stage presence made him the focal point of the band.  Initially known for their new wave/pop style, the band later developed a harder pub r",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>query=INXS genre hard rock</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "INXS: INXS ( ) were an Australian rock band, formed as The Farriss Brothers in 1977 in Sydney, New South Wales.  They began playing covers in Western Australian pubs and clubs, occasionally playing some of their original music.  Mainstays were main composer and keyboardist Andrew Farriss, drummer Jon Farriss, guitarists Tim Farriss and Kirk Pengilly, bassist Garry Gary Beers and main lyricist and vocalist Michael Hutchence.  For twenty years, INXS was fronted by Hutchence, whose \"sultry good looks\" and magnetic stage presence made him the focal point of the band.  Initially known for their new wave/pop style, the band later developed a harder pub r\n\nFolk rock: Folk rock is a music genre combining elements of folk music and rock music.  In its earliest and narrowest sense, the term referred to a genre that arose in the United States and the United Kingdom around the mid-1960s.  The genre emerged from bands such as the Beatles, the Searchers, and the Animals in the UK, and Bob Dylan and the Byrds in the US, who played traditional folk music and songs with rock instrumentation.  The term \"folk rock\" is first noted as being used by the U.S. music press in June 1965 to describe the Byrds' music; the band's debut album was released the same month.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Both Tappi Tíkarrass and INXS played rock music.",
+            "tokens": 18,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What genre of music was played by both Tappi Tíkarrass and INXS?",
+        "reference": "rock",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>What genre of music was played by both Tappi Tíkarrass and INXS?</search>",
+            "tokens": 23,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Tappi Tíkarrass: Tappi Tíkarrass was an Icelandic punk band which added elements of funk, rock and jazz to their music, marking a difference from other traditional bands at that time.  The band is also considered the first serious music project of now renowned singer Björk Guðmundsdóttir.\n\nINXS: INXS ( ) were an Australian rock band, formed as The Farriss Brothers in 1977 in Sydney, New South Wales.  They began playing covers in Western Australian pubs and clubs, occasionally playing some of their original music.  Mainstays were main composer and keyboardist Andrew Farriss, drummer Jon Farriss, guitarists Tim Farriss and Kirk Pengilly, bassist Garry Gary Beers and main lyricist and vocalist Michael Hutchence.  For twenty years, INXS was fronted by Hutchence, whose \"sultry good looks\" and magnetic stage presence made him the focal point of the band.  Initially known for their new wave/pop style, the band later developed a harder pub r",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Punk</answer>",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What genre of music was played by both Tappi Tíkarrass and INXS?",
+        "reference": "rock",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Both **Tappi Tíkarrass** (an Icelandic band) and **INXS** (an Australian band) are primarily associated with the **Hard Rock** genre, though they also incorporate elements of **Pop Rock**, **New Wave**, and **Synth-pop**.\n\n*   **INXS** is widely considered one of the most influential bands in the history of **Hard Rock** and **Pop Rock**, known for hits like \"Need You Tonight\" and \"Need You Tonight\" (often cited as a bridge between rock and pop).\n*   **Tappi Tíkarrass**, formed in Iceland in the late 1980s, is often described as a **Hard Rock** or **Rock** band with strong **New Wave** and **Synth-pop** influences, similar to the sound of INXS.\n\nWhile they share some stylistic similarities due to the era and the \"New Wave of British/International Rock",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 154.74
+}

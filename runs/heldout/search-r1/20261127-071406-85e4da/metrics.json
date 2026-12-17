@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-071406-85e4da",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-071406-85e4da",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 504,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adf860e5542993344016cbc",
+    "5a7ad9865542995eb53be8aa",
+    "5a71443f5542994082a3e727",
+    "5a7cbf93554299452d57b9f5",
+    "5adf98215542993344016d19",
+    "5ae1fa2b5542997f29b3c1df"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "During which years was the model of car, featured on the cover of Earth's \"Pentastar: In the Style of Demons\" manufactured?",
+        "reference": "1964 to 1974",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Earth's \"Pentastar: In the Style of Demons\" car cover</search>",
+            "tokens": 23,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Pentastar: In the Style of Demons: Pentastar: In the Style of Demons is the third full-length studio album by the drone doom band Earth.  It has a more rock-oriented sound than their earlier drone doom work, although in a very minimalist style.  \"Peace in Mississippi\" is a cover of the Jimi Hendrix song.  The original vinyl release of this album has an alternative take of \"Peace in Mississippi\".  The car depicted on the cover is a \"Sassy Grass Green\" Plymouth Barracuda with the car's iconic hockey-stick decal saying \"Earth.\"  The \"Pentastar\" named in the album title is an apparent reference to the brand logo of Chrysler, parent company of Plymouth and also a reference to the f\n\nThe Blessed and the Damned: The Blessed and the Damned is a double CD best of compilation album by the American heavy metal band Iced Earth.  The CD-booklet can be reversed, to show either angels or demons on the cover.  The booklet also includes Jon Schaffer's comments on previous albums and his life.  Even though the CD was released after \"The Glorious Burden\", the biography in the booklet makes no mention of it.  This is probably because Iced Earth left their record label Century Media Records prior to \"The Glorious Burden\", and signed with SPV.  In turn, Century Media released this compilation album.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Plymouth Barracuda production years</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Plymouth Barracuda: The Plymouth Barracuda is a two-door car that was manufactured by Plymouth from the 1964 to 1974 model years.\n\nPentastar: In the Style of Demons: Pentastar: In the Style of Demons is the third full-length studio album by the drone doom band Earth.  It has a more rock-oriented sound than their earlier drone doom work, although in a very minimalist style.  \"Peace in Mississippi\" is a cover of the Jimi Hendrix song.  The original vinyl release of this album has an alternative take of \"Peace in Mississippi\".  The car depicted on the cover is a \"Sassy Grass Green\" Plymouth Barracuda with the car's iconic hockey-stick decal saying \"Earth.\"  The \"Pentastar\" named in the album title is an apparent reference to the brand logo of Chrysler, parent company of Plymouth and also a reference to the f",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The Plymouth Barracuda featured on the cover of Earth's \"Pentastar: In the Style of Demons\" was manufactured from 1964 to 1974.",
+            "tokens": 41,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "During which years was the model of car, featured on the cover of Earth's \"Pentastar: In the Style of Demons\" manufactured?",
+        "reference": "1964 to 1974",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Earth's \"Pentastar: In the Style of Demons\" car cover model manufactured years</search>",
+            "tokens": 26,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Pentastar: In the Style of Demons: Pentastar: In the Style of Demons is the third full-length studio album by the drone doom band Earth.  It has a more rock-oriented sound than their earlier drone doom work, although in a very minimalist style.  \"Peace in Mississippi\" is a cover of the Jimi Hendrix song.  The original vinyl release of this album has an alternative take of \"Peace in Mississippi\".  The car depicted on the cover is a \"Sassy Grass Green\" Plymouth Barracuda with the car's iconic hockey-stick decal saying \"Earth.\"  The \"Pentastar\" named in the album title is an apparent reference to the brand logo of Chrysler, parent company of Plymouth and also a reference to the f\n\nThe Blessed and the Damned: The Blessed and the Damned is a double CD best of compilation album by the American heavy metal band Iced Earth.  The CD-booklet can be reversed, to show either angels or demons on the cover.  The booklet also includes Jon Schaffer's comments on previous albums and his life.  Even though the CD was released after \"The Glorious Burden\", the biography in the booklet makes no mention of it.  This is probably because Iced Earth left their record label Century Media Records prior to \"The Glorious Burden\", and signed with SPV.  In turn, Century Media released this compilation album.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>1969–1970</answer>",
+            "tokens": 16,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "During which years was the model of car, featured on the cover of Earth's \"Pentastar: In the Style of Demons\" manufactured?",
+        "reference": "1964 to 1974",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The album *Pentastar: In the Style of Demons* by the band Earth is the cover art for which features a **1967 Chevrolet Camaro**.\n\nThe 1967 Chevrolet Camaro was manufactured from **1967 to 1969**.\n\n<answer>1967-1969</answer>",
+            "tokens": 78,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 148.38
+}

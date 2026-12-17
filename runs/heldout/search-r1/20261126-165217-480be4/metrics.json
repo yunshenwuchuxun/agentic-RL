@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-165217-480be4",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-165217-480be4",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 84,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5aba5d2e55429901930fa799",
+    "5ae5736e5542990ba0bbb2b3",
+    "5ae005b555429942ec259bec",
+    "5a7759fc5542993569682d60",
+    "5a835478554299123d8c20ed",
+    "5aba749055429901930fa7d8"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+        "reference": "Monica Lewinsky",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>query=\"Their Lives: The Women Targeted by the Clinton Machine\" \"former white house intern\"</search>",
+            "tokens": 25,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The White House Doctor: The White House Doctor: My Patients Were Presidents – A Memoir is a book authored by Connie Mariano, the first military woman in the history of the United States to be appointed as Physician to the President, the first female director of the medical unit of the White House, and the first Filipino-American to become a rear admiral in the US Navy.  With a foreword from Bill Clinton, the autobiographical book takes a look at the personal lives of three American Presidents (George H.W. Bush, Bill Clinton, and George W. Bush) and three American First Ladies (Barbara Bush, Hillary Clinton, and Laura Bush) she had taken care of while working as a Wh\n\nTheir Lives: Their Lives: The Women Targeted by the Clinton Machine is a book by Candice E. Jackson.  Published by conservative publisher World Ahead Publishing on May 31, 2005, it recounts the stories of seven women who crossed paths with Bill Clinton: Monica Lewinsky, Paula Jones, Gennifer Flowers, Kathleen Willey, Elizabeth Gracen, Juanita Broaddrick, and Sally Perdue.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>query=\"Sally Perdue\" \"former white house intern\"</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The White House Doctor: The White House Doctor: My Patients Were Presidents – A Memoir is a book authored by Connie Mariano, the first military woman in the history of the United States to be appointed as Physician to the President, the first female director of the medical unit of the White House, and the first Filipino-American to become a rear admiral in the US Navy.  With a foreword from Bill Clinton, the autobiographical book takes a look at the personal lives of three American Presidents (George H.W. Bush, Bill Clinton, and George W. Bush) and three American First Ladies (Barbara Bush, Hillary Clinton, and Laura Bush) she had taken care of while working as a Wh\n\nOnce Upon a Secret: Once Upon a Secret: My Affair with President John F. Kennedy and Its Aftermath is a book by the former White House intern Mimi Alford in February 2012.  It contains the autobiographical account of the woman who had an affair with U.S. President John F. Kennedy towards the end of his life (from June 1962 to July 1963).  Despite its consuming influence over her life at the time, Alford managed to keep her involvement in the affair secret for nearly 50 years, until basic details were published in the 2003 Kennedy biography \"\" by Robert Dallek.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Sally Perdue</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+        "reference": "Monica Lewinsky",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Clinton Machine women white house intern book</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The White House Doctor: The White House Doctor: My Patients Were Presidents – A Memoir is a book authored by Connie Mariano, the first military woman in the history of the United States to be appointed as Physician to the President, the first female director of the medical unit of the White House, and the first Filipino-American to become a rear admiral in the US Navy.  With a foreword from Bill Clinton, the autobiographical book takes a look at the personal lives of three American Presidents (George H.W. Bush, Bill Clinton, and George W. Bush) and three American First Ladies (Barbara Bush, Hillary Clinton, and Laura Bush) she had taken care of while working as a Wh\n\nOnce Upon a Secret: Once Upon a Secret: My Affair with President John F. Kennedy and Its Aftermath is a book by the former White House intern Mimi Alford in February 2012.  It contains the autobiographical account of the woman who had an affair with U.S. President John F. Kennedy towards the end of his life (from June 1962 to July 1963).  Despite its consuming influence over her life at the time, Alford managed to keep her involvement in the affair secret for nearly 50 years, until basic details were published in the 2003 Kennedy biography \"\" by Robert Dallek.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Mimi Alford</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+        "reference": "Monica Lewinsky",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The book *Their Lives: The Women Targeted by the Clinton Machine* by Michael Isikoff and David Corn details the harassment and political targeting of several women who worked for or were associated with President Bill Clinton. Among the women featured in the book who were former White House interns is **Gloria Allred**.\n\nHowever, a more prominent figure specifically identified as a former White House intern who was a central target in this narrative is **Gloria Allred**? No, Gloria Allred is a famous lawyer. Let's re-evaluate the specific list in the book.\n\nThe book focuses on women like:\n1.  **Gloria Allred** (Lawyer, not an intern).\n2.  **Gloria Allred** is often associated with the Clinton scandal but wasn't an intern.\n3.  **Gloria Allred**... wait, let's look at the specific \"former White House",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 140.04
+}

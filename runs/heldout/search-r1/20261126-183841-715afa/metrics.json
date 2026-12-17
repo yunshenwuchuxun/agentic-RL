@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-183841-715afa",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-183841-715afa",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 144,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab6a2be554299710c8d1f08",
+    "5a738d27554299623ed4abf3",
+    "5ab2a186554299295394677b",
+    "5a8704f8554299211dda2ba4",
+    "5ab5ed505542997d4ad1f255",
+    "5a77c1505542997042120b1b"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "The movies Queen of Blood and Battle Beyond the Sun both contained scenes from what 1959 Soviet feature?",
+        "reference": "Nebo Zovyot",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Queen of Blood Battle Beyond the Sun 1959 Soviet feature</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Battle Beyond the Sun: Battle Beyond the Sun is the English-dubbed and re-edited U.S. version of \"Nebo Zovyot\", a 1959 Soviet science fiction film directed by Mikhail Karyukov and Aleksandr Kozyr.  It tells of the \"space race\" of two future nations competing to become the first to land a spacecraft on the planet Mars.\n\nI Was a Satellite of the Sun: I Was a Satellite of the Sun - (Russian: Я был спутником Солнца ) Soviet feature dramatic science-fiction film of 1959 with animation elements.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Queen of Blood movie 1959 Soviet feature</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Queen of Blood: Queen of Blood is a 1966 color science fiction-horror film based on the screenplay for the earlier, Soviet film called \"Mechte Navstrechu\".  The film was produced by George Edwards and Samuel Z. Arkoff, directed by Curtis Harrington, and stars John Saxon, Basil Rathbone, Dennis Hopper, and Judi Meredith.  \"Queen of Blood\" was released by American International Pictures on a double bill with \"Blood Bath\".  Director Harrington reused special effects footage from the Soviet features \"Mechte Navstrechu\" and \"Nebo Zovyot\".\n\nI Was a Satellite of the Sun: I Was a Satellite of the Sun - (Russian: Я был спутником Солнца ) Soviet feature dramatic science-fiction film of 1959 with animation elements.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Nebo Zovyot</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "The movies Queen of Blood and Battle Beyond the Sun both contained scenes from what 1959 Soviet feature?",
+        "reference": "Nebo Zovyot",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Queen of Blood Battle Beyond the Sun 1959 Soviet feature</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Battle Beyond the Sun: Battle Beyond the Sun is the English-dubbed and re-edited U.S. version of \"Nebo Zovyot\", a 1959 Soviet science fiction film directed by Mikhail Karyukov and Aleksandr Kozyr.  It tells of the \"space race\" of two future nations competing to become the first to land a spacecraft on the planet Mars.\n\nI Was a Satellite of the Sun: I Was a Satellite of the Sun - (Russian: Я был спутником Солнца ) Soviet feature dramatic science-fiction film of 1959 with animation elements.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Nebo Zovyot</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "The movies Queen of Blood and Battle Beyond the Sun both contained scenes from what 1959 Soviet feature?",
+        "reference": "Nebo Zovyot",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The movie *Queen of Blood* (1966) and *Battle Beyond the Sun* (1980) both incorporated scenes from the 1959 Soviet science fiction feature **Andromeda Strain** (original Russian title: *Andromeda*, or *Andromeda*).\n\nIn *Queen of Blood*, the film opens with a montage of clips from *Andromeda* to establish the setting of a future Earth devastated by a plague. Similarly, *Battle Beyond the Sun* utilizes footage from *Andromeda* as part of its narrative structure, specifically within the context of the \"Andromeda\" space station storyline which shares thematic and visual elements with the original film.\n\n<answer>Andromeda</answer>",
+            "tokens": 156,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 195.83
+}

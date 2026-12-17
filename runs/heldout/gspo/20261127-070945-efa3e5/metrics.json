@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-070945-efa3e5",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-070945-efa3e5",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 266,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "59c1f5c956a2ede98da66403f037d59c32461dce2aba1408a2635bc74a682f4c",
+    "0133408a053f8950f7ebf6334afeef104f252a2d28924217f5d4b6973337b15f",
+    "6009512782342aeed2e67e4982b08fa1086404e849ab1bc919d6f32c9045f5b2",
+    "df3944682f8208a1773a05dcffe0b016195e7a0252ea2b44bb1d6d0b0c34cd6f",
+    "d2b09f67afbc63f9294ed83bd960bf11ed62cddf3d9f580bd92db806bdf8a357",
+    "2baf04e31d4e975c6e5cc8bb9db3a54aae4edf283ee1b94aeb7e34968d3c4bfa",
+    "cbc64e440347421ba7204ac99c03b2d5bb7b0c39592b28fc0cb06af22411b970",
+    "c8d0ff7fdd18b09dec31999d1e6a8c2cf38073dd2d6600eceb9c5d40d185b039"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Mr. Tan sold his house for $400 000. He paid the transfer fees that amount to 3% of the selling price and also paid a brokerage fee that is 5% of the selling price. If he also paid $250 000 for the remaining loan amount of the house, how much is Mr. Tan's net proceeds from selling the house?",
+        "reference": "Mr. Tan paid $400 000 x 3/100 = $12 000 for the transfer fees.\nHe paid $400 000 x 5/100 = $20 000 for the brokerage fee.\nSo, Mr. Tan paid a total of $12 000 + $20 000 + $250 000 = $282 000 for the transfer, brokerage, and loan fees.\nHence, Mr. Tan's net proceeds is $400 000 - $282 000 = $118 000.\n#### 118000",
+        "answer": "To find Mr. Tan's net proceeds, we need to subtract all his expenses from the selling price of the house.\n\n1.  **Selling Price**: $400,000\n2.  **Transfer Fees**: 3% of the selling price.\n    $$400,000 \\times 0.03 = 12,000$$\n3.  **Brokerage Fee**: 5% of the selling price.\n    $$400,000 \\times 0.05 = 20,000$$\n4.  **Remaining Loan Amount**: $250,000 (This is the amount he still owes and must pay back to get the net proceeds).\n\nNow, calculate the total expenses:\n$$\\text{Total Expenses} = \\text{Transfer Fees} + \\text{Brokerage Fee} + \\text{Loan Amount}$$\n$$\\text{Total Expenses} = 12,000 + 20,000 + 250,000 = 282,000$$\n\nFinally, calculate the net proceeds:\n$$\\text{Net Proceeds} = \\text{Selling Price} - \\text{Total Expenses}$$\n$$\\text{Net Proceeds} = 400,000 - 282,000 = 118,000$$\n\n\\boxed{118000}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "It takes 20 minutes for the oil to heat up to 300 degrees.  It then takes 40% longer for the oil to heat up to the desired temperature of 400 degrees.  After warming the oil it takes 5 minutes less time to cook than it took to warm up the oil.  How much time passes from starting the oil to having cooked chicken?",
+        "reference": "It takes 20*.4=8 more minutes to go from 300 to 400 degrees than from room temperature to 300\nSo it takes 20+8=<<20+8=28>>28 minutes to warm up\nSo the total warming time was 28+20=<<28+20=48>>48 minutes\nSo it took 48-5=<<48-5=43>>43 minutes to cook the chicken\nSo it took 48+43=<<48+43=91>>91 minutes to make the chicken.\n#### 91",
+        "answer": "Let's break down the time intervals step by step:\n\n1.  **Time to heat oil to 300 degrees**:\n    The problem states this takes **20 minutes**.\n\n2.  **Time to heat oil from 300 to 400 degrees**:\n    This takes 40% longer than the previous 20 minutes.\n    Calculation: $20 + (0.40 \\times 20) = 20 + 8 = 28$ minutes.\n\n3.  **Total time to warm the oil**:\n    Add the time for the first stage and the second stage.\n    $20 + 28 = 48$ minutes.\n\n4.  **Time to cook the chicken**:\n    The problem states this takes 5 minutes less than the total time it took to warm up the oil.\n    Calculation: $48 - 5 = 43$ minutes.\n\n5.  **Total time from start to finished chicken**:\n    Add the total warming time and the cooking time.\n    $48 + 43 = 91$ minutes.\n\n\\boxed{91}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A real estate agent has spent $5 on each newspaper ad and spent $75 on each television ad. He bought 50 newspaper ads and 15 television ads. How much did the real estate agent spend on buying all the ads?",
+        "reference": "He spent a total of $5 x 50 = $<<5*50=250>>250 for the newspaper ads.\nHe spent a total of $75 x 15 = $<<75*15=1125>>1125 for the television ads.\nTherefore, the real estate agent spent $250 + $1125 = $<<250+1125=1375>>1375 on buying all the ads.\n#### 1375",
+        "answer": "To find the total amount spent, we need to calculate the cost for the newspaper ads and the television ads separately, and then add them together.\n\n1.  **Calculate the cost of newspaper ads:**\n    *   Cost per ad: $5\n    *   Number of ads: 50\n    *   Total newspaper cost: $5 \\times 50 = 250$\n\n2.  **Calculate the cost of television ads:**\n    *   Cost per ad: $75\n    *   Number of ads: 15\n    *   Total television cost: $75 \\times 15$\n        *   $75 \\times 10 = 750$\n        *   $75 \\times 5 = 375$\n        *   $750 + 375 = 1125$\n\n3.  **Calculate the total cost:**\n    *   Total cost = Total newspaper cost + Total television cost\n    *   Total cost = $250 + 1125 = 1375$\n\n\\boxed{1375}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Mr. Tan sold his house for $400 000. He paid the transfer fees that amount to 3% of the selling price and also paid a brokerage fee that is 5% of the selling price. If he also paid $250 000 for the remaining loan amount of the house, how much is Mr. Tan's net proceeds from selling the house?",
+        "reference": "Mr. Tan paid $400 000 x 3/100 = $12 000 for the transfer fees.\nHe paid $400 000 x 5/100 = $20 000 for the brokerage fee.\nSo, Mr. Tan paid a total of $12 000 + $20 000 + $250 000 = $282 000 for the transfer, brokerage, and loan fees.\nHence, Mr. Tan's net proceeds is $400 000 - $282 000 = $118 000.\n#### 118000",
+        "answer": "To find Mr. Tan's net proceeds, we need to subtract all his expenses from the selling price of the house.\n\n**1. Identify the Selling Price:**\nThe house was sold for $400,000.\n\n**2. Calculate the Transfer Fees:**\nThe transfer fees are 3% of the selling price.\n$$ \\text{Transfer Fees} = 400,000 \\times 0.03 = 12,000 $$\n\n**3. Calculate the Brokerage Fee:**\nThe brokerage fee is 5% of the selling price.\n$$ \\text{Brokerage Fee} = 400,000 \\times 0.05 = 20,000 $$\n\n**4. Identify the Remaining Loan Amount:**\nMr. Tan paid $250,000 to pay off the remaining loan.\n\n**5. Calculate Total Expenses:**\n$$ \\text{Total Expenses} = \\text{Transfer Fees} + \\text{Brokerage Fee} + \\text{Loan Payoff} $$\n$$ \\text{Total Expenses} = 12,000 + 20,000 + 250,000 = 282,000 $$\n\n**6. Calculate Net Proceeds:**\n$$ \\text{Net Proceeds} = \\text{Selling Price} - \\text{Total Expenses} $$\n$$ \\text{Net Proceeds} = 400,000 - 282,000 = 118,000 $$\n\n\\boxed{118000}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "It takes 20 minutes for the oil to heat up to 300 degrees.  It then takes 40% longer for the oil to heat up to the desired temperature of 400 degrees.  After warming the oil it takes 5 minutes less time to cook than it took to warm up the oil.  How much time passes from starting the oil to having cooked chicken?",
+        "reference": "It takes 20*.4=8 more minutes to go from 300 to 400 degrees than from room temperature to 300\nSo it takes 20+8=<<20+8=28>>28 minutes to warm up\nSo the total warming time was 28+20=<<28+20=48>>48 minutes\nSo it took 48-5=<<48-5=43>>43 minutes to cook the chicken\nSo it took 48+43=<<48+43=91>>91 minutes to make the chicken.\n#### 91",
+        "answer": "Let's break down the time intervals step by step:\n\n1.  **Time to heat oil to 300 degrees:**\n    The problem states this takes **20 minutes**.\n\n2.  **Time to heat oil from 300 to 400 degrees:**\n    The problem states this takes \"40% longer\" than the previous 20 minutes.\n    Calculation: $20 + (0.40 \\times 20) = 20 + 8 = 28$ minutes.\n\n3.  **Total time to warm the oil:**\n    Add the time for the first stage and the second stage:\n    $20 \\text{ minutes} + 28 \\text{ minutes} = 48$ minutes.\n\n4.  **Time to cook the chicken:**\n    The problem states this takes \"5 minutes less time\" than the total time it took to warm up the oil.\n    Calculation: $48 - 5 = 43$ minutes.\n\n5.  **Total time from start to finished chicken:**\n    Add the total warming time and the cooking time:\n    $48 \\text{ minutes} + 43 \\text{ minutes} = 91$ minutes.\n\n\\boxed{91}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A real estate agent has spent $5 on each newspaper ad and spent $75 on each television ad. He bought 50 newspaper ads and 15 television ads. How much did the real estate agent spend on buying all the ads?",
+        "reference": "He spent a total of $5 x 50 = $<<5*50=250>>250 for the newspaper ads.\nHe spent a total of $75 x 15 = $<<75*15=1125>>1125 for the television ads.\nTherefore, the real estate agent spent $250 + $1125 = $<<250+1125=1375>>1375 on buying all the ads.\n#### 1375",
+        "answer": "To find the total amount spent, we need to calculate the cost for the newspaper ads and the television ads separately, and then add them together.\n\n1.  **Calculate the cost of newspaper ads:**\n    *   Cost per ad: $5\n    *   Number of ads: 50\n    *   Total newspaper cost = $5 \\times 50 = 250$\n\n2.  **Calculate the cost of television ads:**\n    *   Cost per ad: $75\n    *   Number of ads: 15\n    *   Total television cost = $75 \\times 15$\n        *   $75 \\times 10 = 750$\n        *   $75 \\times 5 = 375$\n        *   $750 + 375 = 1125$\n\n3.  **Calculate the total cost:**\n    *   Total cost = Total newspaper cost + Total television cost\n    *   Total cost = $250 + 1125 = 1375$\n\nThe real estate agent spent 1375 in total.\n\n\\boxed{1375}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 239.49
+}

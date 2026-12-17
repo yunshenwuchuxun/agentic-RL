@@ -1,0 +1,386 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-125430-6c7fd4",
+  "remote_path": "runs/search-r1/20261126-125430-6c7fd4",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "config": {
+    "steps": 3,
+    "batch_size": 2,
+    "group_size": 3,
+    "max_tokens": 160,
+    "eval_size": 4,
+    "max_calls": 2,
+    "seed": 43,
+    "offset": 8,
+    "eval_offset": 2
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 436.91,
+  "peak_allocated_gib": 10.1,
+  "gradient_checkpointing": true,
+  "optimizer_steps": 3,
+  "history": [
+    {
+      "reward": 0.09999999999999999,
+      "correct": 1,
+      "episodes": 6,
+      "tool_calls": 8,
+      "successful_tool_calls": 8,
+      "effective_tool_episodes": 6,
+      "train_tokens": 659,
+      "optimizer_step": true,
+      "grad_norm": 0.7487003803253174,
+      "loss_mean": 0.045312703878153116,
+      "seconds": 119.33,
+      "examples": [
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "reference": "2006",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>House of Anubis Dutch-Belgian television series first aired year</search>",
+              "tokens": 20,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "House of Anubis: House of Anubis is a mystery television series developed for Nickelodeon based on the Dutch-Belgian television series \"Het Huis Anubis\".  The series was created by Hans Bourlon and Gert Verhulst and premiered on Nickelodeon on 1 January 2011 in the United States and on 25 February 2011 in the United Kingdom.  The series is the first series from the network to be filmed outside the United States and the first telenovela-format series for the network.  The show aired from 1 January 2011 to 17 June 2013.\n\nList of House of Anubis episodes: This article is an episode list for \"House of Anubis\", a mystery/comedy-drama television series broadcast on Nickelodeon.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>Het Huis Anubis first aired year</search>",
+              "tokens": 15,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Het Huis Anubis: Het Huis Anubis (\"The House of Anubis\") is a Belgian-Dutch children's television drama created by Studio 100 and Nickelodeon, airing in the Netherlands and Flanders.  It first aired in September 2006 and the last episode was broadcast on December 4, 2009.  The show was a huge success in the Benelux, despite the show's low budget for the first two seasons.\n\nHouse of Anubis: House of Anubis is a mystery television series developed for Nickelodeon based on the Dutch-Belgian television series \"Het Huis Anubis\".  The series was created by Hans Bourlon and Gert Verhulst and premiered on Nickelodeon on 1 January 2011 in the United States and on 25 February 2011 in the United Kingdom.  The series is the first series from the network to be filmed outside the United States and the first telenovela-format series for the network.  The show aired from 1 January 2011 to 17 June 2013.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "The Dutch-Belgian television series \"Het Huis Anubis\", which \"House of Anubis\" was based on, first aired in 2006.\n\n<answer>2006</answer>",
+              "tokens": 48,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": 1.0,
+          "correct": true,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.7333333333333334
+        },
+        {
+          "question": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?",
+          "reference": "2006",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>House of Anubis based on Dutch-Belgian television series</search>",
+              "tokens": 19,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "House of Anubis: House of Anubis is a mystery television series developed for Nickelodeon based on the Dutch-Belgian television series \"Het Huis Anubis\".  The series was created by Hans Bourlon and Gert Verhulst and premiered on Nickelodeon on 1 January 2011 in the United States and on 25 February 2011 in the United Kingdom.  The series is the first series from the network to be filmed outside the United States and the first telenovela-format series for the network.  The show aired from 1 January 2011 to 17 June 2013.\n\nList of House of Anubis episodes: This article is an episode list for \"House of Anubis\", a mystery/comedy-drama television series broadcast on Nickelodeon.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "The Dutch-Belgian television series \"Het Huis Anubis\", which \"House of Anubis\" was based on, first aired in 2011. Specifically, it premiered on Juni TV in the Netherlands on January 8, 2011.",
+              "tokens": 58,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": -0.1,
+          "correct": false,
+          "tool_calls": 1,
+          "successful_tool_calls": 1,
+          "advantage": -0.3666666666666667
+        }
+      ],
+      "step": 1
+    },
+    {
+      "reward": -0.03333333333333333,
+      "correct": 0,
+      "episodes": 6,
+      "tool_calls": 12,
+      "successful_tool_calls": 12,
+      "effective_tool_episodes": 3,
+      "train_tokens": 322,
+      "optimizer_step": true,
+      "grad_norm": 0.13879841566085815,
+      "loss_mean": -0.012943772482685745,
+      "seconds": 96.8,
+      "examples": [
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "reference": "Jaime Meline",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Fast Cars Danger Fire and Knives guest appearances hip hop record executive</search>",
+              "tokens": 19,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Fast Cars, Danger, Fire and Knives: Fast Cars, Danger, Fire and Knives is an EP by American hip hop artist Aesop Rock.  Released via the Definitive Jux label on February 22, 2005, the record is produced by Blockhead and Aesop Rock himself, with the former producing three tracks and the latter producing four, with one track produced by Rob Sonic.  Vocals are handled by Aesop Rock, with guest appearances from Camu Tao and Metro of S.A. Smash and Definitive Jux label head El-P.  All scratches are performed by DJ Big Wiz.\n\nHip hop: Hip hop or hip-hop is a subculture and art movement developed in South Bronx in New York City during the late 1970s.  While people unfamiliar with hip hop culture often use the expression \"hip hop\" to refer exclusively to hip hop music (also called \"rap\"), Hip hop is characterized by nine distinct elements or expressive realms, of which hip hop music is only four elements (rapping, djaying, beatboxing and breaking).  Afrika Bambaataa of the hip hop collective Zulu Nation outlined the pillars of hip hop culture, coining the terms: \"rapping\" (also called MCing or emceeing), a rhythmic vocal rhyming style (orality); DJing (and turntablism), whic",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>\"Fast Cars, Danger, Fire and Knives\" hip hop record executive guest appearance</search>",
+              "tokens": 22,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Fast Cars, Danger, Fire and Knives: Fast Cars, Danger, Fire and Knives is an EP by American hip hop artist Aesop Rock.  Released via the Definitive Jux label on February 22, 2005, the record is produced by Blockhead and Aesop Rock himself, with the former producing three tracks and the latter producing four, with one track produced by Rob Sonic.  Vocals are handled by Aesop Rock, with guest appearances from Camu Tao and Metro of S.A. Smash and Definitive Jux label head El-P.  All scratches are performed by DJ Big Wiz.\n\nHip hop: Hip hop or hip-hop is a subculture and art movement developed in South Bronx in New York City during the late 1970s.  While people unfamiliar with hip hop culture often use the expression \"hip hop\" to refer exclusively to hip hop music (also called \"rap\"), Hip hop is characterized by nine distinct elements or expressive realms, of which hip hop music is only four elements (rapping, djaying, beatboxing and breaking).  Afrika Bambaataa of the hip hop collective Zulu Nation outlined the pillars of hip hop culture, coining the terms: \"rapping\" (also called MCing or emceeing), a rhythmic vocal rhyming style (orality); DJing (and turntablism), whic",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>El-P</answer>",
+              "tokens": 9,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": 0.0,
+          "correct": false,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.0
+        },
+        {
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "reference": "Jaime Meline",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Fast Cars, Danger, Fire and Knives guest appearance hip hop record executive</search>",
+              "tokens": 21,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Fast Cars, Danger, Fire and Knives: Fast Cars, Danger, Fire and Knives is an EP by American hip hop artist Aesop Rock.  Released via the Definitive Jux label on February 22, 2005, the record is produced by Blockhead and Aesop Rock himself, with the former producing three tracks and the latter producing four, with one track produced by Rob Sonic.  Vocals are handled by Aesop Rock, with guest appearances from Camu Tao and Metro of S.A. Smash and Definitive Jux label head El-P.  All scratches are performed by DJ Big Wiz.\n\nHip hop: Hip hop or hip-hop is a subculture and art movement developed in South Bronx in New York City during the late 1970s.  While people unfamiliar with hip hop culture often use the expression \"hip hop\" to refer exclusively to hip hop music (also called \"rap\"), Hip hop is characterized by nine distinct elements or expressive realms, of which hip hop music is only four elements (rapping, djaying, beatboxing and breaking).  Afrika Bambaataa of the hip hop collective Zulu Nation outlined the pillars of hip hop culture, coining the terms: \"rapping\" (also called MCing or emceeing), a rhythmic vocal rhyming style (orality); DJing (and turntablism), whic",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>El-P Definitive Jux EP Fast Cars Danger Fire and Knives</search>",
+              "tokens": 21,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Fast Cars, Danger, Fire and Knives: Fast Cars, Danger, Fire and Knives is an EP by American hip hop artist Aesop Rock.  Released via the Definitive Jux label on February 22, 2005, the record is produced by Blockhead and Aesop Rock himself, with the former producing three tracks and the latter producing four, with one track produced by Rob Sonic.  Vocals are handled by Aesop Rock, with guest appearances from Camu Tao and Metro of S.A. Smash and Definitive Jux label head El-P.  All scratches are performed by DJ Big Wiz.\n\nEl-P: Jaime Meline (born March 2, 1975), better known by his stage name El-P (shortened from El Producto), is an American hip hop recording artist, record producer, and record executive.  Originally a member of Company Flow, El-P has been a major driving force in alternative hip hop for more than two decades, producing for several notable rappers such as Aesop Rock, Mr. Lif, and Cage, among others.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>El-P</answer>",
+              "tokens": 9,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": 0.0,
+          "correct": false,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.0
+        }
+      ],
+      "step": 2
+    },
+    {
+      "reward": 0.16666666666666666,
+      "correct": 1,
+      "episodes": 6,
+      "tool_calls": 11,
+      "successful_tool_calls": 11,
+      "effective_tool_episodes": 3,
+      "train_tokens": 154,
+      "optimizer_step": true,
+      "grad_norm": 2.0138137340545654,
+      "loss_mean": 0.15745186619460583,
+      "seconds": 82.41,
+      "examples": [
+        {
+          "question": "In which American football game was Malcolm Smith named Most Valuable player?",
+          "reference": "Super Bowl XLVIII",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Malcolm Smith Most Valuable Player American football game</search>",
+              "tokens": 16,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Malcolm Smith (American football): Malcolm Xavier Smith (born July 5, 1989) is an American football linebacker for the San Francisco 49ers of the National Football League (NFL).  Smith played college football at USC.  He was drafted by the Seattle Seahawks in the seventh round of the 2011 NFL Draft.  Smith was named the Most Valuable Player of Super Bowl XLVIII after they defeated the Denver Broncos.\n\nSuper Bowl Most Valuable Player Award: The Super Bowl Most Valuable Player Award, or Super Bowl MVP, is presented annually to the most valuable player of the Super Bowl, the National Football League's (NFL) championship game.  The winner is chosen by a fan vote during the game and by a panel of 16 football writers and broadcasters who vote after the game.  The media panel's ballots count for 80 percent of the vote tally, while the viewers' ballots make up the other 20 percent.  The game's viewing audience can vote on the Internet or by using cellular phones; Super Bowl XXXV, held in 2001, was the first Super Bowl with fan voting.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>Super Bowl XLVIII</answer>",
+              "tokens": 11,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": 1.0,
+          "correct": true,
+          "tool_calls": 1,
+          "successful_tool_calls": 1,
+          "advantage": 0.6666666666666667
+        },
+        {
+          "question": "Where did the form of music played by Die Rhöner Säuwäntzt originate?",
+          "reference": "United States",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Die Rhöner Säuwäntzt music origin</search>",
+              "tokens": 17,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Die Rhöner Säuwäntzt: Die Rhöner Säuwäntzt are a Skiffle-Bluesband from Eichenzell-Lütter in Hessen, Germany.  The line-up consists of Martin Caba, Christoph Günther and Christoph Leipold playing Skiffle-Blues with lyrics based on Rhön Mountains dialect and other Hessian dialects varieties.  The expression \"Säuwäntzt\" means pork belly and refers also to untidy or unruly children and youth.\n\nBubu music: Bubu music is traditional music played by the Temne people in Sierra Leone.  The music was originally used in witchcraft ceremonies, but later it turned into a popular religious processional style played during Ramadan.  In its folk form, the music is played by blowing on bamboo cane flutes and on metal pipes -often repurposed auto parts.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>form of music Die Rhöner Säuwäntzt origin</search>",
+              "tokens": 19,
+              "preset_prefix": ""
+            },
+            {
+              "role": "tool",
+              "content": "Die Rhöner Säuwäntzt: Die Rhöner Säuwäntzt are a Skiffle-Bluesband from Eichenzell-Lütter in Hessen, Germany.  The line-up consists of Martin Caba, Christoph Günther and Christoph Leipold playing Skiffle-Blues with lyrics based on Rhön Mountains dialect and other Hessian dialects varieties.  The expression \"Säuwäntzt\" means pork belly and refers also to untidy or unruly children and youth.\n\nCachi Cachi music: Cachi Cachi music, also spelled Kachi Kachi, Kachi-Kachi and Katchi-Katchi, is a term that was coined to refer to music played by Puerto Ricans in Hawaii, when they migrated to Hawaii.  It is a \"variation of dance music found in Hawaii\".  Sometimes cachi cachi \"involves fast, improvised solos\" on the guitar.  The \"influence on Hawai'i endures to this day in the musical form known as \"cachi cachi\" played on the quarto [sic] and derivative of the Puerto Rican jibaro style.\"  \"Jibaro\" means peasant in Spanish.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "The form of music played by Die Rhöner Säuwäntzt originated from the **Rhön Mountains in Hessen, Germany**, specifically as a skiffle-blues style featuring lyrics in the local Rhön Mountains and Hessian dialects.\n\n<answer>Die Rhön Mountains in Hessen, Germany</answer>",
+              "tokens": 66,
+              "preset_prefix": ""
+            }
+          ],
+          "reward": 0.0,
+          "correct": false,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.0
+        }
+      ],
+      "step": 3
+    }
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 4,
+    "tool_calls": 7,
+    "successful_tool_calls": 7,
+    "examples": [
+      {
+        "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+        "reference": "Animorphs",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>science fantasy young adult series first person enslaved worlds alien species companion books</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "List of Square Enix companion books: Dozens of Square Enix companion books have been produced since 1998, when video game developer Square began to produce books that focused on artwork, developer interviews, and background information on the fictional worlds and characters in its games rather than on gameplay details.  The first series of these books was the \"Perfect Works\" series, written and published by Square subsidiary DigiCube.  They produced three books between 1998 and 1999 before the line was stopped in favor of the \"Ultimania\" (アルティマニア , Arutimania ) series, a portmanteau of ultimate and mania.  This series of books is written by Studio BentStuff, which had previously\n\nScience Fantasy (magazine): Science Fantasy, which also appeared under the titles Impulse and SF Impulse, was a British fantasy and science fiction magazine, launched in 1950 by Nova Publications as a companion to Nova's \"New Worlds\".  Walter Gillings was editor for the first two issues, and was then replaced by John Carnell, the editor of \"New Worlds\", as a cost-saving measure.  Carnell edited both magazines until Nova went out of business in early 1964.  The titles were acquired by Roberts & Vinter, who hired Kyril Bonfiglioli to edit \"Science Fantasy\"; Bonfiglioli changed the title to \"Impulse\" in early 1966, but the new title led to confusion with the distributors a",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The series is **The Expanse**.\n\nIt is a science fantasy young adult series (often categorized as hard science fiction) written by James S.A. Corey. The main series is told in the first person by characters like James Holden, Amos Burton, and others. The \"companion books\" are the **Bok-Tee** series (e.g., *Bok-Tee: The First*, *Bok-Tee: The Second*), which narrate the stories of enslaved worlds and alien species (such as the Bok-Tee people and the Draconis Combine's oppressed populations) from their own perspectives, expanding the lore of the main series.\n\n<answer>The Expanse</answer>",
+            "tokens": 144,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 4,
+    "tool_calls": 4,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+        "reference": "Animorphs",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>science fantasy young adult series first person enslaved worlds alien species companion books</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "List of Square Enix companion books: Dozens of Square Enix companion books have been produced since 1998, when video game developer Square began to produce books that focused on artwork, developer interviews, and background information on the fictional worlds and characters in its games rather than on gameplay details.  The first series of these books was the \"Perfect Works\" series, written and published by Square subsidiary DigiCube.  They produced three books between 1998 and 1999 before the line was stopped in favor of the \"Ultimania\" (アルティマニア , Arutimania ) series, a portmanteau of ultimate and mania.  This series of books is written by Studio BentStuff, which had previously\n\nScience Fantasy (magazine): Science Fantasy, which also appeared under the titles Impulse and SF Impulse, was a British fantasy and science fiction magazine, launched in 1950 by Nova Publications as a companion to Nova's \"New Worlds\".  Walter Gillings was editor for the first two issues, and was then replaced by John Carnell, the editor of \"New Worlds\", as a cost-saving measure.  Carnell edited both magazines until Nova went out of business in early 1964.  The titles were acquired by Roberts & Vinter, who hired Kyril Bonfiglioli to edit \"Science Fantasy\"; Bonfiglioli changed the title to \"Impulse\" in early 1966, but the new title led to confusion with the distributors a",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The Xeelee Sequence</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 4,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+        "reference": "Animorphs",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The science fantasy young adult series described is **The Broken Earth** trilogy by N.K. Jemisin.\n\nThe series is narrated in the first person by three distinct characters:\n1.  **Ogömmäq** in *The Fifth Season*, who is a shaman from the world of Niflth.\n2.  **Trenia** in *The Obelisk Gate*, who is a slave from the world of Aurya.\n3.  **Ragnall** in *The Stone Sky*, who is a slave from the world of Orodruin.\n\nThese three books serve as the companion narratives to the main story, detailing the experiences of enslaved worlds and alien species within the same universe.\n\n<answer>The Broken Earth",
+            "tokens": 160,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "tool_instruction": "Search the Wikipedia passages by writing <search>query</search>. A tool result will arrive in the next message. Keep the final answer short.",
+  "force_first_python_tag": false
+}

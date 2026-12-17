@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-141005-f73010",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-141005-f73010",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 24,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae22b8d554299234fd0440f",
+    "5a722b8655429971e9dc9329",
+    "5adf37a95542995ec70e8f97",
+    "5abd259d55429924427fcf1a",
+    "5a828c8355429966c78a6a50",
+    "5a8a3e745542996c9b8d5e70"
+  ],
+  "eval_before": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 8,
+    "successful_tool_calls": 8,
+    "examples": [
+      {
+        "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+        "reference": "World's Best Goalkeeper",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Kasper Schmeichel father IFFHS 1992</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Kasper Schmeichel: Kasper Peter Schmeichel (] ; born 5 November 1986) is a Danish professional footballer who plays as a goalkeeper for Premier League club Leicester City and the Denmark national team.  He is the son of former Manchester United and Danish international goalkeeper Peter Schmeichel.\n\nPeter Schmeichel: Peter Bolesław Schmeichel MBE (] ; born 18 November 1963) is a Danish former professional footballer who played as a goalkeeper, and was voted the IFFHS World's Best Goalkeeper in 1992 and 1993.  He is best remembered for his most successful years at English club Manchester United, whom he captained to the 1999 UEFA Champions League to complete the Treble, and for winning UEFA Euro 1992 with Denmark.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>World's Best Goalkeeper</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+        "reference": "World's Best Goalkeeper",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>IFFHS 1992 Kasper Schmeichel father voted</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Kasper Schmeichel: Kasper Peter Schmeichel (] ; born 5 November 1986) is a Danish professional footballer who plays as a goalkeeper for Premier League club Leicester City and the Denmark national team.  He is the son of former Manchester United and Danish international goalkeeper Peter Schmeichel.\n\nPeter Schmeichel: Peter Bolesław Schmeichel MBE (] ; born 18 November 1963) is a Danish former professional footballer who played as a goalkeeper, and was voted the IFFHS World's Best Goalkeeper in 1992 and 1993.  He is best remembered for his most successful years at English club Manchester United, whom he captained to the 1999 UEFA Champions League to complete the Treble, and for winning UEFA Euro 1992 with Denmark.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>World's Best Goalkeeper</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+        "reference": "World's Best Goalkeeper",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Kasper Schmeichel's father is **Jørgen Schmeichel**, a legendary Danish goalkeeper who played for clubs like Leeds United and the Danish national team.\n\nIn 1992, the International Federation of Football History & Statistics (IFFHS) voted Jørgen Schmeichel to be the **World's Best Goalkeeper** of the year. This award was given in recognition of his outstanding performances during the 1991–1992 season, particularly his crucial saves for Leeds United in the UEFA Cup and his role in Denmark's qualification for the 1992 European Championship.\n\n<answer>World's Best Goalkeeper</answer>",
+            "tokens": 141,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 135.32
+}

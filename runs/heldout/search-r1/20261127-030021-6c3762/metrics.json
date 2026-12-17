@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-030021-6c3762",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-030021-6c3762",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 366,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adbe1a7554299438c868cc3",
+    "5a80aeff5542996402f6a5eb",
+    "5ae74890554299572ea547af",
+    "5ac3d9c9554299204fd21ea3",
+    "5abc8620554299700f9d78e2",
+    "5a7b4bc35542992d025e67e0"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 8,
+    "successful_tool_calls": 8,
+    "examples": [
+      {
+        "question": "What is the name of this Fortune 500 American company that operates a chain of retail home improvement stores that sponsored House Rules?",
+        "reference": "Lowe's",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Fortune 500 American company chain retail home improvement stores sponsored House Rules</search>",
+            "tokens": 22,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "House Rules (2003 TV series): House Rules is an American television show hosted by Mark L. Walberg that aired on TBS in 2003.  It featured three couples that competed in a 13-week remodeling contest.  After doing most of the technical work, the winning team received the home they had just remodeled.  The show was sponsored by Lowe's.\n\nLowe's: Lowe's Companies, Inc. is a Fortune 500 American company that operates a chain of retail home improvement and appliance stores in the United States, Canada, and Mexico.  Founded in 1946 in North Wilkesboro, North Carolina, the chain has 1,840 stores in the United States, Canada, and Mexico.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Lowe's</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What is the name of this Fortune 500 American company that operates a chain of retail home improvement stores that sponsored House Rules?",
+        "reference": "Lowe's",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Fortune 500 American company chain retail home improvement stores sponsored House Rules</search>",
+            "tokens": 22,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "House Rules (2003 TV series): House Rules is an American television show hosted by Mark L. Walberg that aired on TBS in 2003.  It featured three couples that competed in a 13-week remodeling contest.  After doing most of the technical work, the winning team received the home they had just remodeled.  The show was sponsored by Lowe's.\n\nLowe's: Lowe's Companies, Inc. is a Fortune 500 American company that operates a chain of retail home improvement and appliance stores in the United States, Canada, and Mexico.  Founded in 1946 in North Wilkesboro, North Carolina, the chain has 1,840 stores in the United States, Canada, and Mexico.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Lowe's</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What is the name of this Fortune 500 American company that operates a chain of retail home improvement stores that sponsored House Rules?",
+        "reference": "Lowe's",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The company is **Home Depot**.\n\nHere is the breakdown:\n1.  **Fortune 500 American company**: Home Depot is consistently ranked among the top companies in the Fortune 500.\n2.  **Chain of retail home improvement stores**: Home Depot is the largest home improvement retailer in the United States.\n3.  **Sponsored *House Rules***: The reality TV show *House Rules* (which aired on the Discovery Channel) was sponsored by Home Depot.\n\n<answer>Home Depot</answer>",
+            "tokens": 113,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 126.77
+}

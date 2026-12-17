@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-060126-fee6d7",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-060126-fee6d7",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 306,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "699de56ad0ea33b64416fc2e9de2d7804c4d35b2b791c69060c0d06bea936400",
+    "336b088daff70c602c2e1b5cde07d18e433016ddd1180949710fd2cefa07453c",
+    "d359a2adf29f597e0e2e908aeb13b62e563001155d8ac5960ec9f9a0f1f33165",
+    "c4f6c8fbe8abdfa9d05c9ef5e56215e9a0a96723a2588659e486dcf2f194b18f",
+    "4e0a97e727042e7c99e86ed68685cf3ade5bcbf1292968e8369844af3787f2a7",
+    "a18a490507c2ef997e3b929ce00286cf4c3c504c25d6058c546568caa8653c5b",
+    "c8ba5472386eb91788f08526a3bb5c1ee3505b601c6ae6ccc11b738788276d96",
+    "fc44241cabca651beb23910950683c8fae91a25b8cfd4501798424136f513a0f"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "A bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning and half of what is left is sold equally in the afternoon and evening. How many loaves of bread are sold in the afternoon?",
+        "reference": "60 x 2/3 = <<60*2/3=40>>40 loaves of bread are sold in the morning.\n60 - 40 = <<60-40=20>>20 loaves of bread are sold in the afternoon and evening.\nTherefore, 20/2 = <<20/2=10>>10 loaves of bread are sold in the afternoon.\n#### 10",
+        "answer": "To find the number of loaves sold in the afternoon, let's break down the sales step by step:\n\n1.  **Total loaves produced**: 60.\n2.  **Morning sales**: Two-thirds of the loaves are sold in the morning.\n    $$ \\text{Morning sales} = \\frac{2}{3} \\times 60 = 40 \\text{ loaves} $$\n3.  **Loaves remaining after morning**:\n    $$ \\text{Remaining} = 60 - 40 = 20 \\text{ loaves} $$\n4.  **Afternoon sales**: Half of what is left is sold in the afternoon.\n    $$ \\text{Afternoon sales} = \\frac{1}{2} \\times 20 = 10 \\text{ loaves} $$\n\nThe number of loaves sold in the afternoon is 10.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Sandy wants to lose as much weight as Joey does but needs 4 weeks to lose the same amount of weight that Joey loses in a single week. If Joey loses 8 pounds in 4 weeks, how many weeks will it take Sandy to lose the same amount of weight?",
+        "reference": "Joey loses 8 pounds / 4 weeks = <<8/4=2>>2 pounds per week.\nIn order to match Joey, Sandy should lose 2 pounds / 4 = <<2/4=0.5>>0.5 of a pound per week.\nTo find the number of weeks it will take, divide the number of pounds by the rate of weight loss: 8 pounds / 0.5 pounds/week = <<8/0.5=16>>16 weeks\n#### 16",
+        "answer": "First, let's determine how much weight Joey loses in a single week.\nJoey loses 8 pounds in 4 weeks.\nWeight lost per week by Joey = $8 \\text{ pounds} / 4 \\text{ weeks} = 2 \\text{ pounds/week}$.\n\nSandy wants to lose the same total amount of weight as Joey did in 4 weeks.\nTotal weight to lose = 8 pounds.\n\nSandy needs 4 weeks to lose this amount.\nThe problem states: \"needs 4 weeks to lose the same amount of weight that Joey loses in a single week.\"\nWait, let me re-read the sentence carefully: \"Sandy wants to lose as much weight as Joey does but needs 4 weeks to lose the same amount of weight that Joey loses in a single week.\"\n\nLet's break down the conditions:\n1.  **Joey's total loss**: Joey loses 8 pounds in 4 weeks. So, Joey's total loss is 8 pounds.\n2.  **Sandy's goal**: Sandy wants to lose \"as much weight as Joey does\". This implies Sandy's goal is to lose 8 pounds.\n3.  **Sandy's rate**: Sandy \"needs 4 weeks to lose the same amount of weight that Joey loses in a single week\".\n    *   Joey loses 2 pounds in a single week (calculated above).\n    *   So, Sandy loses 2 pounds per week.\n4.  **Time calculation**: Sandy needs to lose 8 pounds (her goal) at a rate of 2 pounds per week.\n    *   Time = Total Weight / Rate\n    *   Time = $8 \\text{ pounds} / 2 \\text{ pounds/week} = 4 \\text{ weeks}$.\n\nLet's double check",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "A tub of ice cream costing $13 is now sold at $11. A packet of milk was sold at a discount of $0.5. How much will you save if you buy 2 tubs of ice cream and 4 packets of milk?",
+        "reference": "The discount for each tub of ice cream is $13 - $11 = $<<13-11=2>>2.\nSo the discount for 2 tubs of ice cream is $2 x 2 = $<<2*2=4>>4.\nThe total discount for 4 packets of milk is $0.5 x 4 = $<<0.5*4=2>>2.\nYou will save $4 + $2 = $6 for 2 tubs of ice cream and 4 packets of milk.\n#### 6",
+        "answer": "To find the total savings, we calculate the savings for each item separately and then sum them up.\n\n1.  **Savings on Ice Cream:**\n    *   Original price per tub: $13\n    *   Discounted price per tub: $11\n    *   Savings per tub: $13 - $11 = $2\n    *   Quantity bought: 2 tubs\n    *   Total savings on ice cream: $2 \\times 2 = $4\n\n2.  **Savings on Milk:**\n    *   Discount per packet: $0.5\n    *   Quantity bought: 4 packets\n    *   Total savings on milk: $0.5 \\times 4 = $2\n\n3.  **Total Savings:**\n    *   Total savings = Savings on ice cream + Savings on milk\n    *   Total savings = $4 + $2 = $6\n\n\\boxed{6}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "A bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning and half of what is left is sold equally in the afternoon and evening. How many loaves of bread are sold in the afternoon?",
+        "reference": "60 x 2/3 = <<60*2/3=40>>40 loaves of bread are sold in the morning.\n60 - 40 = <<60-40=20>>20 loaves of bread are sold in the afternoon and evening.\nTherefore, 20/2 = <<20/2=10>>10 loaves of bread are sold in the afternoon.\n#### 10",
+        "answer": "Here is the step-by-step calculation:\n\n1.  **Total loaves produced**: 60.\n2.  **Morning sales**: Two-thirds of the loaves are sold in the morning.\n    $$ \\frac{2}{3} \\times 60 = 40 \\text{ loaves} $$\n3.  **Loaves remaining after morning**:\n    $$ 60 - 40 = 20 \\text{ loaves} $$\n4.  **Afternoon sales**: Half of what is left is sold in the afternoon.\n    $$ \\frac{1}{2} \\times 20 = 10 \\text{ loaves} $$\n\nThe number of loaves sold in the afternoon is 10.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Sandy wants to lose as much weight as Joey does but needs 4 weeks to lose the same amount of weight that Joey loses in a single week. If Joey loses 8 pounds in 4 weeks, how many weeks will it take Sandy to lose the same amount of weight?",
+        "reference": "Joey loses 8 pounds / 4 weeks = <<8/4=2>>2 pounds per week.\nIn order to match Joey, Sandy should lose 2 pounds / 4 = <<2/4=0.5>>0.5 of a pound per week.\nTo find the number of weeks it will take, divide the number of pounds by the rate of weight loss: 8 pounds / 0.5 pounds/week = <<8/0.5=16>>16 weeks\n#### 16",
+        "answer": "First, let's determine how much weight Joey loses in a single week.\nThe problem states that Joey loses 8 pounds in 4 weeks.\nJoey's weekly weight loss rate = $\\frac{8 \\text{ pounds}}{4 \\text{ weeks}} = 2 \\text{ pounds/week}$.\n\nNext, let's determine the target weight loss for Sandy.\nSandy wants to lose \"as much weight as Joey does,\" which refers to the total amount Joey lost in the 4-week period mentioned.\nTarget weight loss = 8 pounds.\n\nNow, let's calculate how long it will take Sandy to lose this amount.\nThe problem states that Sandy needs 4 weeks to lose the same amount of weight that Joey loses in a single week.\nSandy's weekly weight loss rate = 2 pounds/week (since Joey loses 2 pounds/week).\nTime required for Sandy = $\\frac{\\text{Target weight loss}}{\\text{Sandy's weekly rate}} = \\frac{8 \\text{ pounds}}{2 \\text{ pounds/week}} = 4 \\text{ weeks}$.\n\nAlternatively, reading the sentence directly: \"Sandy needs 4 weeks to lose the same amount of weight that Joey loses in a single week.\"\nJoey loses 8 pounds in 4 weeks, so he loses 2 pounds in a single week.\nTherefore, Sandy needs 4 weeks to lose those 2 pounds.\nWait, let me re-read carefully.\n\"If Joey loses 8 pounds in 4 weeks...\" -> Joey's total loss = 8 lbs.\n\"...Sandy wants to lose as much weight as Joey does\" -> Sandy's goal = 8 lbs.\n\"...but needs 4 weeks to lose the same amount of weight that Joey loses in a single week.\"\nThis phrasing",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "A tub of ice cream costing $13 is now sold at $11. A packet of milk was sold at a discount of $0.5. How much will you save if you buy 2 tubs of ice cream and 4 packets of milk?",
+        "reference": "The discount for each tub of ice cream is $13 - $11 = $<<13-11=2>>2.\nSo the discount for 2 tubs of ice cream is $2 x 2 = $<<2*2=4>>4.\nThe total discount for 4 packets of milk is $0.5 x 4 = $<<0.5*4=2>>2.\nYou will save $4 + $2 = $6 for 2 tubs of ice cream and 4 packets of milk.\n#### 6",
+        "answer": "To find the total savings, we calculate the savings for each item separately and then sum them up.\n\n1.  **Savings on Ice Cream:**\n    *   Original price per tub: $13\n    *   Discounted price per tub: $11\n    *   Savings per tub: $13 - $11 = $2\n    *   Quantity bought: 2 tubs\n    *   Total savings on ice cream: $2 \\times 2 = $4\n\n2.  **Savings on Milk:**\n    *   Discount per packet: $0.5\n    *   Quantity bought: 4 packets\n    *   Total savings on milk: $0.5 \\times 4 = $2\n\n3.  **Total Savings:**\n    *   Total savings = Savings on ice cream + Savings on milk\n    *   Total savings = $4 + $2 = $6\n\n\\boxed{6}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10G",
+  "seconds": 358.86
+}

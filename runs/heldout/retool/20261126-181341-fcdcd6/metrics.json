@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-181341-fcdcd6",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-181341-fcdcd6",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 79,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "40c374ea90760ff260995cbb7e2149ee9fc7962c732a5708a2154596540e8e59",
+    "7d0805096549d33a103907c32627162d154f3f5feafc9086fb9c6fffeb525fa4",
+    "5bcf7f5517b45dc3f3ac254874a4247161dc29d8df56510abd921338954cfe9b",
+    "ad6ac817d85d7f018d9bcd3a8d998254ad1de3c1b45182d58c41fd9c50dbc05d",
+    "ab4a06b6df0789c8a6719edc5e477e6b623f899bc29b4da6b0206fbed668bcd1",
+    "44dd3e215ad9081a9fcfdf41640715dc730d53730f3ac451f3f5b2954f6988bb"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?",
+        "reference": "The groomer gave a 100*.3=$<<100*.3=30>>30 discount\nSo the grooming cost 100-30=$<<100-30=70>>70\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>cost = 100 * (1 - 0.30)\nprint(cost)</python>",
+            "tokens": 22,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "70.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The grooming cost is $70.0.\n\n\\boxed{70.0}",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?",
+        "reference": "The groomer gave a 100*.3=$<<100*.3=30>>30 discount\nSo the grooming cost 100-30=$<<100-30=70>>70\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate the discount amount\ndiscount_amount = 100 * 0.30\nprint(discount_amount)\n\n# Calculate the final cost\nfinal_cost = 100 - discount_amount\nprint(final_cost)\n</python>",
+            "tokens": 52,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "30.0\n70.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The grooming cost after the 30% discount is $70.00.\n\n\\boxed{70}",
+            "tokens": 26,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "John adopts a dog.  He takes the dog to the groomer, which costs $100.  The groomer offers him a 30% discount for being a new customer.  How much does the grooming cost?",
+        "reference": "The groomer gave a 100*.3=$<<100*.3=30>>30 discount\nSo the grooming cost 100-30=$<<100-30=70>>70\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the final cost of the grooming, we need to calculate the discount amount and subtract it from the original price.\n\n1.  **Identify the original cost**: The groomer charges $\\$100$.\n2.  **Identify the discount rate**: The discount is $30\\%$.\n3.  **Calculate the discount amount**:\n    $$ \\text{Discount Amount} = \\text{Original Cost} \\times \\text{Discount Rate} $$\n    $$ \\text{Discount Amount} = 100 \\times 0.30 = \\$30 $$\n4.  **Calculate the final cost**:\n    $$ \\text{Final Cost} = \\text{Original Cost} - \\text{Discount Amount} $$\n    $$ \\text{Final Cost} = 100 - 30 = \\$70 $$\n\nAlternatively, you can calculate $70",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 179.27
+}

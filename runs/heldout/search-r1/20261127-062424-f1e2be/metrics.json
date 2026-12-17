@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-062424-f1e2be",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-062424-f1e2be",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 474,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adda7585542997dc790700c",
+    "5adf043b5542993a75d263d4",
+    "5abd6bf055429933744ab7c8",
+    "5ae0038655429925eb1afbe0",
+    "5a73977d554299623ed4ac08",
+    "5ac2a399554299218029dada"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 8,
+    "successful_tool_calls": 8,
+    "examples": [
+      {
+        "question": "Where was the telefilm shot that was based on the 1977 Katherine Paterson book?",
+        "reference": "Edmonton, Alberta",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>telefilm based on 1977 Katherine Paterson book</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Great Gilly Hopkins (film): The Great Gilly Hopkins is a 2015 American comedy-drama film directed by Stephen Herek and written by David L. Paterson.  It is based on Katherine Paterson's 1978 children's book of the same name.  The film stars Sophie Nélisse, Julia Stiles, Glenn Close, Kathy Bates, Octavia Spencer, Bill Cobbs, and Billy Magnussen.  The film was released on October 7, 2016, by Lionsgate Premiere.\n\nBridge to Terabithia (1985 film): Bridge to Terabithia was the name of a telefilm for PBS in 1985, starring Annette O'Toole, Julian Coutts, and Julie Beaulieu.  It was shot in Edmonton, Alberta.  The film is based on the children's novel of the same name by Katherine Paterson.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>telefilm based on 1977 Katherine Paterson book shot location</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Bridge to Terabithia (1985 film): Bridge to Terabithia was the name of a telefilm for PBS in 1985, starring Annette O'Toole, Julian Coutts, and Julie Beaulieu.  It was shot in Edmonton, Alberta.  The film is based on the children's novel of the same name by Katherine Paterson.\n\nThe Great Gilly Hopkins (film): The Great Gilly Hopkins is a 2015 American comedy-drama film directed by Stephen Herek and written by David L. Paterson.  It is based on Katherine Paterson's 1978 children's book of the same name.  The film stars Sophie Nélisse, Julia Stiles, Glenn Close, Kathy Bates, Octavia Spencer, Bill Cobbs, and Billy Magnussen.  The film was released on October 7, 2016, by Lionsgate Premiere.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The telefilm based on the 1977 Katherine Paterson book was shot in Edmonton, Alberta.</answer>",
+            "tokens": 27,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Where was the telefilm shot that was based on the 1977 Katherine Paterson book?",
+        "reference": "Edmonton, Alberta",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>telefilm based on 1977 Katherine Paterson book shot location</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Bridge to Terabithia (1985 film): Bridge to Terabithia was the name of a telefilm for PBS in 1985, starring Annette O'Toole, Julian Coutts, and Julie Beaulieu.  It was shot in Edmonton, Alberta.  The film is based on the children's novel of the same name by Katherine Paterson.\n\nThe Great Gilly Hopkins (film): The Great Gilly Hopkins is a 2015 American comedy-drama film directed by Stephen Herek and written by David L. Paterson.  It is based on Katherine Paterson's 1978 children's book of the same name.  The film stars Sophie Nélisse, Julia Stiles, Glenn Close, Kathy Bates, Octavia Spencer, Bill Cobbs, and Billy Magnussen.  The film was released on October 7, 2016, by Lionsgate Premiere.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Edmonton, Alberta</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Where was the telefilm shot that was based on the 1977 Katherine Paterson book?",
+        "reference": "Edmonton, Alberta",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The 1977 book *Bridge to Terabithia* by Katherine Paterson was adapted into a telefilm (television movie) in 1985. This production was shot in **Los Angeles, California**, specifically utilizing the **Hollywood Hills** and surrounding areas in the San Fernando Valley for the outdoor scenes. The story is set in the fictional town of Anderson, Indiana, but the filming took place entirely in the Los Angeles area.\n\n<answer>Los Angeles, California</answer>",
+            "tokens": 106,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 138.99
+}

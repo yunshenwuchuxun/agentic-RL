@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261126-141250-5a9ac9",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261126-141250-5a9ac9",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 18,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "851e6439f44e55eecd8d0ae494751c927b1fe964507c75e5709fd09fb2dab402",
+    "154c8df41aba1614e0af88f0bdbc3d2dc10e0e76789989a6c3c7c011bdb9309b",
+    "701ed18140eeba19a6367b42a737e0777d0a5bc15b15bd59d196ae2da6d6f9b5",
+    "7240d8c12e010b82e0622bcbfef7ecd4a9f53f017ae4e48a5c553406d16a5fea",
+    "ef98dac17ebd63387a8fae1845ba2bb83250cfd936ed87fb0305fd8a30374761",
+    "fe06ee435f2baa145d56dca77766523e9dc0b63062b40b042a498f3e7e4b10c4",
+    "22cafa0b53b364100303eed8e14121d98c5e05a2687d063f5f650b1672e6572b",
+    "776216f99c34dbd04b49299583cd78f11c8c7a443d6f0288b1f8b0c092ad2091"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Claire makes a 3 egg omelet every morning for breakfast.  How many dozens of eggs will she eat in 4 weeks?",
+        "reference": "She eats 3 eggs every day and there are 7 days in a week so she eats 3*7 = <<3*7=21>>21 eggs a week\nAfter 4 weeks she will have eaten 4*21 = <<4*21=84>>84 eggs\nThere are 12 eggs in 1 dozen and she'll eat 84 eggs so that's 84/12 = <<84/12=7>>7 dozen eggs\n#### 7",
+        "answer": "To find the total number of dozens of eggs Claire eats in 4 weeks, we follow these steps:\n\n1.  **Calculate the number of eggs eaten per week:**\n    Claire eats 3 eggs every day.\n    There are 7 days in a week.\n    $3 \\text{ eggs/day} \\times 7 \\text{ days/week} = 21 \\text{ eggs/week}$.\n\n2.  **Calculate the number of eggs eaten in 4 weeks:**\n    $21 \\text{ eggs/week} \\times 4 \\text{ weeks} = 84 \\text{ eggs}$.\n\n3.  **Convert the total number of eggs to dozens:**\n    There are 12 eggs in a dozen.\n    $84 \\text{ eggs} \\div 12 \\text{ eggs/dozen} = 7 \\text{ dozens}$.\n\n\\boxed{7}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, then another hour to walk the next two miles. If she wants her average speed to be 4 miles per hour, what speed (in miles per hour) does she need to walk the remaining distance?",
+        "reference": "First figure out how many hours it takes to hike a 12-mile trail at 4 mph by dividing the distance by the speed: 12 miles / 4 mph = <<12/4=3>>3 hours\nNext subtract the time Marissa already spent walking to find out how much time she has left: 3 hours - 1 hour - 1 hour = <<3-1-1=1>>1 hour\nNow figure out how much distance she has left by subtracting the distance she already traveled from the total distance: 12 miles - 4 miles - 2 miles = <<12-4-2=6>>6 miles\nNow divide the remaining distance by the remaining time to find out how fast in miles per hour Marissa has to travel: 6 miles / 1 hour = <<6/1=6>>6 mph\n#### 6",
+        "answer": "To find the required speed for the remaining part of the trail, let's break down the information given:\n\n1.  **Total Distance**: 12 miles.\n2.  **First Segment**:\n    *   Distance: 4 miles.\n    *   Time: 1 hour.\n3.  **Second Segment**:\n    *   Distance: 2 miles.\n    *   Time: 1 hour.\n4.  **Target Average Speed**: 4 miles per hour.\n\n**Step 1: Calculate the total time allowed.**\nThe formula for average speed is:\n$$ \\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} $$\n\nWe know the average speed must be 4 mph and the total distance is 12 miles.\n$$ 4 = \\frac{12}{\\text{Total Time}} $$\n$$ \\text{Total Time} = \\frac{12}{4} = 3 \\text{ hours} $$\n\n**Step 2: Calculate the time already spent.**\n*   Time for first 4 miles: 1 hour.\n*   Time for next 2 miles: 1 hour.\n*   Total time spent so far: $1 + 1 = 2$ hours.\n\n**Step 3: Calculate the remaining time available.**\n$$ \\text{Remaining Time} = \\text{Total Time} - \\text{Time Spent} $$\n$$ \\text{Remaining Time} = 3 - 2 = 1 \\text{ hour} $$\n\n**Step 4: Calculate the remaining distance.**\n*   Total Distance: 12 miles.\n*   Distance covered so far: $4 + 2 = 6$ miles.\n*   Remaining Distance: $12 -",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "I have 10 liters of orange drink that are two-thirds water and I wish to add it to 15 liters of pineapple drink that is three-fifths water. But as I pour it, I spill one liter of the orange drink. How much water is in the remaining 24 liters?",
+        "reference": "There are 15 x 3/5 = <<15*3/5=9>>9 liters of water from the 15 liters pineapple drink.\nAfter 1 liter of orange drink was spilled, there were 10 - 1 = <<10-1=9>>9 liters of orange drink left.\nOut of the 9 liters, 9 x 2/3 = <<9*2/3=6>>6 liters are water.\nThus, there are a total of 9 + 6 = <<9+6=15>>15 liters of water out of the 24 liters.\n#### 15",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Analyze the Orange Drink:**\n    *   Initial amount: 10 liters.\n    *   Water content: $\\frac{2}{3}$ of the total volume.\n    *   Water in orange drink: $10 \\times \\frac{2}{3} = \\frac{20}{3}$ liters.\n    *   Spilled amount: 1 liter.\n    *   Remaining orange drink: $10 - 1 = 9$ liters.\n    *   Water remaining in orange drink: Since the ratio of water to total volume remains constant (assuming the spill is random or proportional), we can calculate the remaining water as $\\frac{2}{3}$ of the remaining volume.\n    *   Remaining water from orange drink: $9 \\times \\frac{2}{3} = 6$ liters.\n    *   *Alternative calculation*: Total water was $\\frac{20}{3}$. If 1 liter is lost, the amount of water lost is $\\frac{2}{3}$ of 1 liter = $\\frac{2}{3}$ liters. Remaining water = $\\frac{20}{3} - \\frac{2}{3} = \\frac{18}{3} = 6$ liters.\n\n2.  **Analyze the Pineapple Drink:**\n    *   Amount: 15 liters.\n    *   Water content: $\\frac{3}{5}$ of the total volume.\n    *   Water in pineapple drink: $15 \\times \\frac{3}{5} = 9$ liters.\n    *   No spillage mentioned for this drink.\n\n3.  **Calculate Total Water:**\n    *   Total water = (Water from remaining orange drink) +",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Claire makes a 3 egg omelet every morning for breakfast.  How many dozens of eggs will she eat in 4 weeks?",
+        "reference": "She eats 3 eggs every day and there are 7 days in a week so she eats 3*7 = <<3*7=21>>21 eggs a week\nAfter 4 weeks she will have eaten 4*21 = <<4*21=84>>84 eggs\nThere are 12 eggs in 1 dozen and she'll eat 84 eggs so that's 84/12 = <<84/12=7>>7 dozen eggs\n#### 7",
+        "answer": "To find the total number of dozens of eggs Claire eats in 4 weeks, we follow these steps:\n\n1.  **Calculate the number of eggs eaten per week:**\n    Claire eats 3 eggs every day.\n    There are 7 days in a week.\n    $$3 \\text{ eggs/day} \\times 7 \\text{ days/week} = 21 \\text{ eggs/week}$$\n\n2.  **Calculate the number of eggs eaten in 4 weeks:**\n    $$21 \\text{ eggs/week} \\times 4 \\text{ weeks} = 84 \\text{ eggs}$$\n\n3.  **Convert the total number of eggs into dozens:**\n    There are 12 eggs in a dozen.\n    $$84 \\text{ eggs} \\div 12 \\text{ eggs/dozen} = 7 \\text{ dozens}$$\n\n\\boxed{7}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, then another hour to walk the next two miles. If she wants her average speed to be 4 miles per hour, what speed (in miles per hour) does she need to walk the remaining distance?",
+        "reference": "First figure out how many hours it takes to hike a 12-mile trail at 4 mph by dividing the distance by the speed: 12 miles / 4 mph = <<12/4=3>>3 hours\nNext subtract the time Marissa already spent walking to find out how much time she has left: 3 hours - 1 hour - 1 hour = <<3-1-1=1>>1 hour\nNow figure out how much distance she has left by subtracting the distance she already traveled from the total distance: 12 miles - 4 miles - 2 miles = <<12-4-2=6>>6 miles\nNow divide the remaining distance by the remaining time to find out how fast in miles per hour Marissa has to travel: 6 miles / 1 hour = <<6/1=6>>6 mph\n#### 6",
+        "answer": "To find the speed Marissa needs for the remaining part of the trail, let's break down the information given:\n\n1.  **Total Distance**: 12 miles.\n2.  **Goal Average Speed**: 4 miles per hour.\n3.  **First Segment**:\n    *   Distance: 4 miles.\n    *   Time: 1 hour.\n4.  **Second Segment**:\n    *   Distance: 2 miles.\n    *   Time: 1 hour.\n5.  **Remaining Segment**:\n    *   Distance: Total Distance - (Distance of Segment 1 + Distance of Segment 2) = $12 - (4 + 2) = 6$ miles.\n\n**Step 1: Calculate the total time required to achieve the average speed.**\nThe formula for average speed is $\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}$.\nRearranging for Total Time:\n$$ \\text{Total Time} = \\frac{\\text{Total Distance}}{\\text{Average Speed}} = \\frac{12 \\text{ miles}}{4 \\text{ mph}} = 3 \\text{ hours} $$\n\n**Step 2: Calculate the time already spent.**\nTime spent on the first segment = 1 hour.\nTime spent on the second segment = 1 hour.\nTotal time spent so far = $1 + 1 = 2$ hours.\n\n**Step 3: Calculate the time remaining.**\n$$ \\text{Time Remaining} = \\text{Total Time Required} - \\text{Time Spent} $$\n$$ \\text{Time Remaining} = 3 \\text{ hours} - 2 \\text{ hours} = 1 \\text{ hour} $$\n\n**",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "I have 10 liters of orange drink that are two-thirds water and I wish to add it to 15 liters of pineapple drink that is three-fifths water. But as I pour it, I spill one liter of the orange drink. How much water is in the remaining 24 liters?",
+        "reference": "There are 15 x 3/5 = <<15*3/5=9>>9 liters of water from the 15 liters pineapple drink.\nAfter 1 liter of orange drink was spilled, there were 10 - 1 = <<10-1=9>>9 liters of orange drink left.\nOut of the 9 liters, 9 x 2/3 = <<9*2/3=6>>6 liters are water.\nThus, there are a total of 9 + 6 = <<9+6=15>>15 liters of water out of the 24 liters.\n#### 15",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Analyze the Orange Drink:**\n    *   Initial volume: 10 liters.\n    *   Water content: $\\frac{2}{3}$ of the total volume.\n    *   Amount of water in orange drink: $10 \\times \\frac{2}{3} = \\frac{20}{3}$ liters.\n    *   Spilled amount: 1 liter.\n    *   Remaining orange drink volume: $10 - 1 = 9$ liters.\n    *   *Crucial Note*: When liquid is spilled, the concentration of water remains the same. The water lost is proportional to the volume lost.\n    *   Water remaining in orange drink: $9 \\times \\frac{2}{3} = 6$ liters.\n    *   Alternatively, calculate water lost: $1 \\times \\frac{2}{3} = \\frac{2}{3}$ liters. Remaining water: $\\frac{20}{3} - \\frac{2}{3} = \\frac{18}{3} = 6$ liters.\n\n2.  **Analyze the Pineapple Drink:**\n    *   Volume: 15 liters.\n    *   Water content: $\\frac{3}{5}$ of the total volume.\n    *   Amount of water in pineapple drink: $15 \\times \\frac{3}{5} = 9$ liters.\n    *   No spillage is mentioned for this drink.\n\n3.  **Calculate Total Water:**\n    *   Total water = (Water remaining in orange drink) + (Water in pineapple drink)\n    *   Total water = $6 + 9 = 15$ liters.\n\n4.  **Verify Total",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 239.04
+}

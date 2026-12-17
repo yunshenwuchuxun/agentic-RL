@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-200101-1f6a74",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-200101-1f6a74",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 121,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "b3961d14053d10d144900d3c9933e6feb82cd4c29bcfb760e8ec2c9aec18dce9",
+    "7a79da6f9180ba86c27323bc567d1ffccac4c6917837e2392e63ecd7ed614c24",
+    "1cccf292fc66a7ada2c99df24e69fb414f26da86719384d80245eb964f3ad0ce",
+    "67aad8ea1a02fa71c4f1ec3113ad7fa5aaf003c1e077872a4a8cca020d67357e",
+    "6681b8e0f2abf7a9433078fa0f5dc6be495c2eb8934b873704046b64d44048a9",
+    "d0798145442485f3c0cfcdfd90a7ce1c5d2eb7496d997bc8c3423c1b8e99e49e"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "Morisette and Kael were asked to bring fruits. Morisette brought 5 apples and 8 oranges, while Kael brought twice the amount of apples and half the number of oranges than Morisette. How many fruits do they have in total?",
+        "reference": "Kael brought 5 x 2 = <<5*2=10>>10 apples.\nAnd he also brought 8 / 2 = <<8/2=4>>4 oranges.\nTherefore, Kael and Morisette brought 5 + 10 + 8 + 4 = <<5+10+8+4=27>>27 fruits in total.\n#### 27",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\nmorisette_apples = 5\nmorisette_oranges = 8\n\nkael_apples = morisette_apples * 2\nkael_oranges = morisette_oranges / 2\n\ntotal_fruits = morisette_apples + morisette_oranges + kael_apples + kael_oranges\nprint(total_fruits)\n</python>",
+            "tokens": 82,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "27.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of fruits is 27.\n\n\\boxed{27}",
+            "tokens": 18,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "Morisette and Kael were asked to bring fruits. Morisette brought 5 apples and 8 oranges, while Kael brought twice the amount of apples and half the number of oranges than Morisette. How many fruits do they have in total?",
+        "reference": "Kael brought 5 x 2 = <<5*2=10>>10 apples.\nAnd he also brought 8 / 2 = <<8/2=4>>4 oranges.\nTherefore, Kael and Morisette brought 5 + 10 + 8 + 4 = <<5+10+8+4=27>>27 fruits in total.\n#### 27",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Morisette's fruits\nmorisette_apples = 5\nmorisette_oranges = 8\nmorisette_total = morisette_apples + morisette_oranges\n\n# Kael's fruits\n# Twice the amount of apples than Morisette\nkael_apples = 2 * morisette_apples\n# Half the number of oranges than Morisette\nkael_oranges = morisette_oranges / 2\nkael_total = kael_apples + kael_oranges\n\n# Total fruits\ntotal_fruits = morisette_total + kael_total\nprint(total_fruits)\n</python>",
+            "tokens": 139,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "27.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of fruits is 27.\n\n\\boxed{27}",
+            "tokens": 18,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Morisette and Kael were asked to bring fruits. Morisette brought 5 apples and 8 oranges, while Kael brought twice the amount of apples and half the number of oranges than Morisette. How many fruits do they have in total?",
+        "reference": "Kael brought 5 x 2 = <<5*2=10>>10 apples.\nAnd he also brought 8 / 2 = <<8/2=4>>4 oranges.\nTherefore, Kael and Morisette brought 5 + 10 + 8 + 4 = <<5+10+8+4=27>>27 fruits in total.\n#### 27",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of fruits, let's break down the counts for each person based on the information provided.\n\n**1. Calculate Morisette's fruits:**\n*   Apples: 5\n*   Oranges: 8\n*   Total for Morisette = $5 + 8 = 13$ fruits.\n\n**2. Calculate Kael's fruits:**\n*   **Apples:** Kael brought twice the amount of apples as Morisette.\n    *   Calculation: $2 \\times 5 = 10$ apples.\n*   **Oranges:** Kael brought half the number of oranges as Morisette.\n    *   Calculation: $\\frac{1}{2} \\times 8 = 4$ oranges.\n*   Total for Kael = $10 + 4 = 14$ fruits.\n\n**3. Calculate the total number",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 270.51
+}

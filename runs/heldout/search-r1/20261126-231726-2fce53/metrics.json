@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-231726-2fce53",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-231726-2fce53",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 270,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab3d69255429969a97a81c9",
+    "5ac5199a5542994611c8b38a",
+    "5ae048a255429924de1b708e",
+    "5a9068a95542990a98493621",
+    "5adf9dc3554299025d62a2e6",
+    "5ae406245542995dadf242e2"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "To which aircraft carrier was the VMF-213 Marine Fighting Squadron assigned to durning World War II?",
+        "reference": "USS Essex",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>VMF-213 Marine Fighting Squadron aircraft carrier World War II</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "VMF-213: Marine Fighting Squadron 213 (VMF-213) was a reserve fighter squadron in the United States Marine Corps.  Nicknamed the \"Hell Hawks\", the squadron fought during World War II in the Philippines and at the battles of Iwo Jima and Okinawa.  With its assignment to the USS Essex (CV-9) and \"Air Group 4\", VMF-213 along with VMF-124 was one of the first two Marine squadrons to augment carrier air groups during World War II.  The squadron was credited with downing 117 enemy aircraft during the war.\n\nVMF-512: Marine Fighting Squadron 512 (VMF-512) was a fighter squadron of the United States Marine Corps during World War II.  The squadron was aircraft carrier during the last year of the war and supported combat operations during the Okinawa and the Battle of Balikpapan (1945).  Following the end of World War II they were deactivated on 10 March 1946 and remain in an inactive status today.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>USS Essex (CV-9)</answer>",
+            "tokens": 13,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "To which aircraft carrier was the VMF-213 Marine Fighting Squadron assigned to durning World War II?",
+        "reference": "USS Essex",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>VMF-213 assigned aircraft carrier World War II</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "VMF-213: Marine Fighting Squadron 213 (VMF-213) was a reserve fighter squadron in the United States Marine Corps.  Nicknamed the \"Hell Hawks\", the squadron fought during World War II in the Philippines and at the battles of Iwo Jima and Okinawa.  With its assignment to the USS Essex (CV-9) and \"Air Group 4\", VMF-213 along with VMF-124 was one of the first two Marine squadrons to augment carrier air groups during World War II.  The squadron was credited with downing 117 enemy aircraft during the war.\n\nVMF-512: Marine Fighting Squadron 512 (VMF-512) was a fighter squadron of the United States Marine Corps during World War II.  The squadron was aircraft carrier during the last year of the war and supported combat operations during the Okinawa and the Battle of Balikpapan (1945).  Following the end of World War II they were deactivated on 10 March 1946 and remain in an inactive status today.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>USS Essex (CV-9)</answer>",
+            "tokens": 13,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "To which aircraft carrier was the VMF-213 Marine Fighting Squadron assigned to durning World War II?",
+        "reference": "USS Essex",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "VMF-213 (Marine Fighter Squadron 213) was assigned to the aircraft carrier **USS Enterprise** (CV-6) during World War II.\n\nThe squadron was part of the 2nd Marine Aircraft Group (2nd MAG) and served aboard Enterprise from its activation in 1942 until the end of the war. They were instrumental in several major operations, including the Battle of Midway, the Guadalcanal campaign, and the Battle of the Philippine Sea.\n\n<answer>USS Enterprise</answer>",
+            "tokens": 113,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 182.95
+}

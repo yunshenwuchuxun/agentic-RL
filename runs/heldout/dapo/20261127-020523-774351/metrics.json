@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-020523-774351",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-020523-774351",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 234,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "393b992899f7f10740dc00b2070878ca72a2bf285b90467f8c73d3aca5ab4a52",
+    "7716dfeb1725b3fbb65f357ed7842dd47562b35060969ceb102397b6cc9d8ab7",
+    "029ef1d7713b4f7c2f68f29e8647a5c114d0e1d155a155deadd809e17dece717",
+    "766b9e06dcb74b37db25066a19a6ef675d86b55461e76e497ccd0fc1c2121d79",
+    "664927c9965ff5ad2b75b556ae51e0ddc812e7b7e372d06952005656f6ca4683",
+    "819a8794c42af423e265cdbf4704bed6a30ce802a56d961439106456ccc89146",
+    "344f259f27823e6e3ee93d41baf8ec2e754d060893eebc8fd3cdbac4e6e79788",
+    "8e2693d6c9f71919efc5b114804e03d91e220571db0109a9ce79f7627b0e1fdd"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes.  He eats twice as much as his girlfriend.  He eats 6 per day.  If a vine can produce 3 tomatoes per week how many vines does he need?",
+        "reference": "His girlfriend eats 6/2=<<6/2=3>>3 tomatoes per day\nSo together they eat 6+3=<<6+3=9>>9 tomatoes a day\nThat means they eat 9*7=<<9*7=63>>63 tomatoes a day\nSo he needs 63/3=<<63/3=21>>21 tomato vines\n#### 21",
+        "answer": "To find the number of vines Steve needs, let's break down the information step-by-step:\n\n1.  **Calculate Steve's daily consumption:**\n    The problem states Steve eats 6 tomatoes per day.\n\n2.  **Calculate the total daily consumption for both Steve and his girlfriend:**\n    Steve eats twice as much as his girlfriend.\n    Let $G$ be the amount the girlfriend eats.\n    $S = 2 \\times G$\n    $6 = 2 \\times G \\implies G = 3$ tomatoes per day.\n    Total daily consumption = Steve's amount + Girlfriend's amount\n    Total daily = $6 + 3 = 9$ tomatoes per day.\n\n3.  **Calculate the total weekly consumption:**\n    There are 7 days in a week.\n    Total weekly consumption = $9 \\text{ tomatoes/day} \\times 7 \\text{ days/week} = 63$ tomatoes per week.\n\n4.  **Calculate the number of vines needed:**\n    One vine produces 3 tomatoes per week.\n    Number of vines = $\\frac{\\text{Total weekly consumption}}{\\text{Production per vine}}$\n    Number of vines = $\\frac{63}{3} = 21$.\n\nSteve needs 21 vines.\n\n\\boxed{21}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "John orders some pizzas to share with his friends.  There are 20 friends in total, and John wants to make sure each can have 4 slices.  Pizzas are only sold sliced into 8 portions.  How many Pizzas does John need to order?",
+        "reference": "John's 20 friends each need 4 slices, so that means 4*20= <<4*20=80>>80 slices are needed\nEach pizza has 8 slices, so to get 80 slices in total 80/8= <<80/8=10>>10 pizzas are needed\n#### 10",
+        "answer": "To find the number of pizzas John needs to order, let's break down the requirements:\n\n1.  **Calculate the total number of slices needed:**\n    There are 20 friends (including John? The problem says \"share with his friends\" and \"20 friends in total\". Usually, this implies 20 people eating. If it meant 20 friends *plus* John, it would say \"20 friends and John\". Let's assume the group size is 20 people based on the phrasing \"20 friends in total\" acting as the group to be fed).\n    Each person needs 4 slices.\n    Total slices = $20 \\text{ people} \\times 4 \\text{ slices/person} = 80 \\text{ slices}$.\n\n2.  **Calculate the number of pizzas required:**\n    Each pizza has 8 slices.\n    Number of pizzas = $\\frac{\\text{Total slices}}{\\text{Slices per pizza}} = \\frac{80}{8} = 10$.\n\nSince 10 is a whole number, John needs exactly 10 pizzas.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Ram uses a lot of pens. He discovered that he can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and then uses them to make new pens when the ink runs low, how many total pens does he get to have?",
+        "reference": "He can make 5 pens when the 25 run low because 25 / 5 = <<25/5=5>>5\nHe can make 1 pen when the ink in the re-made pens runs low because 5 / 1 = <<5/1=5>>5\nHe will have 31 total pens because 25 + 5 + 1 = <<25+5+1=31>>31\n#### 31",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Initial Pens**: Ram starts with 25 full pens.\n2.  **Exchange Rate**: 5 empty pens = 1 full pen.\n3.  **Process**:\n    *   Ram uses the 25 pens until they are all empty.\n    *   He now has 25 empty pens.\n    *   He exchanges these 25 empty pens for new full pens: $25 \\div 5 = 5$ new pens.\n    *   He uses these 5 new pens until they are empty.\n    *   He now has 5 empty pens.\n    *   He exchanges these 5 empty pens for new full pens: $5 \\div 5 = 1$ new pen.\n    *   He uses this 1 new pen until it is empty.\n    *   He now has 1 empty pen.\n    *   He cannot exchange 1 empty pen for a full pen (needs 5).\n\n4.  **Total Count**:\n    *   Initial pens: 25\n    *   First batch of new pens: 5\n    *   Second batch of new pens: 1\n    *   Total pens obtained: $25 + 5 + 1 = 31$.\n\n\\boxed{31}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Steve decides to start eating more tomatoes and decides to grows his own cherry tomatoes.  He eats twice as much as his girlfriend.  He eats 6 per day.  If a vine can produce 3 tomatoes per week how many vines does he need?",
+        "reference": "His girlfriend eats 6/2=<<6/2=3>>3 tomatoes per day\nSo together they eat 6+3=<<6+3=9>>9 tomatoes a day\nThat means they eat 9*7=<<9*7=63>>63 tomatoes a day\nSo he needs 63/3=<<63/3=21>>21 tomato vines\n#### 21",
+        "answer": "Here is the step-by-step calculation:\n\n1.  **Calculate Steve's daily consumption:**\n    The problem states Steve eats 6 tomatoes per day.\n\n2.  **Calculate the girlfriend's daily consumption:**\n    Steve eats twice as much as his girlfriend.\n    Let $G$ be the girlfriend's consumption.\n    $6 = 2 \\times G$\n    $G = 3$ tomatoes per day.\n\n3.  **Calculate the total daily consumption:**\n    Total = Steve's consumption + Girlfriend's consumption\n    Total = $6 + 3 = 9$ tomatoes per day.\n\n4.  **Calculate the total weekly consumption:**\n    There are 7 days in a week.\n    Weekly Total = $9 \\text{ tomatoes/day} \\times 7 \\text{ days/week} = 63$ tomatoes per week.\n\n5.  **Calculate the number of vines needed:**\n    One vine produces 3 tomatoes per week.\n    Number of vines = $\\frac{\\text{Weekly Total}}{\\text{Production per vine}}$\n    Number of vines = $\\frac{63}{3} = 21$.\n\n\\boxed{21}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "John orders some pizzas to share with his friends.  There are 20 friends in total, and John wants to make sure each can have 4 slices.  Pizzas are only sold sliced into 8 portions.  How many Pizzas does John need to order?",
+        "reference": "John's 20 friends each need 4 slices, so that means 4*20= <<4*20=80>>80 slices are needed\nEach pizza has 8 slices, so to get 80 slices in total 80/8= <<80/8=10>>10 pizzas are needed\n#### 10",
+        "answer": "To determine how many pizzas John needs to order, let's break down the problem step by step:\n\n1.  **Calculate the total number of slices needed:**\n    *   There are 20 friends.\n    *   John also needs a slice (since he is ordering to share *with* his friends, implying he is part of the group eating, or at least the problem asks for the total capacity for the group). However, standard word problems of this type usually imply \"each person in the group including the host\" or simply \"each of the 20 friends\". Let's re-read carefully: \"John orders some pizzas to share with his friends. There are 20 friends in total, and John wants to make sure each can have 4 slices.\"\n    *   The phrase \"each can have\" refers to the people mentioned in the context of sharing. Usually, this includes John. So, the total number of people is $20 \\text{ (friends)} + 1 \\text{ (John)} = 21$ people.\n    *   Each person wants 4 slices.\n    *   Total slices needed = $21 \\times 4 = 84$ slices.\n\n    *Alternative Interpretation:* If \"each\" refers only to the 20 friends, then total slices = $20 \\times 4 = 80$. Let's calculate for both scenarios to see which yields a standard integer result or if the context implies John eats too. \"Share with his friends\" implies a group activity. If John doesn't eat, he wouldn't need to order enough for himself. It is most logical that John eats one of the portions.\n    Let's assume the group size is 21 (John + 20 friends).\n    Total slices = $21 \\times 4 =",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Ram uses a lot of pens. He discovered that he can save money by mixing the ink from five empty pens to make one full pen. If he buys 25 pens and then uses them to make new pens when the ink runs low, how many total pens does he get to have?",
+        "reference": "He can make 5 pens when the 25 run low because 25 / 5 = <<25/5=5>>5\nHe can make 1 pen when the ink in the re-made pens runs low because 5 / 1 = <<5/1=5>>5\nHe will have 31 total pens because 25 + 5 + 1 = <<25+5+1=31>>31\n#### 31",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Initial Pens**: Ram starts with 25 full pens.\n2.  **Exchange Rate**: 5 empty pens = 1 full pen.\n3.  **Process**:\n    *   Ram uses the 25 pens until they are all empty.\n    *   He now has 25 empty pens.\n    *   He exchanges these 25 empty pens for new full pens: $25 \\div 5 = 5$ new pens.\n    *   He uses these 5 new pens until they are empty.\n    *   He now has 5 empty pens.\n    *   He exchanges these 5 empty pens for new full pens: $5 \\div 5 = 1$ new pen.\n    *   He uses this 1 new pen until it is empty.\n    *   He now has 1 empty pen.\n    *   He cannot exchange 1 empty pen for a full pen (he needs 5).\n    *   The process stops here.\n\n4.  **Calculation**:\n    *   First batch: 25 pens used.\n    *   Second batch: 5 pens used.\n    *   Third batch: 1 pen used.\n    *   Total pens obtained = $25 + 5 + 1 = 31$.\n\n\\boxed{31}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L4",
+  "seconds": 419.76
+}

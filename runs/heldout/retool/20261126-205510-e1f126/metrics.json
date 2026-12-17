@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-205510-e1f126",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-205510-e1f126",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 133,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "97d15f62f0f0ad0951a1aaf8ee809f94824e3c116b662b16fa83e65e16f1532a",
+    "cbe97dcd42db7392415a050f1dd99f430dfe2402c5ad3c250028934e8d5c48d5",
+    "c9fe583ec68ea08cb94acabcae6b7496131388bfaa128e15a9e250b162cd8147",
+    "da2442d2010e8ea52365576c7dae34ac2c497dc544ecfd76bf96238f7962e5fa",
+    "8f20370a7abda8db3fb9b55ace4250a04b10511ac26f7a402df8980d2e7d8c23",
+    "b1d6f8eda92424dbad56ea3ac1a4b426d51213dc8b3c603478c6de0e7bb18f1d"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "On Monday, Walt walked 4 miles. Tuesday, he walked 6 times as many miles as he walked on Monday. His total mileage Monday through Wednesday was 41 miles. How many miles did he walk on Wednesday?",
+        "reference": "Walt’s Tuesday walk was 4*6 = <<4*6=24>>24 miles.\nWalt’s Monday and Tuesday walk were 4+24 = <<4+24=28>>28 miles combined.\nWalt’s Wednesday walk was 41-28 = <<41-28=13>>13 miles.\n#### 13",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>monday = 4\ntuesday = 6 * monday\ntotal = 41\nwednesday = total - monday - tuesday\nprint(wednesday)</python>",
+            "tokens": 37,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "13",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Walt walked 13 miles on Wednesday.\n\n\\boxed{13}",
+            "tokens": 18,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "On Monday, Walt walked 4 miles. Tuesday, he walked 6 times as many miles as he walked on Monday. His total mileage Monday through Wednesday was 41 miles. How many miles did he walk on Wednesday?",
+        "reference": "Walt’s Tuesday walk was 4*6 = <<4*6=24>>24 miles.\nWalt’s Monday and Tuesday walk were 4+24 = <<4+24=28>>28 miles combined.\nWalt’s Wednesday walk was 41-28 = <<41-28=13>>13 miles.\n#### 13",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Miles walked on Monday\nmonday_miles = 4\n\n# Miles walked on Tuesday (6 times Monday)\ntuesday_miles = 6 * monday_miles\n\n# Total miles from Monday to Wednesday\ntotal_miles = 41\n\n# Calculate Wednesday's miles\nwednesday_miles = total_miles - monday_miles - tuesday_miles\n\nprint(wednesday_miles)\n</python>",
+            "tokens": 89,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "13",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{13}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "On Monday, Walt walked 4 miles. Tuesday, he walked 6 times as many miles as he walked on Monday. His total mileage Monday through Wednesday was 41 miles. How many miles did he walk on Wednesday?",
+        "reference": "Walt’s Tuesday walk was 4*6 = <<4*6=24>>24 miles.\nWalt’s Monday and Tuesday walk were 4+24 = <<4+24=28>>28 miles combined.\nWalt’s Wednesday walk was 41-28 = <<41-28=13>>13 miles.\n#### 13",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the number of miles Walt walked on Wednesday, let's break down the information given for each day:\n\n1.  **Monday**: Walt walked **4** miles.\n2.  **Tuesday**: He walked 6 times as many miles as on Monday.\n    *   Calculation: $4 \\times 6 = 24$ miles.\n3.  **Total (Monday through Wednesday)**: The total mileage is **41** miles.\n\nLet $W$ be the miles walked on Wednesday.\nThe sum of the miles walked on Monday, Tuesday, and Wednesday is:\n$$ \\text{Monday} + \\text{Tuesday} + \\text{Wednesday} = \\text{Total} $$\n$$ 4 + 24 + W = 41 $$\n\nCombine the known values:\n$$ 28 + W = 41 $$\n\nSolve for $W$:\n$$",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 273.98
+}

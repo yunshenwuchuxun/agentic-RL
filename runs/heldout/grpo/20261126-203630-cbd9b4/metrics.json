@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-203630-cbd9b4",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261126-203630-cbd9b4",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 74,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "3648f6a30167875e37d01576e277c35c117cb04c9585599661d59aadee37d391",
+    "b4e8c56a805f1fcc484b8e03e6074c43f4b7c5df6dc44df00983e12a04144959",
+    "d773e7952a94ec27388fbffc27db2d4920a3ac747e39146b7a2bd7e5072e79f8",
+    "100d7f43fdf5ead90d91c008ff476d016d2159d3877d4a98e664df4bb92ca70f",
+    "96b496fa124d5d45b285d43871563e5098178881a40c111235b70f8e7f14fd51",
+    "40c374ea90760ff260995cbb7e2149ee9fc7962c732a5708a2154596540e8e59",
+    "7d0805096549d33a103907c32627162d154f3f5feafc9086fb9c6fffeb525fa4",
+    "5bcf7f5517b45dc3f3ac254874a4247161dc29d8df56510abd921338954cfe9b"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Artie has a flower stand at the Farmers Market. He sells three kinds of flowers: marigolds, petunias and begonias. He usually sells marigolds for $2.74 per pot, petunias for $1.87 per pot and begonias for $2.12 per pot. Artie has no change today, so he has decided to round all his prices to the nearest dollar. If Artie sells 12 pots of marigolds, 9 pots of petunias and 17 pots of begonias, how much will he make?",
+        "reference": "Artie will round his marigolds up from $2.74 to $3, since the number following the 2 is 5 or higher.\nArtie will round his petunias up from $1.87 to $2, since the number following the 1 is 5 or higher.\nArtie will round his begonias down from $2.12 to $2, since the number following the 2 is less than 5.\nArtie sells 12 marigolds x $3 = $<<12*3=36>>36\nArtie sells 9 petunias x $2 = $<<9*2=18>>18\nArtie sells 17 begonias x $2 = $<<17*2=34>>34\nAltogether, Artie will make $36 + $18 + $34 = $<<36+18+34=88>>88\n#### 88",
+        "answer": "To find out how much Artie will make, we need to follow these steps:\n\n1.  **Round the prices to the nearest dollar:**\n    *   Marigolds: $\\$2.74$ rounds to $\\$3$ (since $0.74 \\ge 0.5$).\n    *   Petunias: $\\$1.87$ rounds to $\\$2$ (since $0.87 \\ge 0.5$).\n    *   Begonias: $\\$2.12$ rounds to $\\$2$ (since $0.12 < 0.5$).\n\n2.  **Calculate the total revenue for each type of flower:**\n    *   Marigolds: $12 \\text{ pots} \\times \\$3/\\text{pot} = \\$36$.\n    *   Petunias: $9 \\text{ pots} \\times \\$2/\\text{pot} = \\$18$.\n    *   Begonias: $17 \\text{ pots} \\times \\$2/\\text{pot} = \\$34$.\n\n3.  **Sum the totals:**\n    *   Total = $36 + 18 + 34$.\n    *   $36 + 18 = 54$.\n    *   $54 + 34 = 88$.\n\nArtie will make $\\$88$.\n\n\\boxed{88}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Luke is spending time at the beach building sandcastles. He eventually notices that each level of a sandcastle will have half the square footage as the level below it. If he makes a 4 leveled sandcastle where the top level has a square footage of 16, what is the average square footage of a level?",
+        "reference": "Level 3 is 32 square feet because 16 x 2 = <<16*2=32>>32\nLevel 2 is 64 square feet because 32 x 2 = <<32*2=64>>64\nLevel 1 is 128 square feet because 64 x 2 = <<64*2=128>>128\nThe four levels total to 240 square feet because 128 + 64 + 32 + 16 = <<128+64+32+16=240>>240\nThe average square footage of a level is 60 because 240 / 4 = <<240/4=60>>60\n#### 60",
+        "answer": "To find the average square footage of a level, we first need to determine the square footage of each of the 4 levels.\n\nThe problem states:\n1.  There are 4 levels.\n2.  Each level has half the square footage of the level below it.\n3.  The top level (Level 4) has a square footage of 16.\n\nLet's calculate the square footage for each level, starting from the top and working down:\n\n*   **Level 4 (Top):** Given as **16**.\n*   **Level 3:** Half of Level 4.\n    $16 / 2 = 8$\n*   **Level 2:** Half of Level 3.\n    $8 / 2 = 4$\n*   **Level 1 (Bottom):** Half of Level 2.\n    $4 / 2 = 2$\n\nThe square footages for the four levels are: 16, 8, 4, and 2.\n\nNow, we calculate the average:\n$$ \\text{Average} = \\frac{\\text{Sum of all levels}}{\\text{Number of levels}} $$\n$$ \\text{Sum} = 16 + 8 + 4 + 2 = 30 $$\n$$ \\text{Average} = \\frac{30}{4} = 7.5 $$\n\n\\boxed{7.5}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "Cecilia just bought a new puppy. According to her veterinarian, she has to feed the puppy 1 cup of dog food every day for the first 180 days. Then she has to feed the puppy 2 cups of dog food every day for the rest of its life. If one bag of dog food contains 110 cups, how many bags of dog food will Cecilia use in the first year?",
+        "reference": "The number of cups of dog food given for the first 180 days is 180 * 1 = <<180*1=180>>180 cups\nThe number of days left in the year is 365 - 180 = <<365-180=185>>185\nThe number of cups of dog food given for the rest of the first year is 185 * 2 = <<185*2=370>>370 cups\nThe total number of cups given in the first year is 180 + 370 = <<180+370=550>>550 cups\nThe number of bags of dog food used in the first year is 550 / 110 = <<550/110=5>>5 bags\n#### 5",
+        "answer": "To find the number of bags of dog food Cecilia will use in the first year, we need to calculate the total cups of food consumed in 365 days and then divide by the number of cups per bag.\n\n1.  **Calculate food consumption for the first 180 days:**\n    *   Daily amount: 1 cup\n    *   Duration: 180 days\n    *   Total cups = $1 \\times 180 = 180$ cups.\n\n2.  **Calculate food consumption for the remaining days in the first year:**\n    *   Total days in a year: 365\n    *   Days remaining = $365 - 180 = 185$ days.\n    *   Daily amount: 2 cups\n    *   Total cups = $2 \\times 185 = 370$ cups.\n\n3.  **Calculate total food consumption for the first year:**\n    *   Total cups = $180 + 370 = 550$ cups.\n\n4.  **Calculate the number of bags needed:**\n    *   Cups per bag: 110\n    *   Number of bags = $\\frac{550}{110} = 5$.\n\n\\boxed{5}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Artie has a flower stand at the Farmers Market. He sells three kinds of flowers: marigolds, petunias and begonias. He usually sells marigolds for $2.74 per pot, petunias for $1.87 per pot and begonias for $2.12 per pot. Artie has no change today, so he has decided to round all his prices to the nearest dollar. If Artie sells 12 pots of marigolds, 9 pots of petunias and 17 pots of begonias, how much will he make?",
+        "reference": "Artie will round his marigolds up from $2.74 to $3, since the number following the 2 is 5 or higher.\nArtie will round his petunias up from $1.87 to $2, since the number following the 1 is 5 or higher.\nArtie will round his begonias down from $2.12 to $2, since the number following the 2 is less than 5.\nArtie sells 12 marigolds x $3 = $<<12*3=36>>36\nArtie sells 9 petunias x $2 = $<<9*2=18>>18\nArtie sells 17 begonias x $2 = $<<17*2=34>>34\nAltogether, Artie will make $36 + $18 + $34 = $<<36+18+34=88>>88\n#### 88",
+        "answer": "First, let's round the prices of each flower to the nearest dollar as Artie has decided to do:\n\n1.  **Marigolds**: The price is $\\$2.74$. Since the decimal part $.74$ is greater than or equal to $.50$, we round up to $\\$3$.\n2.  **Petunias**: The price is $\\$1.87$. Since the decimal part $.87$ is greater than or equal to $.50$, we round up to $\\$2$.\n3.  **Begonias**: The price is $\\$2.12$. Since the decimal part $.12$ is less than $.50$, we round down to $\\$2$.\n\nNext, calculate the total revenue for each type of flower based on the number of pots sold:\n\n1.  **Marigolds**: $12 \\text{ pots} \\times \\$3/\\text{pot} = \\$36$.\n2.  **Petunias**: $9 \\text{ pots} \\times \\$2/\\text{pot} = \\$18$.\n3.  **Begonias**: $17 \\text{ pots} \\times \\$2/\\text{pot} = \\$34$.\n\nFinally, sum the totals to find out how much Artie will make:\n$$36 + 18 + 34 = 88$$\n\n\\boxed{88}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Luke is spending time at the beach building sandcastles. He eventually notices that each level of a sandcastle will have half the square footage as the level below it. If he makes a 4 leveled sandcastle where the top level has a square footage of 16, what is the average square footage of a level?",
+        "reference": "Level 3 is 32 square feet because 16 x 2 = <<16*2=32>>32\nLevel 2 is 64 square feet because 32 x 2 = <<32*2=64>>64\nLevel 1 is 128 square feet because 64 x 2 = <<64*2=128>>128\nThe four levels total to 240 square feet because 128 + 64 + 32 + 16 = <<128+64+32+16=240>>240\nThe average square footage of a level is 60 because 240 / 4 = <<240/4=60>>60\n#### 60",
+        "answer": "To find the average square footage of a level, we first need to determine the square footage of each of the 4 levels.\n\nThe problem states:\n1.  There are 4 levels.\n2.  Each level has half the square footage of the level below it.\n3.  The top level (Level 4) has a square footage of 16.\n\nLet's calculate the square footage for each level, starting from the top and working down:\n\n*   **Level 4 (Top):** Given as **16**.\n*   **Level 3:** Half of Level 4.\n    $16 / 2 = 8$\n*   **Level 2:** Half of Level 3.\n    $8 / 2 = 4$\n*   **Level 1 (Bottom):** Half of Level 2.\n    $4 / 2 = 2$\n\nThe square footages for the four levels are: 16, 8, 4, and 2.\n\nNow, we calculate the average:\n$$ \\text{Average} = \\frac{\\text{Sum of all levels}}{\\text{Number of levels}} $$\n$$ \\text{Sum} = 16 + 8 + 4 + 2 = 30 $$\n$$ \\text{Average} = \\frac{30}{4} = 7.5 $$\n\n\\boxed{7.5}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "Cecilia just bought a new puppy. According to her veterinarian, she has to feed the puppy 1 cup of dog food every day for the first 180 days. Then she has to feed the puppy 2 cups of dog food every day for the rest of its life. If one bag of dog food contains 110 cups, how many bags of dog food will Cecilia use in the first year?",
+        "reference": "The number of cups of dog food given for the first 180 days is 180 * 1 = <<180*1=180>>180 cups\nThe number of days left in the year is 365 - 180 = <<365-180=185>>185\nThe number of cups of dog food given for the rest of the first year is 185 * 2 = <<185*2=370>>370 cups\nThe total number of cups given in the first year is 180 + 370 = <<180+370=550>>550 cups\nThe number of bags of dog food used in the first year is 550 / 110 = <<550/110=5>>5 bags\n#### 5",
+        "answer": "To find the number of bags of dog food Cecilia will use in the first year, we need to calculate the total cups of food consumed in 365 days and then divide by the number of cups per bag.\n\n1.  **Calculate food consumption for the first 180 days:**\n    *   Daily amount: 1 cup\n    *   Duration: 180 days\n    *   Total cups = $1 \\times 180 = 180$ cups.\n\n2.  **Calculate food consumption for the remaining days in the first year:**\n    *   Total days in a year: 365\n    *   Remaining days = $365 - 180 = 185$ days.\n    *   Daily amount: 2 cups\n    *   Total cups = $2 \\times 185 = 370$ cups.\n\n3.  **Calculate total food consumption for the first year:**\n    *   Total cups = $180 + 370 = 550$ cups.\n\n4.  **Calculate the number of bags needed:**\n    *   Cups per bag: 110\n    *   Number of bags = $\\frac{550}{110} = 5$.\n\n\\boxed{5}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L40S",
+  "seconds": 305.17
+}

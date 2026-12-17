@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-005754-4c0f73",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-005754-4c0f73",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 312,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae1801955429901ffe4aec4",
+    "5a76387d554299109176e6ba",
+    "5abd0d635542992ac4f381b8",
+    "5ae68fcb5542992ae0d1635b",
+    "5ab28b12554299449642c8ee",
+    "5a7133565542994082a3e65c"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Where is the Cocoa Krispies and former Superman sponsor located?",
+        "reference": "Battle Creek, Michigan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Cocoa Krispies former Superman sponsor</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Cocoa Krispies: Cocoa Krispies, Choco Krispis, Choco Krispies, Coco Pops, or Choco Pops is a breakfast cereal produced by Kellogg's, coming both as a boxed cereal and as a snack bar with a 'dried milk' covered bottom, to make the cereal with milk tradition portable.  It is a cocoa flavored version of Rice Krispies.  Containing a substance imitating milk chocolate, the cereal can turn milk \"chocolatey.\"\n\nSuperman: Tower of Power: Superman: Tower of Power is a drop tower ride currently located at three Six Flags parks, and a former installment at Kentucky Kingdom.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Superman Tower of Power location</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Superman: Tower of Power: Superman: Tower of Power is a drop tower ride currently located at three Six Flags parks, and a former installment at Kentucky Kingdom.\n\nAdventures of Superman (TV series): Adventures of Superman is an American television series based on comic book characters and concepts created in 1938 by Jerry Siegel and Joe Shuster.  The show was the first television series to feature Superman and began filming in 1951 in California on RKO-Pathé stages and the RKO Forty Acres back lot.  It was sponsored by cereal manufacturer Kellogg's.  The show, which was produced for first-run television syndication rather than a network, has disputed first and last air dates, but they are generally accepted as September 19, 1952 and April 28, 1958.  The show's first two seasons (episodes 1–52, 26 titles per season) were filmed in black-a",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The former Superman sponsor, Kellogg's, is located in Battle Creek, Michigan.</answer>",
+            "tokens": 22,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Where is the Cocoa Krispies and former Superman sponsor located?",
+        "reference": "Battle Creek, Michigan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Where is the Cocoa Krispies and former Superman sponsor located?</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Cocoa Krispies: Cocoa Krispies, Choco Krispis, Choco Krispies, Coco Pops, or Choco Pops is a breakfast cereal produced by Kellogg's, coming both as a boxed cereal and as a snack bar with a 'dried milk' covered bottom, to make the cereal with milk tradition portable.  It is a cocoa flavored version of Rice Krispies.  Containing a substance imitating milk chocolate, the cereal can turn milk \"chocolatey.\"\n\nThe O2 Arena: The O2 Arena (temporarily the sponsor-neutral \"North Greenwich Arena\", during the 2012 Summer Olympics and 2012 Summer Paralympics), is a multi-purpose indoor arena located in the centre of The O2 entertainment complex on the Greenwich Peninsula in south-east London.  The arena was built under the former Millennium Dome, a large dome-shaped building built to house an exhibition celebrating the turn of the third millennium; as the dome-shaped structure still stands over the arena, \"The Dome\" remains a name in common usage for the venue.  The arena, as well as the total O2 complex, is named after its primary sponsor, the telecommunications comp",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>London, United Kingdom</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Where is the Cocoa Krispies and former Superman sponsor located?",
+        "reference": "Battle Creek, Michigan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The **Cocoa Krispies** cereal was sponsored by **Superman** (specifically the character's voice and likeness were used in advertising) from 1954 to 1964. The cereal itself was manufactured and distributed by **General Mills**.\n\nGeneral Mills is a major American food company headquartered in **Minneapolis, Minnesota**. While the specific \"Cocoa Krispies\" brand is no longer sold in the US (it was discontinued in 1998), the company that produced it and held the sponsorship rights is located in Minneapolis.\n\n<answer>Minneapolis, Minnesota</answer>",
+            "tokens": 126,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 174.8
+}

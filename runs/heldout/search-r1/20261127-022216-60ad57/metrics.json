@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-022216-60ad57",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-022216-60ad57",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 348,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a72c6f65542994cef4bc402",
+    "5a80ad7c5542992097ad3018",
+    "5a77a65b5542992a6e59df57",
+    "5a78b209554299148911f93e",
+    "5ab85a1155429934fafe6d7c",
+    "5a8da81e554299068b959d7e"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Wheat salad is composed typically of what red fruit?",
+        "reference": "tomato",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Wheat salad red fruit</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Fruit salad: Fruit salad is a dish consisting of various kinds of fruit, sometimes served in a liquid, either in their own juices or a syrup.  When served as an appetizer or as a dessert, a fruit salad is sometimes known as a fruit cocktail or fruit cup.  In different forms fruit salad can be served as an appetizer, a side-salad, or a dessert.\n\nWheat salad: Wheat salad (Arabic: سلطة قمح‎ ‎ ), is a salad of Arab salads, it typically of wheat, corn, tomatoes, carrots, cucumber pickles, lemon, parsley, olive oil and salt.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Wheat salad red fruit tomato</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Fruit salad: Fruit salad is a dish consisting of various kinds of fruit, sometimes served in a liquid, either in their own juices or a syrup.  When served as an appetizer or as a dessert, a fruit salad is sometimes known as a fruit cocktail or fruit cup.  In different forms fruit salad can be served as an appetizer, a side-salad, or a dessert.\n\nWheat salad: Wheat salad (Arabic: سلطة قمح‎ ‎ ), is a salad of Arab salads, it typically of wheat, corn, tomatoes, carrots, cucumber pickles, lemon, parsley, olive oil and salt.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Tomato</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Wheat salad is composed typically of what red fruit?",
+        "reference": "tomato",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Wheat salad composed typically of what red fruit</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Wheat salad: Wheat salad (Arabic: سلطة قمح‎ ‎ ), is a salad of Arab salads, it typically of wheat, corn, tomatoes, carrots, cucumber pickles, lemon, parsley, olive oil and salt.\n\nFruit salad: Fruit salad is a dish consisting of various kinds of fruit, sometimes served in a liquid, either in their own juices or a syrup.  When served as an appetizer or as a dessert, a fruit salad is sometimes known as a fruit cocktail or fruit cup.  In different forms fruit salad can be served as an appetizer, a side-salad, or a dessert.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>tomatoes</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Wheat salad is composed typically of what red fruit?",
+        "reference": "tomato",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Wheat salad is typically composed of **cherry** tomatoes (often referred to simply as **tomatoes**).\n\nWhile wheat salad is a broad term that can refer to various dishes involving wheat grains (like farro, spelt, or bulgur) mixed with vegetables, the most common and iconic version—particularly in Mediterranean cuisine (such as the Greek *Horiatiki* or similar grain salads)—features diced red tomatoes as the primary red fruit component. They provide the necessary acidity and sweetness to balance the earthy flavor of the wheat.\n\n<answer>tomatoes</answer>",
+            "tokens": 120,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 133.33
+}

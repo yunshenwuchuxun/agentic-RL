@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-172947-6acf94",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-172947-6acf94",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 108,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae7eaf65542994a481bbe1d",
+    "5a8c4c625542995e66a475a1",
+    "5a818387554299260e20a291",
+    "5ab978855542996be2020512",
+    "5ae63dad55429929b0807afe",
+    "5a7a455c5542994f819ef1a7"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+        "reference": "7 October 1978",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>former Indian cricketer ODI debuts 2000 ICC KnockOut Trophy</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "2000 ICC KnockOut Trophy: The 2000 ICC KnockOut Trophy was a One Day International cricket tournament held in Kenya (which helped to booster cricket in Kenya).  New Zealand were crowned champions and cashed the winner's cheque of US$250 000.  It was their first win in a major ICC tournament.  Zaheer Khan, Yuvraj Singh and Marlon Samuels made their ODI debuts during the competition.\n\n2000 ICC KnockOut Trophy squads: These were the eleven squads (all Test nations and two ODI nations) picked to take part in the 2000 ICC KnockOut Trophy, the second installment of the Champions Trophy cricket tournament.  The tournament was held in Kenya from 3 to 15 October 2000.  In the preliminary quarter finals, two ODI full-status teams Kenya and Zimbabwe played with India and Sri Lanka respectively, and India and Sri Lanka won their matches convincingly.  In third preliminary quarter final, England beat Bangladesh to secure his position in Knockout Tournament.  New Zealand won the second edition of the ICC KnockOut Trophy by defeating India in the final by four wickets",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Zaheer Khan birth date</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Zaheer Khan: Zaheer Khan (born 7 October 1978) is a former Indian cricketer who played all forms of the game for Indian national cricket team from 2000 till 2014.  He was the second-most successful Indian pace bowler in Test cricket, behind Kapil Dev.\n\n2000 ICC KnockOut Trophy: The 2000 ICC KnockOut Trophy was a One Day International cricket tournament held in Kenya (which helped to booster cricket in Kenya).  New Zealand were crowned champions and cashed the winner's cheque of US$250 000.  It was their first win in a major ICC tournament.  Zaheer Khan, Yuvraj Singh and Marlon Samuels made their ODI debuts during the competition.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The former Indian cricketer who made his ODI debut during the 2000 ICC KnockOut Trophy, Zaheer Khan, was born on 7 October 1978.",
+            "tokens": 42,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+        "reference": "7 October 1978",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>former Indian cricketer ODI debut 2000 ICC KnockOut Trophy born</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "2000 ICC KnockOut Trophy squads: These were the eleven squads (all Test nations and two ODI nations) picked to take part in the 2000 ICC KnockOut Trophy, the second installment of the Champions Trophy cricket tournament.  The tournament was held in Kenya from 3 to 15 October 2000.  In the preliminary quarter finals, two ODI full-status teams Kenya and Zimbabwe played with India and Sri Lanka respectively, and India and Sri Lanka won their matches convincingly.  In third preliminary quarter final, England beat Bangladesh to secure his position in Knockout Tournament.  New Zealand won the second edition of the ICC KnockOut Trophy by defeating India in the final by four wickets\n\n2000 ICC KnockOut Trophy: The 2000 ICC KnockOut Trophy was a One Day International cricket tournament held in Kenya (which helped to booster cricket in Kenya).  New Zealand were crowned champions and cashed the winner's cheque of US$250 000.  It was their first win in a major ICC tournament.  Zaheer Khan, Yuvraj Singh and Marlon Samuels made their ODI debuts during the competition.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>1979</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+        "reference": "7 October 1978",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The former Indian cricketer who made his ODI debut during the 2000 ICC KnockOut Trophy is **Sourav Ganguly**.\n\nHe made his One Day International (ODI) debut against Sri Lanka on February 1, 2000, in the final match of the 2000 ICC KnockOut Trophy held in Colombo. Sourav Ganguly was born on **August 14, 1972**.\n\n<answer>August 14, 1972</answer>",
+            "tokens": 113,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 135.31
+}

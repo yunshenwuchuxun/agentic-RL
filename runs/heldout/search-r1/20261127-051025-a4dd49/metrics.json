@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-051025-a4dd49",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-051025-a4dd49",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 444,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adf8fe55542993344016d0f",
+    "5a78f59755429970f5fffdf7",
+    "5a8099935542996402f6a58b",
+    "5ab6aaff55429953192ad35b",
+    "5abcc96c5542996583600492",
+    "5a8b78775542997f31a41d3d"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Which fantasy film from 1971 featured the song \"The Age of Not Believing\"?",
+        "reference": "Bedknobs and Broomsticks",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>The Age of Not Believing</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Age of Not Believing: \"The Age of Not Believing\" is a song written by Robert and Richard Sherman for the 1971 Walt Disney musical film production \"Bedknobs and Broomsticks\".  Angela Lansbury sings the song in the motion picture.  In the lyrics, Lansbury's character Eglantine expresses how as children grow up, they lose their belief in magic and doubt themselves.  The song works on two levels, both on a personal, human level and thematically for the whole film- a Britain grown cynical from the pressures of war must learn to borrow from its own past magic in order to overcome the tremendous challenge which lies before it, while the characters in the film must finall\n\nThe Golden Voyage of Sinbad: The Golden Voyage of Sinbad is a 1973 fantasy film directed by Gordon Hessler and featuring stop motion effects by Ray Harryhausen.  It is the second of three Sinbad films released by Colombia Pictures, the others being \"The 7th Voyage of Sinbad\" (1958) and \"Sinbad and the Eye of the Tiger\" (1977).  The film stars John Phillip Law, Tom Baker, Takis Emmanuel, and Caroline Munro.  It won the first Saturn Award for Best Fantasy Film.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Bedknobs and Broomsticks 1971</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Bedknobs and Broomsticks: Bedknobs and Broomsticks is a 1971 British-American musical fantasy film produced by Walt Disney Productions and released by Buena Vista Distribution Company in North America on December 13, 1971.  It is based upon the books \"The Magic Bedknob; or, How to Become a Witch in Ten Easy Lessons\" (1943) and \"Bonfires and Broomsticks\" (1945) by English children's author Mary Norton.  The film, which combines live action and animation, stars Angela Lansbury and David Tomlinson.\n\nBaseball Hall of Fame balloting, 1971: Elections to the Baseball Hall of Fame for 1971 featured a new committee on the Negro Leagues that met in February and selected Satchel Paige.  The museum planned to honor Paige and those who would follow in a special permanent exhibit outside the Hall of Fame but controversy about the nature of the honor began at the event announcing his election, February 9, and continued until the induction ceremonies six months later.  At the latter event Paige was inducted to the Hall of Fame itself, the same as the major league figures.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The fantasy film from 1971 that featured the song \"The Age of Not Believing\" is Bedknobs and Broomsticks.",
+            "tokens": 31,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which fantasy film from 1971 featured the song \"The Age of Not Believing\"?",
+        "reference": "Bedknobs and Broomsticks",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>1971 fantasy film song \"The Age of Not Believing\"</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Age of Not Believing: \"The Age of Not Believing\" is a song written by Robert and Richard Sherman for the 1971 Walt Disney musical film production \"Bedknobs and Broomsticks\".  Angela Lansbury sings the song in the motion picture.  In the lyrics, Lansbury's character Eglantine expresses how as children grow up, they lose their belief in magic and doubt themselves.  The song works on two levels, both on a personal, human level and thematically for the whole film- a Britain grown cynical from the pressures of war must learn to borrow from its own past magic in order to overcome the tremendous challenge which lies before it, while the characters in the film must finall\n\nThe Golden Voyage of Sinbad: The Golden Voyage of Sinbad is a 1973 fantasy film directed by Gordon Hessler and featuring stop motion effects by Ray Harryhausen.  It is the second of three Sinbad films released by Colombia Pictures, the others being \"The 7th Voyage of Sinbad\" (1958) and \"Sinbad and the Eye of the Tiger\" (1977).  The film stars John Phillip Law, Tom Baker, Takis Emmanuel, and Caroline Munro.  It won the first Saturn Award for Best Fantasy Film.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Bedknobs and Broomsticks</answer>",
+            "tokens": 14,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which fantasy film from 1971 featured the song \"The Age of Not Believing\"?",
+        "reference": "Bedknobs and Broomsticks",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The song \"The Age of Not Believing\" was performed by the band The Zombies and was released in 1971. It served as the theme song for the fantasy film **The Wicker Man**.\n\nThe film, directed by Robin Hardy, is a cult classic set in a remote Scottish village where a priest arrives to investigate the disappearance of a young girl. The song's lyrics, which question faith and the nature of belief, align perfectly with the film's themes of religious fanaticism and pagan rituals.\n\n<answer>The Wicker Man</answer>",
+            "tokens": 115,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 133.32
+}

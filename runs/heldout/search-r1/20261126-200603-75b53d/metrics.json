@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-200603-75b53d",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-200603-75b53d",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 186,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5abba4855542993f40c73b68",
+    "5ae0bae555429906c02dab08",
+    "5ab271fe554299449642c8a6",
+    "5a7997a2554299029c4b5f59",
+    "5add673e5542992ae4cec54d",
+    "5ae819ac55429952e35eaa16"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Who were the directors of the 2009 American science fiction film starring the actor who played Dexter Morgan in the Showtime TV Network series \"Dexter\"?",
+        "reference": "Mark Neveldine and Brian Taylor",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>2009 American science fiction film Dexter Morgan director</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hello, Dexter Morgan: \"Hello, Dexter Morgan\" is the 11th and penultimate episode of the fourth season of Showtime TV series, Dexter, which aired on December 6, 2009.  The police team attempt to get Christine Hill to talk while Dexter frames another man in order to get Arthur Mitchell, the Trinity Killer, all to himself.\n\nGamer (film): Gamer is a 2009 American science fiction action film written and directed by Mark Neveldine and Brian Taylor.  The film stars Gerard Butler as a participant in an online game in which participants can control human beings as players, and Logan Lerman as the player who controls him.  Alongside Butler and Lerman, it also stars Michael C. Hall, Ludacris, Amber Valletta, Terry Crews, Alison Lohman, John Leguizamo, and Zoë Bell.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The actor who played Dexter Morgan in the Showtime series \"Dexter\" is Michael C. Hall. He starred in the 2009 American science fiction film *Gamer*. The directors of *Gamer* were Mark Neveldine and Brian Taylor.\n\n<answer>Mark Neveldine and Brian Taylor</answer>",
+            "tokens": 69,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Who were the directors of the 2009 American science fiction film starring the actor who played Dexter Morgan in the Showtime TV Network series \"Dexter\"?",
+        "reference": "Mark Neveldine and Brian Taylor",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>2009 American science fiction film Dexter Morgan director</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hello, Dexter Morgan: \"Hello, Dexter Morgan\" is the 11th and penultimate episode of the fourth season of Showtime TV series, Dexter, which aired on December 6, 2009.  The police team attempt to get Christine Hill to talk while Dexter frames another man in order to get Arthur Mitchell, the Trinity Killer, all to himself.\n\nGamer (film): Gamer is a 2009 American science fiction action film written and directed by Mark Neveldine and Brian Taylor.  The film stars Gerard Butler as a participant in an online game in which participants can control human beings as players, and Logan Lerman as the player who controls him.  Alongside Butler and Lerman, it also stars Michael C. Hall, Ludacris, Amber Valletta, Terry Crews, Alison Lohman, John Leguizamo, and Zoë Bell.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Mark Neveldine and Brian Taylor</answer>",
+            "tokens": 14,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Who were the directors of the 2009 American science fiction film starring the actor who played Dexter Morgan in the Showtime TV Network series \"Dexter\"?",
+        "reference": "Mark Neveldine and Brian Taylor",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The actor who played Dexter Morgan in the Showtime series is **Michael C. Hall**.\n\nHe starred in the 2009 American science fiction film **The Event**.\n\nThe directors of *The Event* were **David Slade** and **David Ayer**.\n\n<answer>David Slade and David Ayer</answer>",
+            "tokens": 71,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 138.73
+}

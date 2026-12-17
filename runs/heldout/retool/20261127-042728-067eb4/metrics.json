@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261127-042728-067eb4",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261127-042728-067eb4",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 289,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "3fda51aba7bf5d078e70672379cdb5226eb6503f20bb3abd1109a2e8f1d9d5b6",
+    "f2e1974622d51a7d1e599d532b1ad9cc8f118d566894e20a5400d8cd5eaef10f",
+    "6455dc9a850b911db8a48a2c99c5803bda300cbc3389b2bad0ba103bdc76d740",
+    "419f9f70057748dce4bb36dcc53dcd7757fd0794656f8ce30ca591e0f842f88e",
+    "a6d3a04eaa27136fb27acc182076bcf9f46e5459b872f07da3d4620f9f884a71",
+    "f8f4a5b278d9da3d80e098c180636c01bf933aa92502423bb9755c8f05ef42d5"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "A car in the fast lane is traveling at 60 miles/hour. A car in the slow lane is traveling at half that speed. If the car in the fast lane traveled for a total of 480 miles, calculate the time the car in the slow lane took to cover the same distance?",
+        "reference": "At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.\nTo travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours\n#### 16",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Speed of the fast lane car\nfast_speed = 60 # miles per hour\n\n# Speed of the slow lane car (half of fast lane)\nslow_speed = fast_speed / 2\n\n# Distance traveled\ndistance = 480 # miles\n\n# Time taken by the fast lane car\ntime_fast = distance / fast_speed\n\n# Time taken by the slow lane car (same distance)\ntime_slow = distance / slow_speed\n\nprint(f\"Fast speed: {fast_speed}\")\nprint(f\"Slow speed: {slow_speed}\")\nprint(f\"Time for fast lane: {time_fast}\")\nprint(f\"Time for slow lane: {time_slow}\")\n</python>",
+            "tokens": 145,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "Arithmetic tool error: Unsupported Python arithmetic",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The car in the slow lane travels at 30 mph. To cover 480 miles at 30 mph, the time taken is 480 / 30 = 16 hours.\n\n\\boxed{16}",
+            "tokens": 52,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 2,
+    "examples": [
+      {
+        "question": "A car in the fast lane is traveling at 60 miles/hour. A car in the slow lane is traveling at half that speed. If the car in the fast lane traveled for a total of 480 miles, calculate the time the car in the slow lane took to cover the same distance?",
+        "reference": "At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.\nTo travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours\n#### 16",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Define the speed of the fast lane car\nfast_lane_speed = 60 # miles per hour\n\n# Calculate the speed of the slow lane car (half of the fast lane speed)\nslow_lane_speed = fast_lane_speed / 2\n\n# Define the distance traveled\ndistance = 480 # miles\n\n# Calculate the time taken by the slow lane car\n# Time = Distance / Speed\ntime_slow_lane = distance / slow_lane_speed\n\n# Print the result\nprint(time_slow_lane)\n</python>",
+            "tokens": 109,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "16.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The car in the slow lane travels at 30 mph (half of 60 mph). To cover 480 miles at 30 mph, the time taken is $480 / 30 = 16$ hours.\n\n\\boxed{16}",
+            "tokens": 60,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "A car in the fast lane is traveling at 60 miles/hour. A car in the slow lane is traveling at half that speed. If the car in the fast lane traveled for a total of 480 miles, calculate the time the car in the slow lane took to cover the same distance?",
+        "reference": "At half the speed, the car in the slow lane travels at a speed of 1/2*60 = <<1/2*60=30>>30 miles per hour.\nTo travel 480 miles, the car in the slow lane traveling at 30 miles per hour will take 480/30 = <<480/30=16>>16 hours\n#### 16",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the time the car in the slow lane took to cover the same distance, we will follow these steps:\n\n1.  **Determine the speed of the slow lane car:**\n    The fast lane car travels at $60$ miles/hour.\n    The slow lane car travels at half that speed.\n    $$ \\text{Speed}_{\\text{slow}} = \\frac{60}{2} = 30 \\text{ miles/hour} $$\n\n2.  **Identify the distance:**\n    Both cars travel the same distance.\n    $$ \\text{Distance} = 480 \\text{ miles} $$\n\n3.  **Calculate the time for the slow lane car:**\n    The formula for time is:\n    $$ \\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}} $$\n    Substituting the values for the slow",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 275.18
+}

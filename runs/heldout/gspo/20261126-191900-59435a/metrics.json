@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261126-191900-59435a",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261126-191900-59435a",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 82,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "ad6ac817d85d7f018d9bcd3a8d998254ad1de3c1b45182d58c41fd9c50dbc05d",
+    "ab4a06b6df0789c8a6719edc5e477e6b623f899bc29b4da6b0206fbed668bcd1",
+    "44dd3e215ad9081a9fcfdf41640715dc730d53730f3ac451f3f5b2954f6988bb",
+    "94c5beec9be8ef681c69764b01b26cb8b78c5c014829904c6496fc1249c9c2c9",
+    "52e0be8f2f464344820ed57a88e7062840e8d02099f40fe4be3dc527f0229c03",
+    "00d8d602ce43bb4c99294d3258c6ac97d2ea978ea9a83131efa7e60725e2fe39",
+    "4240e2d1bb84639f412d72b13419a6ceef1e2e2023fe76db612beb7cc89112d1",
+    "016b7006ad5b0ff11254e7455223b767cc58025364a3a19065e50a18fcd6b790"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Grace weighs 125 pounds. Alex weighs 2 pounds less than 4 times what Grace weighs. What are their combined weights in pounds?",
+        "reference": "Alex weighs 125*4-2 = <<125*4-2=498>>498.\nTheir combined weights are 125+498 = <<125+498=623>>623 pounds.\n#### 623",
+        "answer": "First, let's determine Alex's weight based on the information given:\n1.  Grace's weight = 125 pounds.\n2.  Alex's weight = 2 pounds less than 4 times Grace's weight.\n    *   4 times Grace's weight = $4 \\times 125 = 500$.\n    *   2 pounds less than that = $500 - 2 = 498$.\n    *   So, Alex weighs 498 pounds.\n\nNext, calculate their combined weight:\n*   Combined weight = Grace's weight + Alex's weight\n*   Combined weight = $125 + 498$\n*   Combined weight = $623$\n\n\\boxed{623}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Dan plants 3 rose bushes. Each rose bush has 25 roses. Each rose has 8 thorns. How many thorns are there total?",
+        "reference": "First find the total number of roses: 3 bushes * 25 roses/bush = <<3*25=75>>75 roses\nThen multiply the number of roses by the number of thorns per rose: 75 roses * 8 thorns/rose = <<75*8=600>>600 thorns\n#### 600",
+        "answer": "To find the total number of thorns, we can break the problem down into steps:\n\n1.  **Calculate the total number of roses:**\n    Dan plants 3 rose bushes, and each bush has 25 roses.\n    $$3 \\text{ bushes} \\times 25 \\text{ roses/bush} = 75 \\text{ roses}$$\n\n2.  **Calculate the total number of thorns:**\n    Each of the 75 roses has 8 thorns.\n    $$75 \\text{ roses} \\times 8 \\text{ thorns/rose} = 600 \\text{ thorns}$$\n\nAlternatively, you can multiply all the numbers at once:\n$$3 \\times 25 \\times 8 = 3 \\times 200 = 600$$\n\n\\boxed{600}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A football team played 22 games. They won 8 more than they lost. How many did they win?",
+        "reference": "Let L be the number of losses.\nThe number of wins is L + <<+8=8>>8.\nThe team played (L+8) + L = 2L + 8 = 22 games.\nSo, 2L = 22 - 8 = 14\nSo L = 14/2 = <<14/2=7>>7 losses.\nTherefore, the team won 22 – 7 = <<22-7=15>>15 games.\n#### 15",
+        "answer": "Let $w$ be the number of games won and $l$ be the number of games lost.\n\nWe are given two pieces of information:\n1. The total number of games played is 22. Since they only won or lost (no ties mentioned), we have:\n   $w + l = 22$\n\n2. They won 8 more games than they lost:\n   $w = l + 8$\n\nNow, substitute the value of $w$ from the second equation into the first equation:\n$(l + 8) + l = 22$\n$2l + 8 = 22$\n$2l = 14$\n$l = 7$\n\nSo, the team lost 7 games. Now, find the number of wins:\n$w = 7 + 8 = 15$\n\nCheck: $15 + 7 = 22$. The total is correct.\n\nThe number of games won is 15.\n\n\\boxed{15}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Grace weighs 125 pounds. Alex weighs 2 pounds less than 4 times what Grace weighs. What are their combined weights in pounds?",
+        "reference": "Alex weighs 125*4-2 = <<125*4-2=498>>498.\nTheir combined weights are 125+498 = <<125+498=623>>623 pounds.\n#### 623",
+        "answer": "First, let's determine Alex's weight based on the information given:\n1.  **Grace's weight**: 125 pounds.\n2.  **Alex's weight**: 2 pounds less than 4 times what Grace weighs.\n    *   \"4 times what Grace weighs\" = $4 \\times 125 = 500$.\n    *   \"2 pounds less than\" that amount = $500 - 2 = 498$.\n    *   So, Alex weighs 498 pounds.\n\nNext, calculate their combined weight:\n*   Combined weight = Grace's weight + Alex's weight\n*   Combined weight = $125 + 498$\n*   Combined weight = $623$\n\n\\boxed{623}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Dan plants 3 rose bushes. Each rose bush has 25 roses. Each rose has 8 thorns. How many thorns are there total?",
+        "reference": "First find the total number of roses: 3 bushes * 25 roses/bush = <<3*25=75>>75 roses\nThen multiply the number of roses by the number of thorns per rose: 75 roses * 8 thorns/rose = <<75*8=600>>600 thorns\n#### 600",
+        "answer": "To find the total number of thorns, we can break the problem down into steps:\n\n1.  **Calculate the total number of roses:**\n    Dan plants 3 rose bushes, and each bush has 25 roses.\n    $$3 \\text{ bushes} \\times 25 \\text{ roses/bush} = 75 \\text{ roses}$$\n\n2.  **Calculate the total number of thorns:**\n    Each of the 75 roses has 8 thorns.\n    $$75 \\text{ roses} \\times 8 \\text{ thorns/rose} = 600 \\text{ thorns}$$\n\nAlternatively, you can multiply all the numbers at once:\n$$3 \\times 25 \\times 8 = 3 \\times 200 = 600$$\n\n\\boxed{600}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A football team played 22 games. They won 8 more than they lost. How many did they win?",
+        "reference": "Let L be the number of losses.\nThe number of wins is L + <<+8=8>>8.\nThe team played (L+8) + L = 2L + 8 = 22 games.\nSo, 2L = 22 - 8 = 14\nSo L = 14/2 = <<14/2=7>>7 losses.\nTherefore, the team won 22 – 7 = <<22-7=15>>15 games.\n#### 15",
+        "answer": "Let $W$ be the number of games won and $L$ be the number of games lost.\n\nWe are given two pieces of information:\n1. The total number of games played is 22. Assuming no ties, $W + L = 22$.\n2. They won 8 more games than they lost, so $W = L + 8$.\n\nSubstitute the second equation into the first equation:\n$(L + 8) + L = 22$\n$2L + 8 = 22$\n$2L = 14$\n$L = 7$\n\nNow, find the number of wins ($W$):\n$W = 7 + 8 = 15$\n\nCheck: $15 + 7 = 22$. The total is correct.\n\nThe number of games won is 15.\n\n\\boxed{15}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 212.1
+}

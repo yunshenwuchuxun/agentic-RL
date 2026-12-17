@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-164745-52474f",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-164745-52474f",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 49,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "41554f283daa02785ad598e6a957d0ad77dd608b649c5fb1ded1174de3109598",
+    "23fdf08ce87602ede28ef4240e103f5089e507cb20da5a873e82fb1588dda333",
+    "971dabc5c71b6706fbcb9e063b691f12effce5e1ff53254b4123d7904ab52420",
+    "ae51d9dfdc51a42de9c06bda69bba00c1a42a25f0e69cf3228df2615982b2b7b",
+    "817cd01402b580a2b12441190df9d58b49d8f355ae76650d0deba60614067c3a",
+    "13e140ab86daaa95907a1336e9956e8b9ba84bb7d22a4e830e4b5b91c577b6c1"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "Richard lives in an apartment building with 15 floors. Each floor contains 8 units, and 3/4 of the building is occupied. What's the total number of unoccupied units In the building?",
+        "reference": "The total number of units in the building will be 8 units/floor * 15 floors = <<8*15=120>>120 units.\nIf 3/4 of the building is occupied, then the total number of occupied units is 3/4 * 120 units = <<3/4*120=90>>90 units.\nThe total number of unoccupied units is 120 units - 90 units = <<120-90=30>>30 units.\n#### 30",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>total_units = 15 * 8\noccupied_fraction = 3/4\noccupied_units = total_units * occupied_fraction\nunoccupied_units = total_units - occupied_units\nprint(unoccupied_units)</python>",
+            "tokens": 44,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "30.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of unoccupied units is 30.\n\n\\boxed{30}",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 2,
+    "examples": [
+      {
+        "question": "Richard lives in an apartment building with 15 floors. Each floor contains 8 units, and 3/4 of the building is occupied. What's the total number of unoccupied units In the building?",
+        "reference": "The total number of units in the building will be 8 units/floor * 15 floors = <<8*15=120>>120 units.\nIf 3/4 of the building is occupied, then the total number of occupied units is 3/4 * 120 units = <<3/4*120=90>>90 units.\nThe total number of unoccupied units is 120 units - 90 units = <<120-90=30>>30 units.\n#### 30",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate total units in the building\nfloors = 15\nunits_per_floor = 8\ntotal_units = floors * units_per_floor\n\n# Calculate occupied units\noccupied_fraction = 3/4\noccupied_units = total_units * occupied_fraction\n\n# Calculate unoccupied units\nunoccupied_units = total_units - occupied_units\n\nprint(f\"Total units: {total_units}\")\nprint(f\"Occupied units: {occupied_units}\")\nprint(f\"Unoccupied units: {unoccupied_units}\")\n</python>",
+            "tokens": 109,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "Arithmetic tool error: Unsupported Python arithmetic",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of units is $15 \\times 8 = 120$.\nThe number of occupied units is $\\frac{3}{4} \\times 120 = 90$.\nThe number of unoccupied units is $120 - 90 = 30$.\n\n\\boxed{30}",
+            "tokens": 73,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Richard lives in an apartment building with 15 floors. Each floor contains 8 units, and 3/4 of the building is occupied. What's the total number of unoccupied units In the building?",
+        "reference": "The total number of units in the building will be 8 units/floor * 15 floors = <<8*15=120>>120 units.\nIf 3/4 of the building is occupied, then the total number of occupied units is 3/4 * 120 units = <<3/4*120=90>>90 units.\nThe total number of unoccupied units is 120 units - 90 units = <<120-90=30>>30 units.\n#### 30",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of unoccupied units, we can follow these steps:\n\n1.  **Calculate the total number of units in the building:**\n    *   Number of floors = 15\n    *   Number of units per floor = 8\n    *   Total units = $15 \\times 8 = 120$ units.\n\n2.  **Calculate the number of occupied units:**\n    *   The fraction of the building that is occupied is $3/4$.\n    *   Occupied units = $\\frac{3}{4} \\times 120$.\n    *   $\\frac{3}{4} \\times 120 = 3 \\times 30 = 90$ units.\n\n3.  **Calculate the number of unoccupied units:**\n    *   Unoccupied units = Total units - Occupied units.\n    *  ",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 248.27
+}

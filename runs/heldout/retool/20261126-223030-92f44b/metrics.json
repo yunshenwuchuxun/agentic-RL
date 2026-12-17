@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-223030-92f44b",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-223030-92f44b",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 169,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "a9e03f1a4adc9df02059a6a1ed363640cc1e3f89a5887472a3a9944eb0ddd4cc",
+    "88bc83094da56b360ca07834caba87d6b38ad3d560f46198d6ed0a86e513f6d7",
+    "9ba6bc62521e272d574838f595df6635350aafeec948b49073aaed160856a24b",
+    "a1f065b6912ef1a6933452cc931f968ef16c411ef798677d4a3e190fe068ade0",
+    "26f01bccae24bab18f42201b6c02ebaed7f5a2cfc7c3299b77c0512354209fcf",
+    "b5f82fe7beb2c711bd974fd9bd1f83a5dff1a3c3f94699963572954c8972ec0d"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Pancho walks 20 miles a day. Except on weekends when he walks 10 miles. How many miles does he walk in a week?",
+        "reference": "He walks 100 miles during the weekdays because 5 x 20 = <<5*20=100>>100\nHe walks 20 miles on the weekend because 2 x 10 = <<2*10=20>>20\nHe walks 120 miles total because 100 + 20 = <<100+20=120>>120\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate miles walked on weekdays (5 days)\nweekday_miles = 20 * 5\n\n# Calculate miles walked on weekends (2 days)\nweekend_miles = 10 * 2\n\n# Total miles in a week\ntotal_miles = weekday_miles + weekend_miles\nprint(total_miles)\n</python>",
+            "tokens": 74,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "120",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Pancho walks 120 miles in a week.\n\n\\boxed{120}",
+            "tokens": 21,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Pancho walks 20 miles a day. Except on weekends when he walks 10 miles. How many miles does he walk in a week?",
+        "reference": "He walks 100 miles during the weekdays because 5 x 20 = <<5*20=100>>100\nHe walks 20 miles on the weekend because 2 x 10 = <<2*10=20>>20\nHe walks 120 miles total because 100 + 20 = <<100+20=120>>120\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate miles walked on weekdays (5 days)\nweekday_miles = 20 * 5\n\n# Calculate miles walked on weekends (2 days)\nweekend_miles = 10 * 2\n\n# Calculate total miles in a week\ntotal_miles = weekday_miles + weekend_miles\nprint(total_miles)\n</python>",
+            "tokens": 75,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "120",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{120}",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Pancho walks 20 miles a day. Except on weekends when he walks 10 miles. How many miles does he walk in a week?",
+        "reference": "He walks 100 miles during the weekdays because 5 x 20 = <<5*20=100>>100\nHe walks 20 miles on the weekend because 2 x 10 = <<2*10=20>>20\nHe walks 120 miles total because 100 + 20 = <<100+20=120>>120\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of miles Pancho walks in a week, we need to break down the days of the week into weekdays and weekends.\n\n1.  **Identify the number of days in each category:**\n    *   A week has 7 days.\n    *   Weekdays are Monday through Friday (5 days).\n    *   Weekends are Saturday and Sunday (2 days).\n\n2.  **Calculate the miles walked on weekdays:**\n    *   Distance per weekday: 20 miles.\n    *   Number of weekdays: 5.\n    *   Total weekday miles: $20 \\times 5 = 100$ miles.\n\n3.  **Calculate the miles walked on weekends:**\n    *   Distance per weekend day: 10 miles.\n    *   Number of weekend days: 2.\n    *   Total weekend miles: $10 \\",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 325.56
+}

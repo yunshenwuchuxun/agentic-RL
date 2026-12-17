@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-191339-7279f7",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-191339-7279f7",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 156,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a7633ad5542992db9473741",
+    "5a74ce9655429974ef308c6c",
+    "5a713a5a5542994082a3e6a9",
+    "5ab341f755429969a97a8114",
+    "5a8325b35542990548d0b18f",
+    "5ab9374b554299131ca422c6"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Which was fought earlier in our nation's history, the Seven Days Battles or the Battle of Manila?",
+        "reference": "The Seven Days Battles",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Seven Days Battles</search>",
+            "tokens": 9,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Seven Days Battles: The Seven Days Battles were a series of six major battles over the seven days from June 25 to July 1, 1862, near Richmond, Virginia, during the American Civil War.  Confederate General Robert E. Lee drove the invading Union Army of the Potomac, commanded by Maj. Gen. George B. McClellan, away from Richmond and into a retreat down the Virginia Peninsula.  The series of battles is sometimes known erroneously as the Seven Days Campaign, but it was actually the culmination of the Peninsula Campaign, not a separate campaign in its own right.\n\nSeven Days Confederate order of battle: The following Confederate States Army units and commanders fought in the Seven Days Battles (from June 25 to July 1, 1862) of the American Civil War.  Order of battle compiled from the army organization during the battle, the casualty returns and the reports.  The Union order of battle is listed separately.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Battle of Manila</search>",
+            "tokens": 9,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Battle of Manila (1945): The Battle of Manila (February 3, 1945 – March 3, 1945) was a major battle of the Philippine campaign of 1944-45, during the Second World War.  It was fought by American and Filipino forces against Japanese troops in Manila, the capital city of the Philippines.  The month-long battle, which resulted in the death of over 100,000 civilians and the complete devastation of the city, was the scene of the worst urban fighting in the Pacific theater.  Japanese forces committed mass murder against Filipino civilians during the battle.  Along with massive loss of life, the battle also destroyed architectural and cultural heritage dating back to the ci\n\nSeven Days Confederate order of battle: The following Confederate States Army units and commanders fought in the Seven Days Battles (from June 25 to July 1, 1862) of the American Civil War.  Order of battle compiled from the army organization during the battle, the casualty returns and the reports.  The Union order of battle is listed separately.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The Seven Days Battles (1862) were fought earlier than the Battle of Manila (1945).",
+            "tokens": 25,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which was fought earlier in our nation's history, the Seven Days Battles or the Battle of Manila?",
+        "reference": "The Seven Days Battles",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>When were the Seven Days Battles fought? When was the Battle of Manila fought?</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Seven Days Confederate order of battle: The following Confederate States Army units and commanders fought in the Seven Days Battles (from June 25 to July 1, 1862) of the American Civil War.  Order of battle compiled from the army organization during the battle, the casualty returns and the reports.  The Union order of battle is listed separately.\n\nSeven Days Union order of battle: The following Union Army units and commanders fought in the Seven Days Battles (from June 25 to July 1, 1862) of the American Civil War.  Order of battle compiled from the army organization-return of casualties during the battle and the reports.  The Confederate order of battle is listed separately.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The Seven Days Battles</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which was fought earlier in our nation's history, the Seven Days Battles or the Battle of Manila?",
+        "reference": "The Seven Days Battles",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The **Seven Days Battles** took place from June 25 to July 1, **1862**, during the American Civil War.\n\nThe **Battle of Manila** (also known as the Battle of Manila Bay) took place on May 1, **1898**, during the Spanish-American War.\n\nComparing the dates, 1862 is earlier than 1898.\n\n<answer>Seven Days Battles</answer>",
+            "tokens": 97,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA L40S",
+  "seconds": 104.73
+}

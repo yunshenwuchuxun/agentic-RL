@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-210313-09a399",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-210313-09a399",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 139,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "dceb7c73dd545bc71d850af9a921d77f290b8db70a1ea173bf9d544beaa0352c",
+    "09a8532e00e3cd9a41779c00b791730f72848bf57e0ea9e380ad034816e7ec31",
+    "cdf3f31e007929771fb5edba6a762f04b0e92ca5416c600cf6e12a9eb428ffac",
+    "e522e401478c016a78b37a5ccb26307ccd8760480518f38d1592fa053a752f11",
+    "a608c8d1fbc71901591609cfecd2842568542d571d81a4fb16ad09a9bc313762",
+    "8f2ecd574d8c8738ec87b6ba3a3af24f9cbf35d832733c98e65546f7ee59725d"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "In a candy machine, there are 22 more than four times the number of pink gumballs as there are blue gumballs. If there are 12 blue gumballs how many pink ones are there?",
+        "reference": "Four times the number of blue gumballs is 12*4=<<12*4=48>>48 gumballs\nThere are 48+22=<<48+22=70>>70 pink gumballs\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>blue_gumballs = 12\npink_gumballs = 4 * blue_gumballs + 22\nprint(pink_gumballs)</python>",
+            "tokens": 35,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "70",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{70}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "In a candy machine, there are 22 more than four times the number of pink gumballs as there are blue gumballs. If there are 12 blue gumballs how many pink ones are there?",
+        "reference": "Four times the number of blue gumballs is 12*4=<<12*4=48>>48 gumballs\nThere are 48+22=<<48+22=70>>70 pink gumballs\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Define the number of blue gumballs\nblue_gumballs = 12\n\n# Calculate four times the number of blue gumballs\nfour_times_blue = blue_gumballs * 4\n\n# Calculate the number of pink gumballs (22 more than four times the blue ones)\npink_gumballs = four_times_blue + 22\n\n# Print the result\nprint(pink_gumballs)\n</python>",
+            "tokens": 94,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "70",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{70}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "In a candy machine, there are 22 more than four times the number of pink gumballs as there are blue gumballs. If there are 12 blue gumballs how many pink ones are there?",
+        "reference": "Four times the number of blue gumballs is 12*4=<<12*4=48>>48 gumballs\nThere are 48+22=<<48+22=70>>70 pink gumballs\n#### 70",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Let $B$ be the number of blue gumballs and $P$ be the number of pink gumballs.\n\nFrom the problem, we are given:\n1.  There are 12 blue gumballs: $B = 12$.\n2.  The number of pink gumballs is 22 more than four times the number of blue gumballs.\n\nWe can translate the second statement into an equation:\n$$P = 4B + 22$$\n\nNow, substitute the value of $B$ into the equation:\n$$P = 4(12) + 22$$\n\nCalculate $4 \\times 12$:\n$$4 \\times 12 = 48$$\n\nAdd 22 to the result:\n$$P = 48 + 22$$\n$$P = 70$$\n\nThere are 70",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 289.19
+}

@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-222600-1625d2",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261126-222600-1625d2",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 90,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "ad1d19650dbf3fe69595f5a01df751d8018f2265732c1b0b39401767cc78c54d",
+    "b921f344bdd631db8f5bf33080152f83e0ab50125e8a6577be1f1eba8b2292fd",
+    "30e10116f95bb87840ace44d50ad933c09d0937a25baa8d8f80c76bd7535350a",
+    "d362889745c00cc131020ce61c3cc48a6b09d9d48f6750d903ef1409d29d9950",
+    "7725c031d1e3d5a4eabf9580c6ced5a6655a53803112b99863c9b0d56529bc7a",
+    "91d8efcfd39ceb216a8247809386a4734e6a906cf97fd2e97e1983d7840e666f",
+    "e622abbc7c795ad663b1f96d0b45cba829d6f767820300814ee6535269344e6c",
+    "a91423e87578c297e7622dd48b5d926341d78204dc53a223523f959090831b95"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Ted the T-Rex was planning to bring potato salad to the dinosaur picnic.  He knows that an adult dinosaur will eat 10 lbs of potato salad, and a child will eat half as much as an adult.  If there will be 20 adults and 5 children at the picnic, how many pounds of potato salad does Ted need to bring to the picnic if he hopes to have enough to feed everyone?",
+        "reference": "Half of 10 pounds is 10/2=<<10/2=5>>5 pounds.\nTo feed 20 dinosaur adults, he will need 20*10=<<20*10=200>>200 pounds of potato salad.\nTo feed 5 dinosaur children, he will need 5*5=<<5*5=25>>25 pounds of potato salad.\nIn total, he will need to bring 200+25=<<200+25=225>>225 pounds of potato salad to the picnic.\n#### 225",
+        "answer": "To find the total amount of potato salad Ted needs, we calculate the consumption for adults and children separately and then sum them up.\n\n1.  **Calculate consumption per person:**\n    *   Adult consumption: 10 lbs.\n    *   Child consumption: Half of an adult's amount = $10 / 2 = 5$ lbs.\n\n2.  **Calculate total consumption for adults:**\n    *   Number of adults: 20\n    *   Total for adults = $20 \\times 10 = 200$ lbs.\n\n3.  **Calculate total consumption for children:**\n    *   Number of children: 5\n    *   Total for children = $5 \\times 5 = 25$ lbs.\n\n4.  **Calculate total consumption:**\n    *   Total = Total for adults + Total for children\n    *   Total = $200 + 25 = 225$ lbs.\n\n\\boxed{225}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jan has three times the number of pets as Marcia. Marcia has two more pets than Cindy. If Cindy has four pets, how many total pets do the three have?",
+        "reference": "Marcia has 4 + 2 = <<4+2=6>>6 pets.\nJan has 3 * 6 = <<3*6=18>>18 pets\nIn total, the three have 4 + 6 + 18 = <<4+6+18=28>>28 pets.\n#### 28",
+        "answer": "Let's break down the information given:\n1.  **Cindy** has 4 pets.\n2.  **Marcia** has two more pets than Cindy.\n    *   Marcia's pets = $4 + 2 = 6$.\n3.  **Jan** has three times the number of pets as Marcia.\n    *   Jan's pets = $3 \\times 6 = 18$.\n\nNow, calculate the total number of pets:\n*   Total = Cindy's pets + Marcia's pets + Jan's pets\n*   Total = $4 + 6 + 18$\n*   Total = $28$\n\n\\boxed{28}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Emily has 4 kids named Amy, Jackson, Corey, and James. Amy is 5 years older than Jackson and 2 years younger than Corey. If James is 10 and is 1 year younger than Corey, how old is Jackson?",
+        "reference": "James is 10 and 1 year younger than Corey, so Corey is 10 + 1 = <<10+1=11>>11 years old\nAmy is 2 years younger than Corey so is 11 - 2 = 9 years old\nAmy is also 5 years older than Jackson, so Jackson is 9 - 5 = <<9-5=4>>4 years old\n#### 4",
+        "answer": "Let's break down the information given:\n\n1.  **James's age**: James is 10 years old.\n2.  **Corey's age**: James is 1 year younger than Corey.\n    *   $James = Corey - 1$\n    *   $10 = Corey - 1$\n    *   $Corey = 11$\n3.  **Amy's age**: Amy is 2 years younger than Corey.\n    *   $Amy = Corey - 2$\n    *   $Amy = 11 - 2 = 9$\n4.  **Jackson's age**: Amy is 5 years older than Jackson.\n    *   $Amy = Jackson + 5$\n    *   $9 = Jackson + 5$\n    *   $Jackson = 9 - 5 = 4$\n\nSo, Jackson is 4 years old.\n\n\\boxed{4}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Ted the T-Rex was planning to bring potato salad to the dinosaur picnic.  He knows that an adult dinosaur will eat 10 lbs of potato salad, and a child will eat half as much as an adult.  If there will be 20 adults and 5 children at the picnic, how many pounds of potato salad does Ted need to bring to the picnic if he hopes to have enough to feed everyone?",
+        "reference": "Half of 10 pounds is 10/2=<<10/2=5>>5 pounds.\nTo feed 20 dinosaur adults, he will need 20*10=<<20*10=200>>200 pounds of potato salad.\nTo feed 5 dinosaur children, he will need 5*5=<<5*5=25>>25 pounds of potato salad.\nIn total, he will need to bring 200+25=<<200+25=225>>225 pounds of potato salad to the picnic.\n#### 225",
+        "answer": "To find the total amount of potato salad Ted needs, we calculate the consumption for adults and children separately and then sum them up.\n\n1.  **Calculate the amount needed for adults:**\n    *   One adult eats 10 lbs.\n    *   There are 20 adults.\n    *   Total for adults = $20 \\times 10 = 200$ lbs.\n\n2.  **Calculate the amount needed for children:**\n    *   One child eats half as much as an adult: $10 / 2 = 5$ lbs.\n    *   There are 5 children.\n    *   Total for children = $5 \\times 5 = 25$ lbs.\n\n3.  **Calculate the total amount needed:**\n    *   Total = Total for adults + Total for children\n    *   Total = $200 + 25 = 225$ lbs.\n\n\\boxed{225}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jan has three times the number of pets as Marcia. Marcia has two more pets than Cindy. If Cindy has four pets, how many total pets do the three have?",
+        "reference": "Marcia has 4 + 2 = <<4+2=6>>6 pets.\nJan has 3 * 6 = <<3*6=18>>18 pets\nIn total, the three have 4 + 6 + 18 = <<4+6+18=28>>28 pets.\n#### 28",
+        "answer": "Let's break down the information given:\n1.  **Cindy** has 4 pets.\n2.  **Marcia** has two more pets than Cindy.\n    *   Marcia's pets = $4 + 2 = 6$.\n3.  **Jan** has three times the number of pets as Marcia.\n    *   Jan's pets = $3 \\times 6 = 18$.\n\nNow, calculate the total number of pets:\n*   Total = Cindy's pets + Marcia's pets + Jan's pets\n*   Total = $4 + 6 + 18$\n*   Total = $28$\n\n\\boxed{28}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Emily has 4 kids named Amy, Jackson, Corey, and James. Amy is 5 years older than Jackson and 2 years younger than Corey. If James is 10 and is 1 year younger than Corey, how old is Jackson?",
+        "reference": "James is 10 and 1 year younger than Corey, so Corey is 10 + 1 = <<10+1=11>>11 years old\nAmy is 2 years younger than Corey so is 11 - 2 = 9 years old\nAmy is also 5 years older than Jackson, so Jackson is 9 - 5 = <<9-5=4>>4 years old\n#### 4",
+        "answer": "Let's break down the information given:\n\n1.  **James's age**: James is 10 years old.\n2.  **Corey's age**: James is 1 year younger than Corey.\n    *   $James = Corey - 1$\n    *   $10 = Corey - 1$\n    *   $Corey = 11$\n3.  **Amy's age**: Amy is 2 years younger than Corey.\n    *   $Amy = Corey - 2$\n    *   $Amy = 11 - 2 = 9$\n4.  **Jackson's age**: Amy is 5 years older than Jackson.\n    *   $Amy = Jackson + 5$\n    *   $9 = Jackson + 5$\n    *   $Jackson = 9 - 5 = 4$\n\nSo, Jackson is 4 years old.\n\n\\boxed{4}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 239.42
+}

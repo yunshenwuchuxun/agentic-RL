@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-044523-c227ef",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-044523-c227ef",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 226,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "d58e5838fc7750bc87cf98d3888c5cb7bac568a0c7969d1466ce5fd6acb956fc",
+    "59892b16c65d22087cb2aa8c612a00c51db674a78293acb37b785f61308c7426",
+    "b26cfbf53406dd4d3c827c592bd0925a246f647a04245d6dbe5fa7e9271777e4",
+    "080675833c6d9ea281fa95c98ad19b53520b9f325e7fb22166adc5a022fe30d3",
+    "74b1d6c6c2f90f76f55b438e77da74c8329c2c7391798389cfe2a677e583ab56",
+    "56e4a8f390454742d43bd2e82866aa0e8295da4db6bc074dd955e3d70cab4804",
+    "1420b7a308f6e8accd63908c6529a82019f970e994fbe4d27158a66c027dc9ba",
+    "3024e362696acd66ffcf22b5c755cfb4d54fe9232ed429aadb767ded1b175bd6"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "James is counting his Pokemon cards. He has 30 fire type, 20 grass type, and 40 water type. If he loses 8 of the water type and buys 14 grass type, what's the percentage chance (rounded to the nearest integer) that a randomly picked card will be a water type?",
+        "reference": "First find the final number of grass type Pokemon: 20 grass type + 14 grass type = <<20+14=34>>34 grass type\nThen find the final number of water type Pokemon: 40 water type - 8 water type = <<40-8=32>>32 water type\nThen add the number of each type of Pokemon to find the total number: 34 Pokemon + 32 Pokemon + 30 Pokemon = <<34+32+30=96>>96 Pokemon\nThen divide the number of water type Pokemon by the total number of Pokemon and multiply by 100% to express the answer as a percentage: 32 water type / 96 Pokemon * 100% = 33.333...%, which rounds down to 33%\n#### 33",
+        "answer": "To find the percentage chance that a randomly picked card is a water type, we need to determine the new total number of cards and the new number of water type cards after the changes.\n\n1.  **Initial counts:**\n    *   Fire type: 30\n    *   Grass type: 20\n    *   Water type: 40\n    *   Total initial cards: $30 + 20 + 40 = 90$\n\n2.  **Apply changes:**\n    *   Loses 8 water type cards: $40 - 8 = 32$ water type cards.\n    *   Buys 14 grass type cards: $20 + 14 = 34$ grass type cards.\n    *   Fire type remains unchanged at 30.\n\n3.  **Calculate new totals:**\n    *   New Water type count: 32\n    *   New Grass type count: 34\n    *   New Fire type count: 30\n    *   New Total cards: $32 + 34 + 30 = 96$\n\n4.  **Calculate the probability/percentage:**\n    *   Probability = $\\frac{\\text{Number of Water type cards}}{\\text{Total number of cards}}$\n    *   Probability = $\\frac{32}{96}$\n    *   Simplify the fraction: $\\frac{32}{96} = \\frac{1}{3}$\n    *   Convert to percentage: $\\frac{1}{3} \\approx 0.3333...$\n    *   Percentage: $33.33...\\%$\n\n5.  **Round to the nearest integer:**\n    *   $33.3",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Chad ordered a build-your-own burrito for lunch.  The base burrito is $6.50.  He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each.  He decides to upgrade his meal for an extra $3.00 which will add chips and a drink.  He has a gift card for $5.00 that he uses at check out.  How much does he still owe?",
+        "reference": "He orders 2 sauces at $0.25 each so 2*.25 = $<<2*.25=0.50>>0.50 for sauce\nHe orders extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and $0.50 for sauce for a total of 2+1+1+.50 = $<<2+1+1+.5=4.50>>4.50 in extras\nHis burrito cost $6.50 and he adds $4.50 in extras and upgrades his meal for $3.00 so now he owes, 6.50+4.50+3 = $<<6.50+4.50+3=14.00>>14.00\nHe has a $5.00 gift card and his current bill is $14.00 so he will owe 14-5 = $<<14-5=9.00>>9.00\n#### 9",
+        "answer": "To find out how much Chad still owes, let's break down the costs step by step:\n\n1.  **Base Burrito**: $6.50\n2.  **Extra Meat**: $2.00\n3.  **Extra Cheese**: $1.00\n4.  **Avocado**: $1.00\n5.  **Sauces**: 2 sauces at $0.25 each = $0.25 \\times 2 = $0.50\n6.  **Upgrade (Chips and Drink)**: $3.00\n\nNow, sum these amounts to get the total cost before the gift card:\n$$6.50 + 2.00 + 1.00 + 1.00 + 0.50 + 3.00$$\n\nCalculation:\n- $6.50 + 2.00 = 8.50$\n- $8.50 + 1.00 = 9.50$\n- $9.50 + 1.00 = 10.50$\n- $10.50 + 0.50 = 11.00$\n- $11.00 + 3.00 = 14.00$\n\nThe total cost is $14.00.\n\nNext, subtract the value of the gift card used:\n$$14.00 - 5.00 = 9.00$$\n\nChad still owes $9.00.\n\n\\boxed{9}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Kalinda is working on a 360 piece puzzle with her mom. Kalinda can normally add 4 pieces per minute. Her mom can typically place half as many pieces per minute as Kalinda.  How many hours will it take them to complete this puzzle?",
+        "reference": "Her mom places 2 pieces per minute because 4 / 2 = <<4/2=2>>2\nOn average they get in 6 pieces per minute because 4 + 2 = <<4+2=6>>6\nIt will take 60 minutes to complete the puzzle because 360 / 6 = <<360/6=60>>60\nIt will take one hour because 60 / 60 = <<60/60=1>>1\n#### 1",
+        "answer": "To find the total time required, we first determine the rate at which each person works and then their combined rate.\n\n1.  **Kalinda's rate**: She adds 4 pieces per minute.\n2.  **Mom's rate**: She places half as many pieces per minute as Kalinda.\n    $$ \\text{Mom's rate} = \\frac{1}{2} \\times 4 = 2 \\text{ pieces per minute} $$\n3.  **Combined rate**: Add their individual rates together.\n    $$ \\text{Total rate} = 4 + 2 = 6 \\text{ pieces per minute} $$\n4.  **Total time in minutes**: Divide the total number of pieces by the combined rate.\n    $$ \\text{Time (minutes)} = \\frac{360 \\text{ pieces}}{6 \\text{ pieces/minute}} = 60 \\text{ minutes} $$\n5.  **Convert to hours**: There are 60 minutes in 1 hour.\n    $$ \\text{Time (hours)} = \\frac{60 \\text{ minutes}}{60 \\text{ minutes/hour}} = 1 \\text{ hour} $$\n\n\\boxed{1}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "James is counting his Pokemon cards. He has 30 fire type, 20 grass type, and 40 water type. If he loses 8 of the water type and buys 14 grass type, what's the percentage chance (rounded to the nearest integer) that a randomly picked card will be a water type?",
+        "reference": "First find the final number of grass type Pokemon: 20 grass type + 14 grass type = <<20+14=34>>34 grass type\nThen find the final number of water type Pokemon: 40 water type - 8 water type = <<40-8=32>>32 water type\nThen add the number of each type of Pokemon to find the total number: 34 Pokemon + 32 Pokemon + 30 Pokemon = <<34+32+30=96>>96 Pokemon\nThen divide the number of water type Pokemon by the total number of Pokemon and multiply by 100% to express the answer as a percentage: 32 water type / 96 Pokemon * 100% = 33.333...%, which rounds down to 33%\n#### 33",
+        "answer": "To find the percentage chance that a randomly picked card is a water type, we need to determine the new total number of cards and the new number of water type cards after the changes described.\n\n**Step 1: Calculate the initial number of cards for each type.**\n*   Fire type: 30\n*   Grass type: 20\n*   Water type: 40\n\n**Step 2: Apply the changes.**\n*   James loses 8 water type cards: $40 - 8 = 32$ water type cards.\n*   James buys 14 grass type cards: $20 + 14 = 34$ grass type cards.\n*   The number of fire type cards remains unchanged at 30.\n\n**Step 3: Calculate the new total number of cards.**\n$$ \\text{Total} = (\\text{Fire}) + (\\text{Grass}) + (\\text{Water}) $$\n$$ \\text{Total} = 30 + 34 + 32 $$\n$$ \\text{Total} = 96 $$\n\n**Step 4: Calculate the probability (percentage) of picking a water type card.**\nThe number of water type cards is 32.\n$$ \\text{Probability} = \\frac{\\text{Number of Water Type Cards}}{\\text{Total Number of Cards}} $$\n$$ \\text{Probability} = \\frac{32}{96} $$\n\nSimplify the fraction:\n$$ \\frac{32}{96} = \\frac{1}{3} $$\n\nConvert to a percentage:\n$$ \\frac{1}{3} \\approx 0.3333... $$\n$$ 0.3333... \\times 100\\% = 3",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Chad ordered a build-your-own burrito for lunch.  The base burrito is $6.50.  He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each.  He decides to upgrade his meal for an extra $3.00 which will add chips and a drink.  He has a gift card for $5.00 that he uses at check out.  How much does he still owe?",
+        "reference": "He orders 2 sauces at $0.25 each so 2*.25 = $<<2*.25=0.50>>0.50 for sauce\nHe orders extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and $0.50 for sauce for a total of 2+1+1+.50 = $<<2+1+1+.5=4.50>>4.50 in extras\nHis burrito cost $6.50 and he adds $4.50 in extras and upgrades his meal for $3.00 so now he owes, 6.50+4.50+3 = $<<6.50+4.50+3=14.00>>14.00\nHe has a $5.00 gift card and his current bill is $14.00 so he will owe 14-5 = $<<14-5=9.00>>9.00\n#### 9",
+        "answer": "Let's break down the costs step by step:\n\n1.  **Base burrito**: $6.50\n2.  **Extra meat**: $2.00\n3.  **Extra cheese**: $1.00\n4.  **Avocado**: $1.00\n5.  **Sauces**: 2 sauces at $0.25 each = $0.25 \\times 2 = $0.50\n6.  **Upgrade (chips and drink)**: $3.00\n\nNow, sum these amounts to find the total cost before the gift card:\n$$6.50 + 2.00 + 1.00 + 1.00 + 0.50 + 3.00$$\n\nCalculation:\n- $6.50 + 2.00 = 8.50$\n- $8.50 + 1.00 = 9.50$\n- $9.50 + 1.00 = 10.50$\n- $10.50 + 0.50 = 11.00$\n- $11.00 + 3.00 = 14.00$\n\nThe total cost is $14.00.\n\nNext, subtract the gift card value:\n- Total cost: $14.00\n- Gift card: $5.00\n- Amount owed: $14.00 - 5.00 = 9.00$\n\nChad still owes $9.00.\n\n\\boxed{9}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Kalinda is working on a 360 piece puzzle with her mom. Kalinda can normally add 4 pieces per minute. Her mom can typically place half as many pieces per minute as Kalinda.  How many hours will it take them to complete this puzzle?",
+        "reference": "Her mom places 2 pieces per minute because 4 / 2 = <<4/2=2>>2\nOn average they get in 6 pieces per minute because 4 + 2 = <<4+2=6>>6\nIt will take 60 minutes to complete the puzzle because 360 / 6 = <<360/6=60>>60\nIt will take one hour because 60 / 60 = <<60/60=1>>1\n#### 1",
+        "answer": "To find the total time required to complete the puzzle, we first determine the rate at which Kalinda and her mom work together.\n\n1.  **Calculate Kalinda's rate:**\n    Kalinda adds 4 pieces per minute.\n\n2.  **Calculate her mom's rate:**\n    Her mom places half as many pieces per minute as Kalinda.\n    $$ \\text{Mom's rate} = \\frac{1}{2} \\times 4 = 2 \\text{ pieces per minute} $$\n\n3.  **Calculate their combined rate:**\n    $$ \\text{Combined rate} = \\text{Kalinda's rate} + \\text{Mom's rate} = 4 + 2 = 6 \\text{ pieces per minute} $$\n\n4.  **Calculate the total time in minutes:**\n    The puzzle has 360 pieces.\n    $$ \\text{Time (minutes)} = \\frac{\\text{Total pieces}}{\\text{Combined rate}} = \\frac{360}{6} = 60 \\text{ minutes} $$\n\n5.  **Convert minutes to hours:**\n    There are 60 minutes in 1 hour.\n    $$ \\text{Time (hours)} = \\frac{60}{60} = 1 \\text{ hour} $$\n\n\\boxed{1}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 292.58
+}

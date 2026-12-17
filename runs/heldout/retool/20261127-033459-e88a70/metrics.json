@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261127-033459-e88a70",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261127-033459-e88a70",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 271,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "2baf04e31d4e975c6e5cc8bb9db3a54aae4edf283ee1b94aeb7e34968d3c4bfa",
+    "cbc64e440347421ba7204ac99c03b2d5bb7b0c39592b28fc0cb06af22411b970",
+    "c8d0ff7fdd18b09dec31999d1e6a8c2cf38073dd2d6600eceb9c5d40d185b039",
+    "2ecb025c817b5fc409a422f14beb6ffff60f5348ab6f6dc3dd7d71f47754994c",
+    "a9798075c6e641a8b2e8ef991b2a5f7b2febb4569b42a4f7eb397ec80bb930d1",
+    "108322157a1a80c8fffdc04247bb587d51b31ae1098d6050ddaa84e211f3239e"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "John has 2 houses with 3 bedrooms each.  Each bedroom has 2 windows each.  There are an additional 4 windows in each house not connected to bedrooms.  How many total windows are there between the houses?",
+        "reference": "Each house has 3*2=<<3*2=6>>6 windows for the bedrooms\nSo each house has 6+4=<<6+4=10>>10 windows\nSo the total number of windows is 10*2=<<10*2=20>>20 windows\n#### 20",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\nbedrooms_per_house = 3\nwindows_per_bedroom = 2\nadditional_windows_per_house = 4\nnum_houses = 2\n\nwindows_per_house = (bedrooms_per_house * windows_per_bedroom) + additional_windows_per_house\ntotal_windows = windows_per_house * num_houses\n\nprint(total_windows)\n</python>",
+            "tokens": 72,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "20",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{20}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "John has 2 houses with 3 bedrooms each.  Each bedroom has 2 windows each.  There are an additional 4 windows in each house not connected to bedrooms.  How many total windows are there between the houses?",
+        "reference": "Each house has 3*2=<<3*2=6>>6 windows for the bedrooms\nSo each house has 6+4=<<6+4=10>>10 windows\nSo the total number of windows is 10*2=<<10*2=20>>20 windows\n#### 20",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate windows in bedrooms\nbedrooms_per_house = 3\nwindows_per_bedroom = 2\nhouses = 2\n\nwindows_in_bedrooms_per_house = bedrooms_per_house * windows_per_bedroom\ntotal_windows_in_bedrooms = windows_in_bedrooms_per_house * houses\n\n# Calculate additional windows\nadditional_windows_per_house = 4\ntotal_additional_windows = additional_windows_per_house * houses\n\n# Calculate total windows\ntotal_windows = total_windows_in_bedrooms + total_additional_windows\nprint(total_windows)\n</python>",
+            "tokens": 109,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "20",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{20}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "John has 2 houses with 3 bedrooms each.  Each bedroom has 2 windows each.  There are an additional 4 windows in each house not connected to bedrooms.  How many total windows are there between the houses?",
+        "reference": "Each house has 3*2=<<3*2=6>>6 windows for the bedrooms\nSo each house has 6+4=<<6+4=10>>10 windows\nSo the total number of windows is 10*2=<<10*2=20>>20 windows\n#### 20",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of windows, let's break down the count for one house and then multiply by the number of houses.\n\n**Step 1: Calculate the number of windows in one bedroom.**\nEach bedroom has 2 windows.\n$$ \\text{Windows per bedroom} = 2 $$\n\n**Step 2: Calculate the total number of windows in the bedrooms of one house.**\nThere are 3 bedrooms in each house.\n$$ \\text{Bedroom windows per house} = 3 \\text{ bedrooms} \\times 2 \\text{ windows/bedroom} = 6 \\text{ windows} $$\n\n**Step 3: Calculate the total number of windows in one house.**\nEach house has an additional 4 windows not connected to bedrooms.\n$$ \\text{Total windows per house} = \\text{Bedroom windows} + \\text{Additional windows} $$\n$$ \\text{",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 362.13
+}

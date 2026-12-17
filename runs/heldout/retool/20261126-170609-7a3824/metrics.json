@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-170609-7a3824",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-170609-7a3824",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 55,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "07836807c799f44f985d68c5ac193129be1a909f70dd66f3ca725237c70d21d0",
+    "0dd2f0349ad536b73d1628c7a8ba96eae512476c34cb8f1c105017e1597b15dd",
+    "08b78a955d65a516d71029ff129278b6417030e46ee9ee427c64050e4588e306",
+    "92f2d98be649fba50e5e505aa5f7c10a19c95fee4c992f52b0ddb2abfa293dfc",
+    "647821b44f949ee263abd388fe3734251e02bf9de21bef6d6d58c711eef32b8d",
+    "97d5219c26d5f213d15d38a29da0327a429a3e1defe4b80b945bd3c78c273b8e"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Jean has 30 lollipops. Jean eats 2 of the lollipops. With the remaining lollipops, Jean wants to package 2 lollipops in one bag. How many bags can Jean fill?",
+        "reference": "Jean has 30 - 2 = <<30-2=28>>28 lollipops\nJean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops\n#### 14",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>remaining_lollipops = 30 - 2; bags = remaining_lollipops // 2; print(bags)</python>",
+            "tokens": 30,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "14",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Jean can fill 14 bags.\n\n\\boxed{14}",
+            "tokens": 16,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "Jean has 30 lollipops. Jean eats 2 of the lollipops. With the remaining lollipops, Jean wants to package 2 lollipops in one bag. How many bags can Jean fill?",
+        "reference": "Jean has 30 - 2 = <<30-2=28>>28 lollipops\nJean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops\n#### 14",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Jean starts with 30 lollipops\ntotal_lollipops = 30\n\n# Jean eats 2 lollipops\neaten_lollipops = 2\n\n# Calculate remaining lollipops\nremaining_lollipops = total_lollipops - eaten_lollipops\n\n# Jean wants to package 2 lollipops in one bag\nlollipops_per_bag = 2\n\n# Calculate the number of bags\nnum_bags = remaining_lollipops // lollipops_per_bag\n\nprint(remaining_lollipops)\nprint(num_bags)\n</python>",
+            "tokens": 136,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "28\n14",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Jean has 28 lollipops remaining after eating 2. Dividing 28 by 2 gives 14 bags.\n\n\\boxed{14}",
+            "tokens": 37,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Jean has 30 lollipops. Jean eats 2 of the lollipops. With the remaining lollipops, Jean wants to package 2 lollipops in one bag. How many bags can Jean fill?",
+        "reference": "Jean has 30 - 2 = <<30-2=28>>28 lollipops\nJean can fill up 28 / 2 = <<28/2=14>>14 bags with lollipops\n#### 14",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the number of bags Jean can fill, follow these steps:\n\n1.  **Calculate the remaining lollipops:**\n    Jean starts with 30 lollipops and eats 2.\n    $$30 - 2 = 28$$\n    So, Jean has 28 lollipops left.\n\n2.  **Calculate the number of bags:**\n    Jean wants to package 2 lollipops into one bag. We divide the remaining number of lollipops by the number of lollipops per bag.\n    $$28 \\div 2 = 14$$\n\nJean can fill 14 bags.\n\n\\boxed{14}",
+            "tokens": 151,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 205.23
+}

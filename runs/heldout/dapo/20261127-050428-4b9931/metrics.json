@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-050428-4b9931",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-050428-4b9931",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 290,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "f2e1974622d51a7d1e599d532b1ad9cc8f118d566894e20a5400d8cd5eaef10f",
+    "6455dc9a850b911db8a48a2c99c5803bda300cbc3389b2bad0ba103bdc76d740",
+    "419f9f70057748dce4bb36dcc53dcd7757fd0794656f8ce30ca591e0f842f88e",
+    "a6d3a04eaa27136fb27acc182076bcf9f46e5459b872f07da3d4620f9f884a71",
+    "f8f4a5b278d9da3d80e098c180636c01bf933aa92502423bb9755c8f05ef42d5",
+    "003c5304d9aeda0ff30e926faf27e7c05d3f50f4092b2f11e6230f8f386a342e",
+    "33128756c09a732cb456b46e910f6ac69edf3ca3fc3b49818bc0d80f884de474",
+    "f96abc956849b96f4d38b2a364805f3e260c93285cfbb01deb04150c14ea23ab"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Ali is a superstar counter. He has won 22 medals for counting super fast. His friend Izzy is also a really good counter and has 5 less medals than Ali. Together they have 10 times less medals than have been given out for counting. How many medals have been given out for counting?",
+        "reference": "Izzy has 22-5=<<22-5=17>>17 medal\nMedals of Ali and Izzy 22+17=<<22+17=39>>39 medals\n10 times their medals is 39*10=<<10*39=390>>390 medals\n#### 390",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Find the number of medals Ali has:**\n    The problem states Ali has won 22 medals.\n    $Ali = 22$\n\n2.  **Find the number of medals Izzy has:**\n    Izzy has 5 less medals than Ali.\n    $Izzy = 22 - 5 = 17$\n\n3.  **Find the total number of medals Ali and Izzy have together:**\n    $Total_{Ali+Izzy} = 22 + 17 = 39$\n\n4.  **Find the total number of medals given out for counting:**\n    The problem states that together they have 10 times *less* medals than have been given out. This means the total given out is 10 times the sum of their medals.\n    $Total_{Given} = 39 \\times 10 = 390$\n\nThe numerical answer is 390.\n\n\\boxed{390}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "4 adults and 8 children are to share 8 packets of chocolate bars. Each packet contains 5 chocolate bars. If each adult gets 6 chocolate bars and the rest are to be shared equally among the children, how many will each child get?",
+        "reference": "Each packet contains 5 chocolate bars so 8 packets contain a total of 8*5 = <<8*5=40>>40 bars\nEach adult gets 6 bars so 4 adults will get 6*4 = <<6*4=24>>24 bars in total\nThere are now 40-24 = <<40-24=16>>16 bars left\n16 bars are shared equally among 8 children, so each child will get 16/8 = <<16/8=2>>2 bars\n#### 2",
+        "answer": "First, calculate the total number of chocolate bars available:\n$$8 \\text{ packets} \\times 5 \\text{ bars/packet} = 40 \\text{ chocolate bars}$$\n\nNext, calculate the number of bars given to the adults:\nThere are 4 adults, and each gets 6 bars.\n$$4 \\text{ adults} \\times 6 \\text{ bars/adult} = 24 \\text{ chocolate bars}$$\n\nNow, determine the number of bars remaining for the children:\n$$40 \\text{ total bars} - 24 \\text{ bars for adults} = 16 \\text{ chocolate bars}$$\n\nFinally, divide the remaining bars equally among the 8 children:\n$$16 \\text{ bars} / 8 \\text{ children} = 2 \\text{ bars per child}$$\n\n\\boxed{2}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Susan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, how much money does she earn for the online task?",
+        "reference": "Because she rests for half an hour, the time she works is 11 - 8 - 0.5 = <<11-8-0.5=2.5>>2.5 hours.\nSo she works 2.5 * 60 = <<2.5*60=150>>150 minutes\nShe earns $5 per 10 minutes, so for the online task she earns in total 150 * 5/10=$<<150*5/10=75>>75.\n#### 75",
+        "answer": "To find out how much Susan earns, we need to calculate the total time she works and then determine how many tasks she completes in that time.\n\n1.  **Calculate the total duration from 8 a.m. to 11 a.m.:**\n    From 8:00 a.m. to 11:00 a.m. is a total of 3 hours.\n    Since there are 60 minutes in an hour:\n    $3 \\text{ hours} \\times 60 \\text{ minutes/hour} = 180 \\text{ minutes}$.\n\n2.  **Subtract the break time:**\n    Susan pauses for half an hour (30 minutes).\n    $\\text{Working time} = 180 \\text{ minutes} - 30 \\text{ minutes} = 150 \\text{ minutes}$.\n\n3.  **Calculate the number of tasks completed:**\n    She earns $5 every 10 minutes.\n    $\\text{Number of tasks} = \\frac{\\text{Working time}}{\\text{Time per task}} = \\frac{150}{10} = 15 \\text{ tasks}$.\n\n4.  **Calculate the total earnings:**\n    $\\text{Total earnings} = \\text{Number of tasks} \\times \\text{Earnings per task}$\n    $\\text{Total earnings} = 15 \\times 5 = 75$.\n\nSusan earns $75.\n\n\\boxed{75}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Ali is a superstar counter. He has won 22 medals for counting super fast. His friend Izzy is also a really good counter and has 5 less medals than Ali. Together they have 10 times less medals than have been given out for counting. How many medals have been given out for counting?",
+        "reference": "Izzy has 22-5=<<22-5=17>>17 medal\nMedals of Ali and Izzy 22+17=<<22+17=39>>39 medals\n10 times their medals is 39*10=<<10*39=390>>390 medals\n#### 390",
+        "answer": "Let's break down the information given in the problem step by step:\n\n1.  **Ali's medals**: Ali has won 22 medals.\n    $$ \\text{Ali} = 22 $$\n\n2.  **Izzy's medals**: Izzy has 5 less medals than Ali.\n    $$ \\text{Izzy} = 22 - 5 = 17 $$\n\n3.  **Total medals won by Ali and Izzy**:\n    $$ \\text{Total (Ali + Izzy)} = 22 + 17 = 39 $$\n\n4.  **Total medals given out**: The problem states that together they have \"10 times less medals\" than have been given out. This means the sum of their medals is equal to $\\frac{1}{10}$ of the total medals given out.\n    Let $T$ be the total medals given out.\n    $$ 39 = \\frac{1}{10} \\times T $$\n\n5.  **Calculate $T$**:\n    To find $T$, we multiply both sides by 10.\n    $$ T = 39 \\times 10 = 390 $$\n\nSo, 390 medals have been given out for counting.\n\n\\boxed{390}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "4 adults and 8 children are to share 8 packets of chocolate bars. Each packet contains 5 chocolate bars. If each adult gets 6 chocolate bars and the rest are to be shared equally among the children, how many will each child get?",
+        "reference": "Each packet contains 5 chocolate bars so 8 packets contain a total of 8*5 = <<8*5=40>>40 bars\nEach adult gets 6 bars so 4 adults will get 6*4 = <<6*4=24>>24 bars in total\nThere are now 40-24 = <<40-24=16>>16 bars left\n16 bars are shared equally among 8 children, so each child will get 16/8 = <<16/8=2>>2 bars\n#### 2",
+        "answer": "First, calculate the total number of chocolate bars available:\n$$ \\text{Total bars} = 8 \\text{ packets} \\times 5 \\text{ bars/packet} = 40 \\text{ bars} $$\n\nNext, calculate the number of bars given to the adults:\nThere are 4 adults, and each gets 6 bars.\n$$ \\text{Bars for adults} = 4 \\times 6 = 24 \\text{ bars} $$\n\nNow, determine the number of bars remaining for the children:\n$$ \\text{Remaining bars} = \\text{Total bars} - \\text{Bars for adults} $$\n$$ \\text{Remaining bars} = 40 - 24 = 16 \\text{ bars} $$\n\nFinally, divide the remaining bars equally among the 8 children:\n$$ \\text{Bars per child} = \\frac{16}{8} = 2 $$\n\n\\boxed{2}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Susan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, how much money does she earn for the online task?",
+        "reference": "Because she rests for half an hour, the time she works is 11 - 8 - 0.5 = <<11-8-0.5=2.5>>2.5 hours.\nSo she works 2.5 * 60 = <<2.5*60=150>>150 minutes\nShe earns $5 per 10 minutes, so for the online task she earns in total 150 * 5/10=$<<150*5/10=75>>75.\n#### 75",
+        "answer": "To find out how much money Susan earns, we need to calculate the total time she works and then determine how many tasks she completes in that time.\n\n**Step 1: Calculate the total duration of the work period.**\nThe work period is from 8 a.m. to 11 a.m.\nTotal time = $11 - 8 = 3$ hours.\n\n**Step 2: Convert the total time into minutes.**\nSince her earning rate is given in minutes, we convert hours to minutes.\n$3 \\text{ hours} \\times 60 \\text{ minutes/hour} = 180 \\text{ minutes}$.\n\n**Step 3: Subtract the break time.**\nSusan pauses for half an hour (30 minutes).\nWorking time = Total time - Break time\nWorking time = $180 \\text{ minutes} - 30 \\text{ minutes} = 150 \\text{ minutes}$.\n\n**Step 4: Calculate the number of tasks completed.**\nSusan earns $5 every 10 minutes.\nNumber of tasks = $\\frac{\\text{Working time}}{\\text{Time per task}}$\nNumber of tasks = $\\frac{150}{10} = 15$ tasks.\n\n**Step 5: Calculate the total earnings.**\nTotal earnings = Number of tasks $\\times$ Earnings per task\nTotal earnings = $15 \\times \\$5 = \\$75$.\n\nThe numerical answer is 75.\n\n\\boxed{75}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10G",
+  "seconds": 332.77
+}

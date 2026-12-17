@@ -1,0 +1,2599 @@
+{
+  "algorithm": "pytrio-jev",
+  "run_id": "20261126-152806-6dd2b2",
+  "checkpoint": "runs/pytrio-jev/20261126-131614-6fcd99",
+  "remote_path": "runs/heldout/pytrio-jev/20261126-152806-6dd2b2",
+  "dataset": "LocalLLaMA/typed-decisions",
+  "dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "eval_dataset": "LocalLLaMA/typed-decisions",
+  "eval_dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "dataset_config": "all",
+  "offset": 200,
+  "size": 40,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "invoice_processing_000000",
+    "invoice_processing_000001",
+    "invoice_processing_000002",
+    "invoice_processing_000003",
+    "invoice_processing_000004",
+    "invoice_processing_000005",
+    "invoice_processing_000006",
+    "invoice_processing_000007",
+    "invoice_processing_000008",
+    "invoice_processing_000009",
+    "invoice_processing_000010",
+    "invoice_processing_000011",
+    "invoice_processing_000012",
+    "invoice_processing_000013",
+    "invoice_processing_000014",
+    "invoice_processing_000015",
+    "invoice_processing_000016",
+    "invoice_processing_000017",
+    "invoice_processing_000018",
+    "invoice_processing_000019",
+    "invoice_processing_000020",
+    "invoice_processing_000021",
+    "invoice_processing_000022",
+    "invoice_processing_000023",
+    "invoice_processing_000024",
+    "invoice_processing_000025",
+    "invoice_processing_000026",
+    "invoice_processing_000027",
+    "invoice_processing_000028",
+    "invoice_processing_000029",
+    "invoice_processing_000030",
+    "invoice_processing_000031",
+    "invoice_processing_000032",
+    "invoice_processing_000033",
+    "invoice_processing_000034",
+    "invoice_processing_000035",
+    "invoice_processing_000036",
+    "invoice_processing_000037",
+    "invoice_processing_000038",
+    "invoice_processing_000039"
+  ],
+  "eval_before": {
+    "correct": 99,
+    "total": 200,
+    "examples": [
+      {
+        "id": "invoice_processing_000000",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "3",
+              "Material: a large or unexplained difference."
+            ],
+            "reference": [
+              "2",
+              "Moderate: a real difference worth confirming."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "manual_review",
+              "A human in finance must review the discrepancy."
+            ],
+            "reference": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ],
+            "reference": [
+              "false",
+              "There is a discrepancy against the order or the delivery."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invoice_processing_000001",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "3",
+              "Material: a large or unexplained difference."
+            ],
+            "reference": [
+              "3",
+              "Material: a large or unexplained difference."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "hold",
+              "Something needs confirming before payment; hold pending clarification."
+            ],
+            "reference": [
+              "manual_review",
+              "A human in finance must review the discrepancy."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ],
+            "reference": [
+              "false",
+              "There is a discrepancy against the order or the delivery."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invoice_processing_000002",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "0",
+              "None: everything reconciles."
+            ],
+            "reference": [
+              "0",
+              "None: everything reconciles."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ],
+            "reference": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ],
+            "reference": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5385836958885193
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4319475591182709
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5830925703048706
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.41450855135917664
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.36965370178222656
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4291406571865082
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8757911324501038
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.47114986181259155
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6154581308364868
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.3075818419456482
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4403197169303894
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6805089712142944
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.41841739416122437
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.39750736951828003
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.46428433060646057
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.37106895446777344
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.35349154472351074
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4634372889995575
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.45651593804359436
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4177742004394531
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4662991762161255
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.34366151690483093
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.38793283700942993
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5838724374771118
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.33482348918914795
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.39631497859954834
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4433988332748413
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3236616551876068
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.445222407579422
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5053762793540955
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8826014399528503
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4900522828102112
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5365517735481262
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8965343236923218
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4519020915031433
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.542041540145874
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.39564236998558044
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.37669122219085693
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5938363075256348
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.42588621377944946
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3688560426235199
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8807970285415649
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.42104342579841614
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.7424459457397461
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.39631494879722595
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5552144646644592
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8592070937156677
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4156127870082855
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5272476673126221
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.32205623388290405
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4125232696533203
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5049596428871155
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3860362768173218
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.35600733757019043
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8807970285415649
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4126788377761841
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.33482348918914795
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.46441635489463806
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5942906737327576
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.41717207431793213
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3982253968715668
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4902518689632416
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.91326904296875
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5446532964706421
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6268178224563599
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.7715319991111755
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4145970642566681
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5478988885879517
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.3625301122665405
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.44837674498558044
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4521244764328003
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9286684989929199
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4516755938529968
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5426275730133057
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8888837099075317
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.42980244755744934
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5453312993049622
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3916817009449005
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4085041284561157
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4355942904949188
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9304466843605042
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.48361584544181824
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5860438942909241
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3677918016910553
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.47655487060546875
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.48555025458335876
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.7322403192520142
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.35702893137931824
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4539603888988495
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.2885095179080963
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.35491517186164856
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4127441942691803
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.8350932598114014
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4722435772418976
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5677462816238403
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.3128364086151123
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.41799497604370117
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6419886350631714
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3542800843715668
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.42722055315971375
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4125353693962097
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.42284688353538513
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3688560426235199
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4423189163208008
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.4045257568359375
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3858323395252228
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6105285882949829
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.5121941566467285
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4239184558391571
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6773038506507874
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.34239622950553894
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.41916215419769287
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5731634497642517
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3060136139392853
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.42673206329345703
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6983886957168579
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9151960611343384
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5132445096969604
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6614533066749573
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.3625301122665405
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3840239346027374
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.8807970285415649
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4594244062900543
+        }
+      ]
+    ],
+    "mean_confidence": 0.6011665128171444,
+    "mean_negative_log_likelihood": 0.9972058971971274
+  },
+  "eval_after": {
+    "correct": 112,
+    "total": 200,
+    "examples": [
+      {
+        "id": "invoice_processing_000000",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "2",
+              "Moderate: a real difference worth confirming."
+            ],
+            "reference": [
+              "2",
+              "Moderate: a real difference worth confirming."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "manual_review",
+              "A human in finance must review the discrepancy."
+            ],
+            "reference": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ],
+            "reference": [
+              "false",
+              "There is a discrepancy against the order or the delivery."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "3",
+              "Critical; requires action within the same day."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invoice_processing_000001",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "2",
+              "Moderate: a real difference worth confirming."
+            ],
+            "reference": [
+              "3",
+              "Material: a large or unexplained difference."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "manual_review",
+              "A human in finance must review the discrepancy."
+            ],
+            "reference": [
+              "manual_review",
+              "A human in finance must review the discrepancy."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "false",
+              "There is a discrepancy against the order or the delivery."
+            ],
+            "reference": [
+              "false",
+              "There is a discrepancy against the order or the delivery."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "invoice_processing_000002",
+        "decisions": [
+          {
+            "field": "discrepancy_severity",
+            "selected": [
+              "1",
+              "Trivial: rounding or a cosmetic difference."
+            ],
+            "reference": [
+              "0",
+              "None: everything reconciles."
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ],
+            "reference": [
+              "approve",
+              "Matches the order and delivery; approve for payment."
+            ]
+          },
+          {
+            "field": "duplicate",
+            "selected": [
+              "false",
+              "No"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "matches_order",
+            "selected": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ],
+            "reference": [
+              "true",
+              "Line items, quantities and amounts reconcile."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.6561505794525146
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5477079749107361
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7648142576217651
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.7380766272544861
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5630275011062622
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6281288266181946
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3797689974308014
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5728685259819031
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6837089657783508
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.44711142778396606
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5511894822120667
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6930827498435974
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4024218022823334
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5230693221092224
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6710658073425293
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.4799337387084961
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4657575488090515
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7065842747688293
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.7741368412971497
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5610122680664062
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.77085280418396
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4482780992984772
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5985227823257446
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6926026344299316
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.587027907371521
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.46769535541534424
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7928833961486816
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.6366567015647888
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5731653571128845
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6011978387832642
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9424399733543396
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8190749883651733
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6781787872314453
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9214394092559814
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7732391953468323
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5839648246765137
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.3840239346027374
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5694886445999146
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7184180021286011
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.6865658164024353
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6829257607460022
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6917965412139893
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5031195282936096
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.40439534187316895
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6772966384887695
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.41702815890312195
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4239174425601959
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7440534830093384
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4431114196777344
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.4396212697029114
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5872665643692017
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.7201579213142395
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6491899490356445
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6267319917678833
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5867953300476074
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5477079749107361
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7415916323661804
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5878188014030457
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.42950546741485596
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6846434473991394
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9410828351974487
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8354226350784302
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.746428370475769
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4876345694065094
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5213615894317627
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6619530916213989
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5235934257507324
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3752480149269104
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7443707585334778
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9745123386383057
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8481535315513611
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4737339913845062
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.3701574206352234
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.3826625347137451
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7758244872093201
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.6631006002426147
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.44917312264442444
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7463783621788025
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9674192667007446
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8632827401161194
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7443388104438782
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5103830695152283
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.55740886926651
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6392818689346313
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4452511668205261
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.48572564125061035
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7559302449226379
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.6887598037719727
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6085910797119141
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6314340233802795
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.41023683547973633
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6272768378257751
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6964435577392578
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4082866907119751
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5789937973022461
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7184180021286011
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.5528358221054077
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.42420655488967896
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7005967497825623
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.5802821516990662
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.33281955122947693
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6610173583030701
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4924565553665161
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5850105285644531
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7630252838134766
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.6033225059509277
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6494261026382446
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7185570001602173
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.7547191381454468
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.505355954170227
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.743818998336792
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": false,
+          "confidence": 0.4419209063053131
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5578614473342896
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6679216027259827
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.9624373912811279
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8726122975349426
+        },
+        {
+          "field": "duplicate",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "matches_order",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4737339913845062
+        }
+      ],
+      [
+        {
+          "field": "discrepancy_severity",
+          "correct": true,
+          "confidence": 0.7187312245368958
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5695253610610962
+        },
+        {
+          "field": "duplicate",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "matches_order",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7694874405860901
+        }
+      ]
+    ],
+    "mean_confidence": 0.6356307476758957,
+    "mean_negative_log_likelihood": 1.0228094403073191
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10G",
+  "seconds": 41.81
+}

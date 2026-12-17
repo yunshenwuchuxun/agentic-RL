@@ -1,0 +1,161 @@
+vision-grpo: $24.99 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-VK2b44urUJuUy8BXgrDdzK
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:visual_policy, 
+│   PythonPackage:distillation
+└── ✓ Created Function run_visual.
+Loading Qwen/Qwen3.5-4B on NVIDIA L40S
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 626.25it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<05:44,  2.10it/s]
+[1ALoading weights:   3%|▎         | 20/723 [00:00<00:15, 44.94it/s]
+[1ALoading weights:   4%|▍         | 31/723 [00:00<00:11, 60.56it/s]
+[1ALoading weights:   6%|▌         | 42/723 [00:00<00:10, 67.83it/s]
+[1ALoading weights:   8%|▊         | 61/723 [00:00<00:07, 92.18it/s]
+[1ALoading weights:  10%|█         | 73/723 [00:01<00:06, 97.39it/s]
+[1ALoading weights:  13%|█▎        | 93/723 [00:01<00:05, 112.83it/s]
+[1ALoading weights:  16%|█▌        | 113/723 [00:01<00:04, 131.95it/s]
+[1ALoading weights:  18%|█▊        | 129/723 [00:01<00:04, 134.36it/s]
+[1ALoading weights:  20%|██        | 147/723 [00:01<00:04, 143.88it/s]
+[1ALoading weights:  23%|██▎       | 163/723 [00:01<00:03, 147.59it/s]
+[1ALoading weights:  25%|██▍       | 180/723 [00:01<00:03, 149.75it/s]
+[1ALoading weights:  27%|██▋       | 198/723 [00:01<00:03, 151.99it/s]
+[1ALoading weights:  30%|██▉       | 214/723 [00:01<00:03, 148.15it/s]
+[1ALoading weights:  32%|███▏      | 229/723 [00:02<00:03, 144.16it/s]
+[1ALoading weights:  34%|███▍      | 248/723 [00:02<00:03, 151.70it/s]
+[1ALoading weights:  37%|███▋      | 265/723 [00:02<00:02, 156.00it/s]
+[1ALoading weights:  40%|███▉      | 287/723 [00:02<00:02, 166.62it/s]
+[1ALoading weights:  42%|████▏     | 304/723 [00:02<00:02, 162.72it/s]
+[1ALoading weights:  44%|████▍     | 321/723 [00:02<00:02, 151.57it/s]
+[1ALoading weights:  47%|████▋     | 339/723 [00:02<00:02, 153.53it/s]
+[1ALoading weights:  49%|████▉     | 356/723 [00:02<00:02, 156.04it/s]
+[1ALoading weights:  51%|█████▏    | 372/723 [00:02<00:02, 156.77it/s]
+[1ALoading weights:  54%|█████▎    | 388/723 [00:03<00:02, 151.62it/s]
+[1ALoading weights:  56%|█████▋    | 408/723 [00:03<00:01, 164.47it/s]
+[1ALoading weights:  60%|██████    | 434/723 [00:03<00:01, 190.08it/s]
+[1ALoading weights:  67%|██████▋   | 482/723 [00:03<00:00, 264.54it/s]
+[1ALoading weights:  82%|████████▏ | 590/723 [00:03<00:00, 492.37it/s]
+[1ALoading weights:  99%|█████████▉| 718/723 [00:03<00:00, 698.45it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:03<00:00, 200.40it/s]
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+vision-grpo group 1: reward=0.000, gradient=0.0000
+vision-grpo group 2: reward=0.000, gradient=0.0000
+vision-grpo group 3: reward=0.000, gradient=0.0000
+vision-grpo group 4: reward=0.000, gradient=0.0000
+Saved vision-grpo results to /Users/yunshen/code/agentic-RL/runs/vision-grpo/20261126-144250-85d932
+Optimizer steps: 0
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-VK2b44urUJuUy8BXgrDdzK
+alfworld: $24.80 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-F7ceL9iRHyj32mJJjGPzdQ
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:alf_labs
+└── ✓ Created Function run_environment.
+Loading Qwen/Qwen3.5-4B on NVIDIA A10
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 865.61it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<04:23,  2.74it/s]
+[1ALoading weights:   3%|▎         | 21/723 [00:00<00:12, 54.01it/s]
+[1ALoading weights:   6%|▌         | 40/723 [00:00<00:07, 89.60it/s]
+[1ALoading weights:   7%|▋         | 54/723 [00:00<00:06, 100.66it/s]
+[1ALoading weights:  10%|█         | 75/723 [00:00<00:05, 127.76it/s]
+[1ALoading weights:  13%|█▎        | 94/723 [00:00<00:04, 140.87it/s]
+[1ALoading weights:  16%|█▌        | 115/723 [00:01<00:04, 150.77it/s]
+[1ALoading weights:  19%|█▊        | 134/723 [00:01<00:03, 160.90it/s]
+[1ALoading weights:  21%|██        | 152/723 [00:01<00:03, 158.36it/s]
+[1ALoading weights:  25%|██▍       | 178/723 [00:01<00:03, 181.56it/s]
+[1ALoading weights:  28%|██▊       | 199/723 [00:01<00:02, 185.20it/s]
+[1ALoading weights:  30%|███       | 218/723 [00:01<00:02, 182.69it/s]
+[1ALoading weights:  33%|███▎      | 237/723 [00:01<00:02, 176.97it/s]
+[1ALoading weights:  35%|███▌      | 255/723 [00:01<00:02, 172.05it/s]
+[1ALoading weights:  39%|███▊      | 279/723 [00:01<00:02, 190.18it/s]
+[1ALoading weights:  42%|████▏     | 304/723 [00:02<00:02, 205.80it/s]
+[1ALoading weights:  45%|████▍     | 325/723 [00:02<00:02, 188.71it/s]
+[1ALoading weights:  48%|████▊     | 345/723 [00:02<00:02, 188.32it/s]
+[1ALoading weights:  50%|█████     | 365/723 [00:02<00:02, 168.87it/s]
+[1ALoading weights:  53%|█████▎    | 384/723 [00:02<00:01, 173.72it/s]
+[1ALoading weights:  56%|█████▋    | 408/723 [00:02<00:01, 188.00it/s]
+[1ALoading weights:  59%|█████▉    | 430/723 [00:02<00:01, 192.21it/s]
+[1ALoading weights:  68%|██████▊   | 491/723 [00:02<00:00, 307.65it/s]
+[1ALoading weights:  83%|████████▎ | 602/723 [00:02<00:00, 528.52it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:03<00:00, 238.83it/s]
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+alfworld group 1: actor=1.44206, critic=0.00000
+alfworld group 2: actor=1.22885, critic=0.00000
+alfworld group 3: actor=0.92453, critic=0.00000
+alfworld group 4: actor=5.06678, critic=0.00000
+Saved alfworld results to /Users/yunshen/code/agentic-RL/runs/alfworld/20261126-144747-195d80
+Optimizer steps: 4
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-F7ceL9iRHyj32mJJjGPzdQ
+tempo: $24.68 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-rjlV5ailEmOtHympzIXpHb
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:alf_labs
+└── ✓ Created Function run_environment.
+Loading Qwen/Qwen3.5-4B on NVIDIA A10
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 788.48it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<04:33,  2.64it/s]
+[1ALoading weights:   3%|▎         | 24/723 [00:00<00:10, 63.59it/s]
+[1ALoading weights:   6%|▌         | 40/723 [00:00<00:07, 89.62it/s]
+[1ALoading weights:   8%|▊         | 55/723 [00:00<00:06, 104.73it/s]
+[1ALoading weights:  11%|█         | 76/723 [00:00<00:04, 133.59it/s]
+[1ALoading weights:  13%|█▎        | 94/723 [00:00<00:04, 141.71it/s]
+[1ALoading weights:  16%|█▌        | 115/723 [00:01<00:03, 155.66it/s]
+[1ALoading weights:  19%|█▊        | 134/723 [00:01<00:03, 156.55it/s]
+[1ALoading weights:  21%|██        | 152/723 [00:01<00:03, 159.57it/s]
+[1ALoading weights:  24%|██▎       | 170/723 [00:01<00:03, 162.80it/s]
+[1ALoading weights:  26%|██▌       | 187/723 [00:01<00:03, 162.44it/s]
+[1ALoading weights:  28%|██▊       | 204/723 [00:01<00:03, 164.29it/s]
+[1ALoading weights:  31%|███       | 224/723 [00:01<00:02, 173.78it/s]
+[1ALoading weights:  33%|███▎      | 242/723 [00:01<00:02, 173.47it/s]
+[1ALoading weights:  36%|███▌      | 260/723 [00:01<00:02, 170.93it/s]
+[1ALoading weights:  40%|███▉      | 288/723 [00:01<00:02, 198.94it/s]
+[1ALoading weights:  43%|████▎     | 308/723 [00:02<00:02, 168.04it/s]
+[1ALoading weights:  46%|████▌     | 332/723 [00:02<00:02, 172.39it/s]
+[1ALoading weights:  49%|████▉     | 353/723 [00:02<00:02, 175.64it/s]
+[1ALoading weights:  51%|█████▏    | 372/723 [00:02<00:01, 178.01it/s]
+[1ALoading weights:  55%|█████▍    | 397/723 [00:02<00:01, 192.86it/s]
+[1ALoading weights:  58%|█████▊    | 417/723 [00:02<00:01, 182.19it/s]
+[1ALoading weights:  68%|██████▊   | 490/723 [00:02<00:00, 327.16it/s]
+[1ALoading weights:  86%|████████▋ | 624/723 [00:02<00:00, 599.06it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:02<00:00, 242.32it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+tempo group 1: actor=4.95517, critic=7.18062
+tempo group 2: actor=1.27709, critic=3.12973
+tempo group 3: actor=0.00000, critic=0.00000
+tempo group 4: actor=0.55750, critic=4.50534
+Saved tempo results to /Users/yunshen/code/agentic-RL/runs/tempo/20261126-145115-a9c80d
+Optimizer steps: 3
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-rjlV5ailEmOtHympzIXpHb
+Pending verification: vision-grpo

@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-225110-435a77",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-225110-435a77",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 258,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ac1795f5542994ab5c67d5f",
+    "5ab1e984554299340b525428",
+    "5a86769c5542994775f60776",
+    "5ab7da6f55429928e1fe3928",
+    "5ae497f15542995ad6573db8",
+    "5ae6f2a7554299572ea5464a"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Who is known for producing the documentary television series based on the book by science historian James Burke?",
+        "reference": "James Burke",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>James Burke documentary television series</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "James Burke (science historian): James Burke (born 22 December 1936) is a British broadcaster, science historian, author, and television producer, who is known, among other things, for his documentary television series \"Connections\" (1978), and for its more philosophically oriented companion series, \"The Day the Universe Changed\" (1985), which is about the history of science and technology.  \"The Washington Post\" called him \"one of the most intriguing minds in the Western world\".\n\nConnections (TV series): Connections is a 10-episode documentary television series and 1978 book (\"Connections\", based on the series) created, written, and presented by science historian James Burke.  The series was produced and directed by Mick Jackson of the BBC Science and Features Department and first aired in 1978 (UK) and 1979 (USA).  It took an interdisciplinary approach to the history of science and invention, and demonstrated how various discoveries, scientific achievements, and historical world events were built from one another successively in an interconnected way to bring about particular aspects of modern technology.  The series was noted for Burke's cr",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Mick Jackson producer James Burke Connections</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "James Burke (science historian): James Burke (born 22 December 1936) is a British broadcaster, science historian, author, and television producer, who is known, among other things, for his documentary television series \"Connections\" (1978), and for its more philosophically oriented companion series, \"The Day the Universe Changed\" (1985), which is about the history of science and technology.  \"The Washington Post\" called him \"one of the most intriguing minds in the Western world\".\n\nConnections (TV series): Connections is a 10-episode documentary television series and 1978 book (\"Connections\", based on the series) created, written, and presented by science historian James Burke.  The series was produced and directed by Mick Jackson of the BBC Science and Features Department and first aired in 1978 (UK) and 1979 (USA).  It took an interdisciplinary approach to the history of science and invention, and demonstrated how various discoveries, scientific achievements, and historical world events were built from one another successively in an interconnected way to bring about particular aspects of modern technology.  The series was noted for Burke's cr",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Mick Jackson</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Who is known for producing the documentary television series based on the book by science historian James Burke?",
+        "reference": "James Burke",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who is known for producing the documentary television series based on the book by science historian James Burke?</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "James Burke (science historian): James Burke (born 22 December 1936) is a British broadcaster, science historian, author, and television producer, who is known, among other things, for his documentary television series \"Connections\" (1978), and for its more philosophically oriented companion series, \"The Day the Universe Changed\" (1985), which is about the history of science and technology.  \"The Washington Post\" called him \"one of the most intriguing minds in the Western world\".\n\nSci Fi Science: Physics of the Impossible: Sci Fi Science: Physics of the Impossible (also called Science of the Impossible) is an American documentary television series on Science which first aired in the United States on December 1, 2009.  The series is hosted by theoretical physicist Michio Kaku and is based on his book \"Physics of the Impossible\".  In each episode, Dr. Kaku addresses a technological concept from science fiction and designs his own theoretical version of the technology using currently-known science.  He also visits scientists developing technology related to the episode's concept.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>James Burke</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Who is known for producing the documentary television series based on the book by science historian James Burke?",
+        "reference": "James Burke",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The documentary television series based on the books by science historian James Burke is titled **Connections**. The series was produced by **Ken Burns** (specifically, the first season was produced by Ken Burns and David Mays, with Ken Burns being the primary figure associated with the production and narration of the series). The show premiered in 1991 and is famous for its unique style of connecting disparate historical events through the lens of science and technology.\n\n<answer>Ken Burns</answer>",
+            "tokens": 100,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 199.85
+}

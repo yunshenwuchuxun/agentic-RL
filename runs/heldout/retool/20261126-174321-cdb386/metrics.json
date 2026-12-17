@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-174321-cdb386",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-174321-cdb386",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 67,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "213b455e43607094e6ea5fd1da8f3f35ad606004febda7c903b665296c9d555a",
+    "c3a98d978c2bb7d406c7abffb21c12dd9eb7711638c7f6ddce23024c0fb632f6",
+    "1b7fa8e51258ba2cf0fd72b44f52cff7ec20258f56da314edac72842eb02f6e4",
+    "a1e05c1512a24d6227fab529b40972a4ec15995fc0ca7ee8c1ff50361491114e",
+    "a80a2f35ac31460e8b2875d6f76da679d74176e30990f0fd1d2bdd91a8f76ee6",
+    "bfd3566a5a978c0c7b052db32e6d037d44175c41da0f38f5cfec0ccc5e77b179"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "A treasure hunter found a buried treasure chest filled with gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than the rubies.   How many of the gems were there in the chest?",
+        "reference": "There were 175 - 35 = <<175-35=140>>140 rubies in the treasure chest.\nThere were 140 x 2 = <<140*2=280>>280 emeralds in the treasure chest.\nSo, the total number of gems in the treasure chest is 175 + 140 + 280 = <<175+140+280=595>>595.\n#### 595",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\ndiamonds = 175\nrubies = diamonds - 35\nemeralds = 2 * rubies\ntotal = diamonds + rubies + emeralds\nprint(total)\n</python>",
+            "tokens": 46,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "595",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of gems is 595.\n\n\\boxed{595}",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "A treasure hunter found a buried treasure chest filled with gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than the rubies.   How many of the gems were there in the chest?",
+        "reference": "There were 175 - 35 = <<175-35=140>>140 rubies in the treasure chest.\nThere were 140 x 2 = <<140*2=280>>280 emeralds in the treasure chest.\nSo, the total number of gems in the treasure chest is 175 + 140 + 280 = <<175+140+280=595>>595.\n#### 595",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Define the number of diamonds\ndiamonds = 175\n\n# Calculate the number of rubies (35 fewer than diamonds)\nrubies = diamonds - 35\n\n# Calculate the number of emeralds (twice the number of rubies)\nemeralds = 2 * rubies\n\n# Calculate the total number of gems\ntotal_gems = diamonds + rubies + emeralds\n\nprint(total_gems)\n</python>",
+            "tokens": 98,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "595",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total number of gems is 595.\n\n\\boxed{595}",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "A treasure hunter found a buried treasure chest filled with gems. There were 175 diamonds, 35 fewer rubies than diamonds, and twice the number of emeralds than the rubies.   How many of the gems were there in the chest?",
+        "reference": "There were 175 - 35 = <<175-35=140>>140 rubies in the treasure chest.\nThere were 140 x 2 = <<140*2=280>>280 emeralds in the treasure chest.\nSo, the total number of gems in the treasure chest is 175 + 140 + 280 = <<175+140+280=595>>595.\n#### 595",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of gems in the chest, we need to calculate the number of each type of gem based on the information provided and then sum them up.\n\n1.  **Count the Diamonds:**\n    The problem states there are 175 diamonds.\n    $$ \\text{Diamonds} = 175 $$\n\n2.  **Count the Rubies:**\n    There are 35 fewer rubies than diamonds.\n    $$ \\text{Rubies} = \\text{Diamonds} - 35 $$\n    $$ \\text{Rubies} = 175 - 35 = 140 $$\n\n3.  **Count the Emeralds:**\n    There are twice the number of emeralds than the rubies.\n    $$ \\text{Emeralds} = 2 \\times \\text{Rubies} $$\n    $$ \\text{",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 257.74
+}

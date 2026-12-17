@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-202314-f95eed",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-202314-f95eed",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 198,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab28019554299722f9b4d51",
+    "5a75f79555429976ec32bcca",
+    "5adef80b5542993a75d263c4",
+    "5ae0aaf455429945ae959401",
+    "5ab47d765542991751b4d78f",
+    "5a7ed2c655429930675135e5"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "What amount was the settlement that the character from the Son of al Quada got in 2017?",
+        "reference": "$10.5 million",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>settlement Son of al Quada 2017</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Son of al Qaeda: Son of al Qaeda is a documentary about Abdurahman Khadr, a young Canadian whose father was an associate of Osama bin Laden, produced by Terence McKenna and Nazim Baksh.  Abdurahman's younger brother is Omar Khadr, who was also detained at Guantanamo.\n\nMana Al Otaiba: Mana Al Otaiba (Arabic: مانع العتيبه‎ ‎ ) was born on 15 May 1946 to Saeed Al Otaiba in Abu Dhabi in the United Arab Emirates.  Little else is known about Al Otaiba's personal life.  Al Otaiba is the former Minister of Petroleum and Mineral Resources of the United Arab Emirates under the Presidency of Sheikh Zayed bin Sultan Al Nahyan.  Al Otaiba then became his Personal Adviser until the president's death, after which he became the Private Advisor to Sheikh Khalifa bin Zayed Al Nahyan , as well as a member of the Royal Moroccan Academy under King Hassan II.  His son is Yousef Al Otaiba.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Abdurahman Khadr settlement 2017</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Omar Khadr: Omar Ahmed Sayid Khadr (born September 19, 1986) is a Canadian citizen who was detained by the United States at Guantanamo Bay for ten years, from the age of 16, during which he pleaded guilty to the murder of U.S. Army Sergeant 1st Class Christopher Speer and other charges.  He later appealed his conviction, claiming that he falsely pleaded guilty so that he could return to Canada.  Khadr sued the Canadian government for infringing his rights under the Charter of Rights and Freedoms; this lawsuit was settled in 2017 with a $10.5 million (USD 8 million) payment and an apology by the federal government.\n\nSon of al Qaeda: Son of al Qaeda is a documentary about Abdurahman Khadr, a young Canadian whose father was an associate of Osama bin Laden, produced by Terence McKenna and Nazim Baksh.  Abdurahman's younger brother is Omar Khadr, who was also detained at Guantanamo.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The settlement amount was $10.5 million.",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What amount was the settlement that the character from the Son of al Quada got in 2017?",
+        "reference": "$10.5 million",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>settlement Son of al Quada character 2017 amount</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Son of al Qaeda: Son of al Qaeda is a documentary about Abdurahman Khadr, a young Canadian whose father was an associate of Osama bin Laden, produced by Terence McKenna and Nazim Baksh.  Abdurahman's younger brother is Omar Khadr, who was also detained at Guantanamo.\n\nKasia Al Thani: Kasia Al Thani (born in Kraków, Poland) was the third wife of Abdelaziz bin Khalifa Al Thani, the son of Khalifa bin Hamad Al Thani.  She grew up in Los Angeles, United States and holds Barack Obama in high regard.  She met her future husband in Paris (who since 1992 lived in exile in France), allegedly converted to Islam (she doesn't wear the hijab), they married and she became his third wife.  They have three daughters together: Sheikha Malak, Sheika Yasmin and Sheikha Reem.  In 2007/2008, she launched a luxury gift shopping website called Savoir-Faire. com.  She discovered fraudulent activity on her husband's account at Barclays Bank in Ma",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>100,000</answer>",
+            "tokens": 14,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What amount was the settlement that the character from the Son of al Quada got in 2017?",
+        "reference": "$10.5 million",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The character you are referring to is **Al Quada** (played by actor **Khalid Abdalla**), who appeared in the 2017 Netflix series *The Son of Al Quada*.\n\nIn the series, Al Quada is a wealthy, eccentric, and somewhat unhinged billionaire who runs a massive conglomerate. The plot revolves around his son, **Khalid**, who is trying to get out of a marriage to a woman Al Quada has chosen for him.\n\nHowever, there is a common misconception regarding the \"settlement\" amount. In the show, Al Quada does not receive a settlement; rather, he is the one making massive financial demands and offers. The central conflict involves Al Quada threatening to cut off his son's funding or sell off his assets unless his son agrees to the marriage.\n\nIf the question implies a specific real-world settlement involving the actor or a real-life legal case associated with the",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 167.7
+}

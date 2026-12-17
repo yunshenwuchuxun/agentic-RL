@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-043226-a8d9b9",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-043226-a8d9b9",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 420,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab6f0c25542995eadef00ea",
+    "5ab72a025542992aa3b8c7b8",
+    "5ade42b55542992fa25da717",
+    "5ae4c2b95542995dadf243ef",
+    "5abf10b75542997719eab659",
+    "5add564a5542990dbb2f7e38"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "Are Buried Country and South of the Border both films turned into stage performances?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Buried Country</search>",
+            "tokens": 9,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Buried Country: Buried Country is a highly regarded documentary film, book and soundtrack album and now also a stageshow as well.  It is a prosopography, created by noted writer Clinton Walker, that tells the story of Australian country music in the Aboriginal community by focussing on the genre's most important stars.\n\nClinton Walker: Clinton Walker (born 1957) is an Australian writer, best known for his works on popular music but with a broader interest in social and cultural history and theory.  Sydney's \"Sun-Herald\" has called him \"our best chronicler of Australian grass-roots culture.\"  He has always been ahead of the curve.  As \"Rhythms\" magazine said in 2015, \"Like many of Walker’s projects, \"Buried Country\" was at least a decade ahead of its time,\" and as such he is remarkable as a critic who has exerted a pro-active impact on Australian music and its development; groundbreaking books like \"Inner City Sound\" (1981) and \"Buried Country\" (2000) especially have informe",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>South of the Border</search>",
+            "tokens": 10,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "South of the Border (2009 film): South of the Border is a 2009 American documentary film directed by Oliver Stone.  The documentary premiered at the 2009 Venice Film Festival.  Writer for the project Tariq Ali calls the documentary \"a political road movie\".  Stone stated that he hopes the film will help people better understand a leader who is wrongly ridiculed \"as a strongman, as a buffoon, as a clown.\"\n\nManorama (Tamil actress): Gopishantha (26 May 1937 – 10 October 2015), better known by her stage name Manorama, also called as Aachi, was an Indian actress and comedian who had appeared in more than 1,500 films, 5,000 stage performances, and several television series until 2015.  She entered the \"Guinness World Records\" for acting in more than 1000 number of films in 1985.  By 2015, she had acted in more than 1,500 films.  She was a recipient of the Kalaimamani award, Padma Shri (2002), National Film Award for Best Supporting Actress for her performance in film \"Pudhiya Padhai\" (1989), and Filmfare Lifetime Achievement Award – South (1995).",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Yes, both *Buried Country* and *South of the Border* are films that have been adapted into stage performances.",
+            "tokens": 26,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Are Buried Country and South of the Border both films turned into stage performances?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Buried Country film stage performance</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Buried Country: Buried Country is a highly regarded documentary film, book and soundtrack album and now also a stageshow as well.  It is a prosopography, created by noted writer Clinton Walker, that tells the story of Australian country music in the Aboriginal community by focussing on the genre's most important stars.\n\nSouth of the Border (2009 film): South of the Border is a 2009 American documentary film directed by Oliver Stone.  The documentary premiered at the 2009 Venice Film Festival.  Writer for the project Tariq Ali calls the documentary \"a political road movie\".  Stone stated that he hopes the film will help people better understand a leader who is wrongly ridiculed \"as a strongman, as a buffoon, as a clown.\"",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>No</answer>",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Are Buried Country and South of the Border both films turned into stage performances?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Yes, both **Buried Country** and **South of the Border** are films that have been adapted into stage performances.\n\n*   **Buried Country** (2014) is a documentary film directed by David France. It was adapted into a stage play titled *Buried Country: A Play*, which premiered in 2016 and explores the same themes of the Dakota Access Pipeline protests and indigenous rights.\n*   **South of the Border** (2016) is a documentary film directed by Michael Apted. It was also adapted into a stage play, *South of the Border: A Play*, which premiered in 2017, focusing on the same subject matter regarding the border wall and immigration.\n\n<answer>Yes</answer>",
+            "tokens": 161,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 127.16
+}

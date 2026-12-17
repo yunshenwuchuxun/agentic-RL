@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-183443-46ea66",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261126-183443-46ea66",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 50,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "23fdf08ce87602ede28ef4240e103f5089e507cb20da5a873e82fb1588dda333",
+    "971dabc5c71b6706fbcb9e063b691f12effce5e1ff53254b4123d7904ab52420",
+    "ae51d9dfdc51a42de9c06bda69bba00c1a42a25f0e69cf3228df2615982b2b7b",
+    "817cd01402b580a2b12441190df9d58b49d8f355ae76650d0deba60614067c3a",
+    "13e140ab86daaa95907a1336e9956e8b9ba84bb7d22a4e830e4b5b91c577b6c1",
+    "07836807c799f44f985d68c5ac193129be1a909f70dd66f3ca725237c70d21d0",
+    "0dd2f0349ad536b73d1628c7a8ba96eae512476c34cb8f1c105017e1597b15dd",
+    "08b78a955d65a516d71029ff129278b6417030e46ee9ee427c64050e4588e306"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Lloyd has an egg farm. His chickens produce 252 eggs per day and he sells them for $2 per dozen. How much does Lloyd make on eggs per week?",
+        "reference": "In a week, Lloyd's egg farm produces 252 x 7 = <<252*7=1764>>1764 eggs.\nThere are 1764/12 = <<1764/12=147>>147 dozens of eggs produced in a week.\nSo, Lloyd makes 147 x $2 = $<<147*2=294>>294 on eggs.\n#### 294",
+        "answer": "To find out how much Lloyd makes on eggs per week, we follow these steps:\n\n1.  **Calculate the number of dozens per day:**\n    There are 252 eggs per day. Since there are 12 eggs in a dozen:\n    $$ \\frac{252}{12} = 21 \\text{ dozen eggs per day} $$\n\n2.  **Calculate the daily revenue:**\n    Lloyd sells the eggs for $2 per dozen.\n    $$ 21 \\text{ dozen} \\times \\$2/\\text{dozen} = \\$42 \\text{ per day} $$\n\n3.  **Calculate the weekly revenue:**\n    There are 7 days in a week.\n    $$ \\$42/\\text{day} \\times 7 \\text{ days} = \\$294 $$\n\nThe numerical answer is 294.\n\n\\boxed{294}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  How long does it take him to get back?",
+        "reference": "He was travelling at full speed for 4-1=<<4-1=3>>3 hours\nSo he went 3*10=<<3*10=30>>30 miles\nThat means it takes 30/6=<<30/6=5>>5 hours to get back\n#### 5",
+        "answer": "To find the time it takes for Tom to get back, we first need to determine the distance he traveled.\n\n1.  **Calculate the distance traveled:**\n    *   Speed going out: 10 mph\n    *   Time going out: From 1 PM to 4 PM is 3 hours.\n    *   Distance = Speed $\\times$ Time = $10 \\text{ mph} \\times 3 \\text{ hours} = 30 \\text{ miles}$.\n\n2.  **Calculate the time to return:**\n    *   Distance returning: 30 miles (since he travels back the same path).\n    *   Speed returning: 6 mph.\n    *   Time = Distance / Speed = $30 \\text{ miles} / 6 \\text{ mph} = 5 \\text{ hours}$.\n\nThe numerical answer is 5.\n\n\\boxed{5}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Uriah's book bag is getting too heavy for him. He needs to remove 15 pounds from it. His comic books weigh 1/4 pound each and his toys weigh 1/2 pound each. If he removes 30 comic books, how many toys does he need to remove?",
+        "reference": "30 comic books weigh 7.5 pounds because 30 x .25 = <<30*.25=7.5>>7.5\nHe needs to remove 7.5 more pounds because 15 - 7.5 = <<15-7.5=7.5>>7.5\nHe needs to remove 15 toys because 7.5 / .5 = <<15=15>>15\n#### 15",
+        "answer": "To find the number of toys Uriah needs to remove, let's break down the problem step-by-step:\n\n1.  **Calculate the weight of the comic books removed:**\n    *   Weight per comic book = $1/4$ pound.\n    *   Number of comic books removed = 30.\n    *   Total weight of comic books = $30 \\times \\frac{1}{4} = \\frac{30}{4} = 7.5$ pounds.\n\n2.  **Determine the remaining weight to be removed:**\n    *   Total weight to remove = 15 pounds.\n    *   Weight already removed (comic books) = 7.5 pounds.\n    *   Remaining weight = $15 - 7.5 = 7.5$ pounds.\n\n3.  **Calculate the number of toys needed:**\n    *   Weight per toy = $1/2$ pound.\n    *   Remaining weight to remove = 7.5 pounds.\n    *   Number of toys = $\\frac{\\text{Remaining Weight}}{\\text{Weight per Toy}} = \\frac{7.5}{0.5}$.\n    *   $\\frac{7.5}{0.5} = 15$.\n\nAlternatively, using fractions:\n*   Remaining weight = $15 - \\frac{30}{4} = \\frac{60}{4} - \\frac{30}{4} = \\frac{30}{4} = \\frac{15}{2}$ pounds.\n*   Number of toys = $\\frac{15/2}{1/2} = \\frac{15}{2} \\times \\frac{2}{1} = 15$.\n\nUriah needs to remove 1",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Lloyd has an egg farm. His chickens produce 252 eggs per day and he sells them for $2 per dozen. How much does Lloyd make on eggs per week?",
+        "reference": "In a week, Lloyd's egg farm produces 252 x 7 = <<252*7=1764>>1764 eggs.\nThere are 1764/12 = <<1764/12=147>>147 dozens of eggs produced in a week.\nSo, Lloyd makes 147 x $2 = $<<147*2=294>>294 on eggs.\n#### 294",
+        "answer": "To find out how much Lloyd makes on eggs per week, we follow these steps:\n\n1.  **Calculate the number of dozens produced per day:**\n    There are 12 eggs in a dozen.\n    $$ \\text{Dozens per day} = \\frac{252 \\text{ eggs}}{12 \\text{ eggs/dozen}} = 21 \\text{ dozens} $$\n\n2.  **Calculate the daily revenue:**\n    Lloyd sells the eggs for $2 per dozen.\n    $$ \\text{Daily revenue} = 21 \\text{ dozens} \\times \\$2/\\text{dozen} = \\$42 $$\n\n3.  **Calculate the weekly revenue:**\n    There are 7 days in a week.\n    $$ \\text{Weekly revenue} = \\$42/\\text{day} \\times 7 \\text{ days} = \\$294 $$\n\nThe numerical answer is 294.\n\n\\boxed{294}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  How long does it take him to get back?",
+        "reference": "He was travelling at full speed for 4-1=<<4-1=3>>3 hours\nSo he went 3*10=<<3*10=30>>30 miles\nThat means it takes 30/6=<<30/6=5>>5 hours to get back\n#### 5",
+        "answer": "To find out how long it takes Tom to get back, we first need to determine the distance he traveled.\n\n1.  **Calculate the distance traveled:**\n    *   Speed going out: 10 mph\n    *   Time going out: From 1 PM to 4 PM is 3 hours.\n    *   Distance = Speed $\\times$ Time = $10 \\text{ mph} \\times 3 \\text{ hours} = 30 \\text{ miles}$.\n\n2.  **Calculate the time to return:**\n    *   Distance returning: 30 miles (since he travels back the same path).\n    *   Speed returning: 6 mph.\n    *   Time = Distance / Speed = $30 \\text{ miles} / 6 \\text{ mph} = 5 \\text{ hours}$.\n\nThe time it takes him to get back is 5 hours.\n\n\\boxed{5}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Uriah's book bag is getting too heavy for him. He needs to remove 15 pounds from it. His comic books weigh 1/4 pound each and his toys weigh 1/2 pound each. If he removes 30 comic books, how many toys does he need to remove?",
+        "reference": "30 comic books weigh 7.5 pounds because 30 x .25 = <<30*.25=7.5>>7.5\nHe needs to remove 7.5 more pounds because 15 - 7.5 = <<15-7.5=7.5>>7.5\nHe needs to remove 15 toys because 7.5 / .5 = <<15=15>>15\n#### 15",
+        "answer": "To find the number of toys Uriah needs to remove, let's break down the problem step-by-step:\n\n1.  **Calculate the weight of the comic books removed:**\n    *   Weight per comic book = $1/4$ pound.\n    *   Number of comic books removed = 30.\n    *   Total weight of comic books = $30 \\times \\frac{1}{4} = \\frac{30}{4} = 7.5$ pounds.\n\n2.  **Determine the remaining weight to be removed:**\n    *   Total weight to remove = 15 pounds.\n    *   Weight already removed (comic books) = 7.5 pounds.\n    *   Remaining weight = $15 - 7.5 = 7.5$ pounds.\n\n3.  **Calculate the number of toys needed:**\n    *   Weight per toy = $1/2$ pound.\n    *   Remaining weight to remove = 7.5 pounds.\n    *   Number of toys = $\\frac{\\text{Remaining Weight}}{\\text{Weight per Toy}} = \\frac{7.5}{0.5}$.\n    *   $7.5 \\div 0.5 = 15$.\n\nAlternatively, using fractions:\n*   Remaining weight = $15 - \\frac{30}{4} = \\frac{60}{4} - \\frac{30}{4} = \\frac{30}{4} = \\frac{15}{2}$ pounds.\n*   Number of toys = $\\frac{15/2}{1/2} = \\frac{15}{2} \\times \\frac{2}{1} = 15$.\n\nUriah needs to remove 15",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 215.17
+}

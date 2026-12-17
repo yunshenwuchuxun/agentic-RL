@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-012309-b8b3d4",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-012309-b8b3d4",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 318,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5abbd3ac55429931dba1458b",
+    "5a85ab905542994c784ddb35",
+    "5a8d93ad554299653c1aa13d",
+    "5a886886554299206df2b258",
+    "5a7c6bcc55429935c91b519c",
+    "5a825bb455429940e5e1a874"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "Are both Duke Energy and Affiliated Managers Group based in Massachusetts?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Duke Energy</search>",
+            "tokens": 8,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Duke Energy Florida: Duke Energy Florida, formerly Florida Power, was the generation, transmission, and distribution sector of Florida Progress Corporation.  The company distributed power over much of central and north Florida.  Florida Progress merged with Carolina Power & Light in 2000 to form Progress Energy.  Progress Energy merged with Duke Energy in 2012.  Today the Florida operations operate as Duke Energy Florida.\n\nDuke Energy: Duke Energy, headquartered in Charlotte, North Carolina, is an electric power holding company in the United States, with assets also in Canada and Latin America.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Affiliated Managers Group</search>",
+            "tokens": 10,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Affiliated Managers Group: Affiliated Managers Group Inc. is an American international investment management company headquartered in Massachusetts that owns stakes in a number of boutique asset management, hedge fund, and specialized private equity firms.\n\nSean Healey: Sean Michael Healey (born 1961) is the chairman and chief executive officer of Affiliated Managers Group, Inc. (NYSE: AMG), a global asset management firm whose affiliates in aggregate managed approximately $638 billion as of March 31, 2015.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "No, Duke Energy is headquartered in Charlotte, North Carolina, while Affiliated Managers Group is headquartered in Massachusetts.",
+            "tokens": 23,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Are both Duke Energy and Affiliated Managers Group based in Massachusetts?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Are both Duke Energy and Affiliated Managers Group based in Massachusetts?</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Affiliated Managers Group: Affiliated Managers Group Inc. is an American international investment management company headquartered in Massachusetts that owns stakes in a number of boutique asset management, hedge fund, and specialized private equity firms.\n\nDuke Energy Florida: Duke Energy Florida, formerly Florida Power, was the generation, transmission, and distribution sector of Florida Progress Corporation.  The company distributed power over much of central and north Florida.  Florida Progress merged with Carolina Power & Light in 2000 to form Progress Energy.  Progress Energy merged with Duke Energy in 2012.  Today the Florida operations operate as Duke Energy Florida.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>No</answer>",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Are both Duke Energy and Affiliated Managers Group based in Massachusetts?",
+        "reference": "no",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "No, they are not both based in Massachusetts.\n\n*   **Duke Energy** is a major electric utility company headquartered in **Charlotte, North Carolina**.\n*   **Affiliated Managers Group (AMG)** is a global asset management firm headquartered in **Boston, Massachusetts**.\n\n<answer>No</answer>",
+            "tokens": 65,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 120.17
+}

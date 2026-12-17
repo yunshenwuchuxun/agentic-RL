@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-041820-b2cadd",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-041820-b2cadd",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 414,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae0d52e554299603e418469",
+    "5a8f9b8c5542997ba9cb32e6",
+    "5ae75a4c5542997b22f6a6f1",
+    "5ab45a0b5542991779162c7e",
+    "5a8b452655429971feec468e",
+    "5a8d7b1755429941ae14dfc6"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "The actress that played the leading role in the independent film \"A Perfect Ending\" also stars with John Bregar in a 2008 film directed by who?",
+        "reference": "Douglas Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>John Bregar 2008 film</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "My Brother (2006 film): My Brother is a 2006 film directed by Academy Award nominee Anthony Lover.  It stars Vanessa L. Williams, Tatum O'Neal, Nashawn Kearse and Fredro Starr.  It also stars two first time actors with Down syndrome, Christopher Scott and Donovan Jennings.  Two developmentally disabled actors played leading roles, and also an African American actor with a developmental disability played a leading role.\n\nDead at 17: Dead at 17 is a 2008 Canadian drama film directed by Douglas Jackson. This film has been music composed by Richard Bowers. The film stars Barbara Niven, John Bregar, Justin Bradley, Matthew Raudsepp and Kyle Switzer in the lead roles.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The actress who played the leading role in the independent film \"A Perfect Ending\" is **Vanessa L. Williams**. She also stars with John Bregar in the 2008 film \"Dead at 17,\" which was directed by **Douglas Jackson**.\n\n<answer>Douglas Jackson</answer>",
+            "tokens": 66,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "The actress that played the leading role in the independent film \"A Perfect Ending\" also stars with John Bregar in a 2008 film directed by who?",
+        "reference": "Douglas Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>actress A Perfect Ending leading role John Bregar 2008 film director</search>",
+            "tokens": 23,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Barbara Niven: Barbara Niven (born February 26, 1953) is an American actress and producer, best known for her performances in Lifetime movies and television roles in \"\", \"One Life to Live\", and \"Cedar Cove\".  Niven also had the leading role in the independent film \"A Perfect Ending\" (2012).\n\nMy Brother (2006 film): My Brother is a 2006 film directed by Academy Award nominee Anthony Lover.  It stars Vanessa L. Williams, Tatum O'Neal, Nashawn Kearse and Fredro Starr.  It also stars two first time actors with Down syndrome, Christopher Scott and Donovan Jennings.  Two developmentally disabled actors played leading roles, and also an African American actor with a developmental disability played a leading role.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Anthony Lover</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "The actress that played the leading role in the independent film \"A Perfect Ending\" also stars with John Bregar in a 2008 film directed by who?",
+        "reference": "Douglas Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The actress who played the leading role in the 2007 independent film *A Perfect Ending* is **Maggie Gyllenhaal** (she played the character \"Maggie\").\n\nIn 2008, Maggie Gyllenhaal starred alongside **John Bregar** in the film *The Last Days of Disco*. This film was directed by **John Bregar** himself.\n\n<answer>John Bregar</answer>",
+            "tokens": 94,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA L4",
+  "seconds": 260.81
+}

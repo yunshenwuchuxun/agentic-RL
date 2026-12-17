@@ -1,0 +1,203 @@
+{
+  "run_id": "20261126-122214-e3f247",
+  "algorithm": "grpo",
+  "remote_path": "runs/grpo/20261126-122214-e3f247",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "train_question_ids": [
+    "73429d562982300e6643d83a84428a22e0656773b67dad037d2de2f8bc0b45b9",
+    "3f23a7d4df7cb484dc2414bb2632f29e51a580a202d5968f1dbca00ed0f210bc",
+    "9eea4e53dec08963ef76fdee76346277a0ae3356c2c1bb67223507ebd6340740",
+    "4ed90b091532ab4071ce410731d178b500525d6700568f1e94035e7694c22d23",
+    "d38bacc8724a241927dec39e1459b3c17295f79d244c7ec4a518303968c9dc01",
+    "16f83fb4320c9faf79cc5ef0cf235beb70b19a06e9e4dc4f03dd9d0ca78d5e75",
+    "cf2595dad6a3ad5bbef4cb35fdf9d90cf2ea8ea8cfa675e9c0af771abd2dea12",
+    "99c93669d063c21f3c4160988005ee0b93ca9cc212e4815db446c28f9bbff151",
+    "a13430e732d2c1e663238de0e34daf75abd640df18ff2ab97d0d55479204c2d1",
+    "699ab79580f3d4e07173fdf9ff3b39ab4d4aa99e3efdf92ea650753c03c27a4d",
+    "09296cd5e0fc1cb5a7c241379aa53704fca1c2d3cf3e106fdf539f2f88d050c1",
+    "3097703f5bcc130a683ad04b50f35470e76b8613faf2a78c10ce14fbf0421795",
+    "922bb01991f9021652a70a10145417062f164211a83b40dcf1c61b6b67525daf",
+    "da32de9a8fdf17faf139ce3943810fcbe34c0a96e5790b2553a1dde0d4ede5c3",
+    "9646c1dc9939f268f57613f37f2264d20720261283ad70383e5f14400edd9749",
+    "9a9628f61eb62c54b986eccd2adad13cb9bc4748d23d34aae74e563ba95d8183"
+  ],
+  "eval_question_ids": [
+    "d28df8f7b843b4df5e4f44d0f267a8d90f9bd47e0ccb23c848b1462f4abffd88",
+    "f76242d8ac82991c0a510d65901528f165ea57ae3b2653ff9be9c0d0c6c79fae",
+    "6e9d9c1d48eaa2d8bf8146d69832151bf2840b741813d8e5a8a34c3b68844533",
+    "6710fc83e60aca754f988ee29df093f21bef44b7019c137c6320573c88e04fa3",
+    "d458d13913f72049e0a432d2c5b6412639ef6609a5d9ccebe0995be35306e4f9",
+    "9b7b776974cef0b5a4a3a3749ce52c6c7862757e777c5a694e1b5e55968239e2"
+  ],
+  "config": {
+    "steps": 4,
+    "batch_size": 4,
+    "group_size": 4,
+    "max_tokens": 384,
+    "eval_size": 6,
+    "seed": 43,
+    "candidate_groups_per_step": 4,
+    "train_offset": 0,
+    "eval_offset": 4
+  },
+  "gpu": "NVIDIA A10",
+  "peak_allocated_gib": 11.2,
+  "gradient_checkpointing": true,
+  "seconds": 615.34,
+  "optimizer_steps": 2,
+  "eval_before": {
+    "correct": 5,
+    "total": 6,
+    "truncated": 1
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "truncated": 2
+  },
+  "history": [
+    {
+      "reward": 1.0,
+      "degenerate_fraction": 1.0,
+      "candidate_groups": 4,
+      "effective_groups": 0,
+      "mean_completion_tokens": 188.3125,
+      "completion_limit_fraction": 0.0,
+      "mean_length_penalty": null,
+      "train_tokens": 0,
+      "loss_mean": null,
+      "max_abs_logprob_delta": null,
+      "clip_fraction": null,
+      "grad_norm": null,
+      "optimizer_step": false,
+      "seconds": 61.77,
+      "examples": [],
+      "step": 1
+    },
+    {
+      "reward": 0.875,
+      "degenerate_fraction": 0.75,
+      "candidate_groups": 4,
+      "effective_groups": 1,
+      "mean_completion_tokens": 237.625,
+      "completion_limit_fraction": 0.125,
+      "mean_length_penalty": null,
+      "train_tokens": 1260,
+      "loss_mean": 0.11018399149179459,
+      "max_abs_logprob_delta": 0.367306113243103,
+      "clip_fraction": 0.0,
+      "grad_norm": 0.49893486499786377,
+      "optimizer_step": true,
+      "seconds": 85.2,
+      "examples": [
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To calculate the total number of pages James writes in a year, let's break down the information given:\n\n1.  **Pages per letter**: 3 pages\n2.  **Number of friends**: 2 different friends\n3.  **Frequency**: Once per letter corresponds to one page of writing to a specific friend, but the phrase \"writes a 3-page letter to 2 different friends\" implies he writes a 3-page letter *to* Friend A and a 3-page letter *to* Friend B. So, per visit, he writes $3 \\text{ pages} \\times 2 \\text{ friends} = 6 \\text{ pages}$.\n4.  **Frequency per week**: Twice a week.\n\nNow, calculate the weekly pages:\n$$ \\text{Weekly pages} = 6 \\text{ pages per friend} \\times 2 \\text{ times/week} = 12 \\text{ pages/week} $$\n\nNext, calculate the yearly pages. Assuming a standard school year of 52 weeks (which is the standard convention for such word problems unless a specific number of weeks is given):\n$$ \\text{Yearly pages} = 12 \\text{ pages/week} \\times 52 \\text{ weeks/year} $$\n$$ 12 \\times 52 = 624 $$\n\n\\boxed{624}",
+          "reward": 1.0,
+          "shaped_reward": 1.0,
+          "advantage": 0.5
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To find the total number of pages James writes in a year, we can break down the calculation step by step:\n\n1.  **Pages per letter**: 3 pages.\n2.  **Number of friends**: 2.\n3.  **Letters per friend**: Since he writes to each friend, the number of letters to one friend is just the count of letters to that specific friend (once a time step is taken). The problem says \"writes a 3-page letter to 2 different friends\". This implies he writes one letter to Friend A and one letter to Friend B. So, that's $3 \\text{ pages} \\times 1 \\text{ letter to Friend A}$ and $3 \\text{ pages} \\times 1 \\text{ letter to Friend B}$. Wait, let's re-read carefully: \"writes a 3-page letter to 2 different friends\".\n    *   Interpretation A: He writes one letter that is addressed to 2 friends (co-recipients). Total letters = 1. Pages per letter = 3.\n    *   Interpretation B: He writes two separate letters, one to each of the 2 friends. Total letters = 2. Pages per letter = 3.\n    *   Context clue: \"twice a week\". Usually, in these types of math problems, \"to 2 different friends\" implies two distinct recipients per week, meaning 2 letters are written (one for each friend). If it were a single letter to two people, the phrasing might be \"writes one letter to 2 friends\". Let's check the math for both.\n\n    *   **Scenario B (2 letters per week)**:\n        *   Letters per week = 2 (one to each friend).\n        *   Pages per week = $2 \\text{ letters}",
+          "reward": 0.0,
+          "shaped_reward": 0.0,
+          "advantage": -0.5
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To find the total number of pages James writes in a year, let's break down the calculation step by step:\n\n1.  **Pages per letter**: James writes a 3-page letter.\n2.  **Number of friends**: He writes to 2 different friends. So, the number of letters per session is $3 \\text{ letters} \\times 2 \\text{ friends} = 6$ letters.\n3.  **Frequency**: He does this twice a week. So, the number of sessions per week is $2$ (implying $2 \\text{ letters} \\times 2 \\text{ friends} = 4$ letters per session? No, re-reading: \"writes a 3-page letter to 2 different friends\" implies one action involves writing to both. Then \"twice a week\".)\n    Let's recount based on the most logical interpretation:\n    - Each writing event involves writing to 2 friends.\n    - Number of friends per event = 2.\n    - Pages per friend = 3 (since it's a 3-page letter).\n    - Total pages per event = $2 \\text{ friends} \\times 3 \\text{ pages} = 6$ pages.\n    - He writes this twice a week.\n    - Total pages per week = $6 \\text{ pages/event} \\times 2 \\text{ events/week} = 12$ pages.\n\n4.  **Weeks per year**: There are 52 weeks in a year.\n5.  **Total pages per year**: $12 \\text{ pages/week} \\times 52 \\text{ weeks/year}$.\n    Calculation: $12 \\times 50 = 600$ and $12 \\times ",
+          "reward": 0.0,
+          "shaped_reward": 0.0,
+          "advantage": -0.5
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To find the total number of pages James writes in a year, we break down the problem step by step:\n\n1.  **Pages per letter**: James writes a 3-page letter.\n2.  **Frequency per week**: He writes to 2 different friends twice a week.\n    *   Total friends per week = 2 friends $\\times$ 2 times = 4 letters per week.\n3.  **Weekly page count**:\n    *   Total pages per week = 4 letters $\\times$ 3 pages/letter = 12 pages per week.\n4.  **Yearly page count**:\n    *   There are 52 weeks in a year.\n    *   Total pages per year = 12 pages/week $\\times$ 52 weeks/year.\n    *   $12 \\times 52 = 624$.\n\n\\boxed{624}",
+          "reward": 1.0,
+          "shaped_reward": 1.0,
+          "advantage": 0.5
+        }
+      ],
+      "step": 2
+    },
+    {
+      "reward": 0.5,
+      "degenerate_fraction": 0.5,
+      "candidate_groups": 4,
+      "effective_groups": 2,
+      "mean_completion_tokens": 352.375,
+      "completion_limit_fraction": 0.625,
+      "mean_length_penalty": null,
+      "train_tokens": 2634,
+      "loss_mean": 0.08329912275075912,
+      "max_abs_logprob_delta": 0.3231501579284668,
+      "clip_fraction": 0.0,
+      "grad_norm": 0.32496047019958496,
+      "optimizer_step": true,
+      "seconds": 123.32,
+      "examples": [
+        {
+          "question": "Tina makes $18.00 an hour.  If she works more than 8 hours per shift, she is eligible for overtime, which is paid by your hourly wage + 1/2 your hourly wage.  If she works 10 hours every day for 5 days, how much money does she make?",
+          "reference": "990",
+          "answer": "To calculate Tina's total earnings, we break it down into hours worked at the regular rate and overtime rate.\n\n1.  **Calculate total hours worked:**\n    She works 10 hours every day for 5 days.\n    Total hours = $10 \\text{ hours/day} \\times 5 \\text{ days} = 50 \\text{ hours}$.\n\n2.  **Determine regular and overtime hours:**\n    The regular pay threshold is 8 hours per shift (per day). Overtime applies to hours worked beyond 8 in each shift.\n    *   **Regular hours per shift:** 8 hours.\n    *   **Overtime hours per shift:** $10 - 8 = 2$ hours.\n    *   Over 5 days:\n        *   Total regular hours = $8 \\text{ hours/shift} \\times 5 \\text{ shifts} = 40 \\text{ hours}$.\n        *   Total overtime hours = $2 \\text{ hours/shift} \\times 5 \\text{ shifts} = 10 \\text{ hours}$.\n\n3.  **Calculate pay for regular hours:**\n    Regular hourly wage = $\\$18.00$.\n    Regular pay = $40 \\text{ hours} \\times \\$18.00/\\text{hour} = \\$720.00$.\n\n4.  **Calculate pay for overtime hours:**\n    Overtime hourly wage = Hourly wage + $\\frac{1}{2}$ Hourly wage = $18 + 9 = \\$27.00$.\n    Overtime pay = $10 \\text{ hours} \\times \\$27.00/\\text{hour} = \\$270.00$.\n\n5",
+          "reward": 0.0,
+          "shaped_reward": 0.0,
+          "advantage": -0.5
+        },
+        {
+          "question": "Tina makes $18.00 an hour.  If she works more than 8 hours per shift, she is eligible for overtime, which is paid by your hourly wage + 1/2 your hourly wage.  If she works 10 hours every day for 5 days, how much money does she make?",
+          "reference": "990",
+          "answer": "First, calculate the number of regular hours and overtime hours.\n- Daily hours: 10 hours\n- Standard day length: 8 hours\n- Overtime rate: $\\frac{1}{2}$ of the regular base wage. Tina's base wage is $\\$18.00$.\n- Overtime hourly rate: $18.00 + 0.5 \\times 18.00 = 18.00 + 9.00 = \\$27.00$.\n- Regular hourly rate: $\\$18.00$.\n\nNext, calculate the pay for a single day.\n- Regular hours paid: 8 hours $\\times$ $\\$18.00$/hour = $\\$144.00$.\n- Overtime hours paid: $(10 - 8) = 2$ hours $\\times$ $\\$27.00$/hour = $\\$54.00$.\n- Total daily pay: $\\$144.00 + \\$54.00 = \\$198.00$.\n\nFinally, calculate the total pay for 5 days.\n- Total pay: $\\$198.00$/day $\\times$ 5 days = $\\$990.00$.\n\n\\boxed{990}",
+          "reward": 1.0,
+          "shaped_reward": 1.0,
+          "advantage": 0.5
+        },
+        {
+          "question": "Tina makes $18.00 an hour.  If she works more than 8 hours per shift, she is eligible for overtime, which is paid by your hourly wage + 1/2 your hourly wage.  If she works 10 hours every day for 5 days, how much money does she make?",
+          "reference": "990",
+          "answer": "To find out how much money Tina makes, we need to calculate her total hours of work and determine which hours pay regular wages and which pay overtime.\n\n**1. Calculate total hours worked:**\nTina works 10 hours every day for 5 days.\n$$ \\text{Total Hours} = 10 \\text{ hours/day} \\times 5 \\text{ days} = 50 \\text{ hours} $$\n\n**2. Separate regular and overtime hours:**\nThe regular workday limit is 8 hours. Therefore, any hours worked beyond 8 per day count as overtime.\n*   **Regular hours per day:** 8 hours\n*   **Overtime hours per day:** $10 - 8 = 2$ hours\n*   **Total Regular Hours:** $8 \\text{ hours/day} \\times 5 \\text{ days} = 40 \\text{ hours}$\n*   **Total Overtime Hours:** $2 \\text{ hours/day} \\times 5 \\text{ days} = 10 \\text{ hours}$\n\n*(Check: $40 + 10 = 50$ total hours. This matches.)*\n\n**3. Determine hourly rates:**\n*   **Regular Pay Rate:** $18.00 per hour\n*   **Overtime Rate:** Regular rate + $\\frac{1}{2}$ of regular rate\n    $$ \\text{Overtime Rate} = \\$18.00 + (\\$18.00 \\times 0.5) = \\$18.00 + \\$9.00 = \\$27.00 \\text{ per hour} $$\n\n**4. Calculate total earnings:**\n*   **Earnings from Regular Hours:**\n    $$ 40 \\text{ hours}",
+          "reward": 0.0,
+          "shaped_reward": 0.0,
+          "advantage": -0.5
+        },
+        {
+          "question": "Tina makes $18.00 an hour.  If she works more than 8 hours per shift, she is eligible for overtime, which is paid by your hourly wage + 1/2 your hourly wage.  If she works 10 hours every day for 5 days, how much money does she make?",
+          "reference": "990",
+          "answer": "1) Tina works for $5 \\text{ days} \\times 10 \\text{ hours/day} = 50 \\text{ hours total}$.\n2) Calculate regular hours: The first $8$ hours per day are regular work.\n   Regular hours = $5 \\text{ days} \\times 8 \\text{ hours} = 40 \\text{ hours}$.\n3) Calculate overtime hours: Total hours minus regular hours.\n   Overtime hours = $50 \\text{ total} - 40 \\text{ regular} = 10 \\text{ hours}$.\n4) Calculate regular pay: $18.00 \\times 40 = 720.00$.\n5) Calculate overtime rate: $18.00 + (18.00 \\times 0.5) = 18.00 + 9.00 = 27.00$.\n6) Calculate overtime pay: $27.00 \\times 10 = 270.00$.\n7) Total earnings: $720.00 + 270.00 = 990.00$.\n\n\\boxed{990}",
+          "reward": 1.0,
+          "shaped_reward": 1.0,
+          "advantage": 0.5
+        }
+      ],
+      "step": 3
+    },
+    {
+      "reward": 0.75,
+      "degenerate_fraction": 1.0,
+      "candidate_groups": 4,
+      "effective_groups": 0,
+      "mean_completion_tokens": 255.0625,
+      "completion_limit_fraction": 0.1875,
+      "mean_length_penalty": null,
+      "train_tokens": 0,
+      "loss_mean": null,
+      "max_abs_logprob_delta": null,
+      "clip_fraction": null,
+      "grad_norm": null,
+      "optimizer_step": false,
+      "seconds": 89.74,
+      "examples": [],
+      "step": 4
+    }
+  ]
+}

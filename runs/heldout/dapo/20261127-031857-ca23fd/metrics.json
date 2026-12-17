@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-031857-ca23fd",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-031857-ca23fd",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 258,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "4e4149364f0536de88ca096718a859aad6a48c57ad16cda09abc00c3820a9dab",
+    "1996a72dbf80558f4505f413993dfbd8b5daa193428dd1cc03e638cbe84e060a",
+    "2e9bb88c177fdf7ec236c94689a74f348fbef535135cdffd083c4a26f800013c",
+    "e147817fc19c33bb20e2bbce9583f6509aca36be172d4d6f2a0b198952436cf2",
+    "7065494bcecb24a69764ddadd5483d69213d32d0ea4c922f169fec5849e3aade",
+    "4c305368ca9258dd67b8889b68e7145fef60dbffa715e15fe0bce6db8486ad22",
+    "8ee7c8708dc2bb2e1b9911946f1954ad51d7d42904115ddddd4c198f76ea0bd4",
+    "c966edda11652052a1575c5e118121a425332f51bb4ca9d6611c0e1be6031a08"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Nancy is returning her overdue books to the library. She owes $0.50 cents each on 8 books, plus a flat $2.00 fee for having at least one book that's over a week overdue. How much does she have to pay total?",
+        "reference": "First multiply the late fee per book by the number of books: $0.50/book * 8 books = $<<0.5*8=4.00>>4.00\nThen add the \"more than a week overdue\" fee to the answer from the previous step to find the total: $4.00 + $2.00 = $<<4+2=6.00>>6.00\n#### 6",
+        "answer": "To find the total amount Nancy has to pay, we need to calculate the cost of the overdue books and add the flat fee.\n\n1.  **Calculate the cost per book:**\n    The problem states she owes \"$0.50 cents\". This phrasing is slightly ambiguous, but in the context of standard math problems involving currency, it usually means 50 cents ($0.50). If it literally meant 0.50 cents, the total would be negligible, which is unlikely for a library fine problem. Let's assume the fine is $0.50 per book.\n\n2.  **Calculate the total fine for the books:**\n    She has 8 books.\n    $8 \\text{ books} \\times \\$0.50/\\text{book} = \\$4.00$.\n\n3.  **Add the flat fee:**\n    There is a flat fee of $2.00 for having at least one book overdue.\n    $\\$4.00 + \\$2.00 = \\$6.00$.\n\nThe total amount she has to pay is $6.00.\n\n\\boxed{6}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Andrea has 8 more apples than Jamal and half as many bananas as Jamal. Jamal has 4 more bananas than apples. How many fruits are there if Andrea has 52 apples?",
+        "reference": "Since Andrea has 8 more apples than Jamal, if Andrea has 52 apples, Jamal has 52-8 = <<52-8=44>>44 apples.\nThe total number of apples is 44+52 = <<44+52=96>>96\nJamal has 4 more bananas than apples, meaning he has 44+4 = 48 bananas.\nAndrea has half as many bananas as Jamal, which totals 48/2 = <<48/2=24>>24 bananas.\nThere are a total of 48+24 = <<48+24=72>>72 bananas.\nAltogether, there are 96 apples + 72 bananas = <<96+72=168>>168 fruits\n#### 168",
+        "answer": "Let's break down the information given:\n\n1.  **Andrea's apples**: We are told Andrea has 52 apples.\n2.  **Jamal's apples**: Andrea has 8 more apples than Jamal.\n    *   $Andrea_{apples} = Jamal_{apples} + 8$\n    *   $52 = Jamal_{apples} + 8$\n    *   $Jamal_{apples} = 52 - 8 = 44$\n3.  **Jamal's bananas**: Jamal has 4 more bananas than apples.\n    *   $Jamal_{bananas} = Jamal_{apples} + 4$\n    *   $Jamal_{bananas} = 44 + 4 = 48$\n4.  **Andrea's bananas**: Andrea has half as many bananas as Jamal.\n    *   $Andrea_{bananas} = \\frac{1}{2} \\times Jamal_{bananas}$\n    *   $Andrea_{bananas} = \\frac{1}{2} \\times 48 = 24$\n\nNow, let's calculate the total number of fruits:\n*   Total fruits = (Andrea's apples) + (Jamal's apples) + (Andrea's bananas) + (Jamal's bananas)\n*   Total fruits = $52 + 44 + 24 + 48$\n\nCalculation:\n*   $52 + 44 = 96$\n*   $24 + 48 = 72$\n*   $96 + 72 = 168$\n\n\\boxed{168}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. How many cups of flour will Carla need to bake the cookies today and tomorrow?",
+        "reference": "Carla will bake a total of 36 + 30 = <<36+30=66>>66 cookies.\nSince 1 dozen is equal to 12, then 66 cookies are equal to 66/12 = <<66/12=5.5>>5.5 dozens.\nHence, Carla will need 5.5 x 2 = <<5.5*2=11>>11 cups of flour.\n#### 11",
+        "answer": "To find the total number of cups of flour needed, we first determine the total number of cookies Carla plans to bake.\n\n1.  **Calculate total cookies:**\n    Carla is making 36 cookies today and 30 cookies tomorrow.\n    Total cookies = $36 + 30 = 66$ cookies.\n\n2.  **Determine the flour ratio:**\n    The problem states that 2 cups of flour are needed for a dozen (12) cookies.\n    Flour per cookie = $\\frac{2 \\text{ cups}}{12 \\text{ cookies}} = \\frac{1}{6}$ cup per cookie.\n\n3.  **Calculate total flour needed:**\n    Multiply the total number of cookies by the flour per cookie.\n    Total flour = $66 \\times \\frac{1}{6} = \\frac{66}{6} = 11$ cups.\n\nAlternatively, we can calculate the batches:\n-   Cookies today: $36 / 12 = 3$ dozen. Flour needed: $3 \\times 2 = 6$ cups.\n-   Cookies tomorrow: $30 / 12 = 2.5$ dozen. Flour needed: $2.5 \\times 2 = 5$ cups.\n-   Total flour: $6 + 5 = 11$ cups.\n\n\\boxed{11}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Nancy is returning her overdue books to the library. She owes $0.50 cents each on 8 books, plus a flat $2.00 fee for having at least one book that's over a week overdue. How much does she have to pay total?",
+        "reference": "First multiply the late fee per book by the number of books: $0.50/book * 8 books = $<<0.5*8=4.00>>4.00\nThen add the \"more than a week overdue\" fee to the answer from the previous step to find the total: $4.00 + $2.00 = $<<4+2=6.00>>6.00\n#### 6",
+        "answer": "To calculate the total amount Nancy has to pay, we break down the costs into two parts: the per-book fee and the flat fee.\n\n1.  **Calculate the per-book fees:**\n    *   She owes $0.50 for each of the 8 books.\n    *   Calculation: $0.50 \\times 8 = \\$4.00$.\n\n2.  **Add the flat fee:**\n    *   There is a flat fee of $2.00 for having at least one book overdue.\n    *   Calculation: $\\$4.00 + \\$2.00 = \\$6.00$.\n\nThe total amount she has to pay is $6.00.\n\n\\boxed{6}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Andrea has 8 more apples than Jamal and half as many bananas as Jamal. Jamal has 4 more bananas than apples. How many fruits are there if Andrea has 52 apples?",
+        "reference": "Since Andrea has 8 more apples than Jamal, if Andrea has 52 apples, Jamal has 52-8 = <<52-8=44>>44 apples.\nThe total number of apples is 44+52 = <<44+52=96>>96\nJamal has 4 more bananas than apples, meaning he has 44+4 = 48 bananas.\nAndrea has half as many bananas as Jamal, which totals 48/2 = <<48/2=24>>24 bananas.\nThere are a total of 48+24 = <<48+24=72>>72 bananas.\nAltogether, there are 96 apples + 72 bananas = <<96+72=168>>168 fruits\n#### 168",
+        "answer": "Let's break down the information given in the problem step by step:\n\n1.  **Andrea's Apples**: We are told Andrea has 52 apples.\n    *   $A_{apples} = 52$\n\n2.  **Jamal's Apples**: Andrea has 8 more apples than Jamal.\n    *   $A_{apples} = J_{apples} + 8$\n    *   $52 = J_{apples} + 8$\n    *   $J_{apples} = 52 - 8 = 44$\n\n3.  **Jamal's Bananas**: Jamal has 4 more bananas than apples.\n    *   $J_{bananas} = J_{apples} + 4$\n    *   $J_{bananas} = 44 + 4 = 48$\n\n4.  **Andrea's Bananas**: Andrea has half as many bananas as Jamal.\n    *   $A_{bananas} = \\frac{1}{2} \\times J_{bananas}$\n    *   $A_{bananas} = \\frac{1}{2} \\times 48 = 24$\n\n5.  **Total Fruits**: We need to find the sum of all fruits (apples and bananas) for both Andrea and Jamal.\n    *   Total Fruits = (Andrea's Apples) + (Andrea's Bananas) + (Jamal's Apples) + (Jamal's Bananas)\n    *   Total Fruits = $52 + 24 + 44 + 48$\n\n    Let's calculate the sum:\n    *   $52 + 24 = 76$\n    *   $44",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. How many cups of flour will Carla need to bake the cookies today and tomorrow?",
+        "reference": "Carla will bake a total of 36 + 30 = <<36+30=66>>66 cookies.\nSince 1 dozen is equal to 12, then 66 cookies are equal to 66/12 = <<66/12=5.5>>5.5 dozens.\nHence, Carla will need 5.5 x 2 = <<5.5*2=11>>11 cups of flour.\n#### 11",
+        "answer": "To find the total number of cups of flour needed, we first determine the total number of cookies Carla plans to bake.\n\n1.  **Calculate total cookies:**\n    Carla is making 36 cookies today and 30 cookies tomorrow.\n    Total cookies = $36 + 30 = 66$ cookies.\n\n2.  **Determine the flour ratio:**\n    The problem states that 2 cups of flour are needed for a dozen (12) cookies.\n    Flour per cookie = $\\frac{2 \\text{ cups}}{12 \\text{ cookies}} = \\frac{1}{6}$ cup per cookie.\n\n3.  **Calculate total flour needed:**\n    Multiply the total number of cookies by the flour per cookie.\n    Total flour = $66 \\times \\frac{1}{6} = \\frac{66}{6} = 11$ cups.\n\nAlternatively, we can calculate the batches:\n-   Cookies today: $36 / 12 = 3$ batches.\n-   Cookies tomorrow: $30 / 12 = 2.5$ batches.\n-   Total batches: $3 + 2.5 = 5.5$ batches.\n-   Total flour: $5.5 \\text{ batches} \\times 2 \\text{ cups/batch} = 11$ cups.\n\n\\boxed{11}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 235.5
+}

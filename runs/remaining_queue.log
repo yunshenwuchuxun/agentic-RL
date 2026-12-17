@@ -1,0 +1,861 @@
+vision-grpo: $25.16 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-JYmMcWHyd8Zfgg3ZM3Irxw
+Stopping app - uncaught exception raised locally: InvalidError('An image tried to run a build step after using `image.add_local_*` to include local files.\n\nRun `image.add_local_*` commands last in your image build to avoid rebuilding images with every local file change. Modal will then add these files to containers on startup instead, saving build time.\nIf you need to run other build steps after adding local files, set `copy=True` to copy the files directly into the image, at the expense of some added build time.\n\nExample:\n\nmy_image = (\n    Image.debian_slim()\n    .add_local_file("data.json", copy=True)\n    .run_commands("python -m mypak")  # this now works!\n)\n').
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ An image tried to run a build step after using `image.add_local_*` to        │
+│ include local files.                                                         │
+│                                                                              │
+│ Run `image.add_local_*` commands last in your image build to avoid           │
+│ rebuilding images with every local file change. Modal will then add these    │
+│ files to containers on startup instead, saving build time.                   │
+│ If you need to run other build steps after adding local files, set           │
+│ `copy=True` to copy the files directly into the image, at the expense of     │
+│ some added build time.                                                       │
+│                                                                              │
+│ Example:                                                                     │
+│                                                                              │
+│ my_image = (                                                                 │
+│     Image.debian_slim()                                                      │
+│     .add_local_file("data.json", copy=True)                                  │
+│     .run_commands("python -m mypak")  # this now works!                      │
+│ )                                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+alfworld: $25.16 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-sxP85E7foBwIfuRw9F0N1J
+Stopping app - uncaught exception raised locally: InvalidError('An image tried to run a build step after using `image.add_local_*` to include local files.\n\nRun `image.add_local_*` commands last in your image build to avoid rebuilding images with every local file change. Modal will then add these files to containers on startup instead, saving build time.\nIf you need to run other build steps after adding local files, set `copy=True` to copy the files directly into the image, at the expense of some added build time.\n\nExample:\n\nmy_image = (\n    Image.debian_slim()\n    .add_local_file("data.json", copy=True)\n    .run_commands("python -m mypak")  # this now works!\n)\n').
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ An image tried to run a build step after using `image.add_local_*` to        │
+│ include local files.                                                         │
+│                                                                              │
+│ Run `image.add_local_*` commands last in your image build to avoid           │
+│ rebuilding images with every local file change. Modal will then add these    │
+│ files to containers on startup instead, saving build time.                   │
+│ If you need to run other build steps after adding local files, set           │
+│ `copy=True` to copy the files directly into the image, at the expense of     │
+│ some added build time.                                                       │
+│                                                                              │
+│ Example:                                                                     │
+│                                                                              │
+│ my_image = (                                                                 │
+│     Image.debian_slim()                                                      │
+│     .add_local_file("data.json", copy=True)                                  │
+│     .run_commands("python -m mypak")  # this now works!                      │
+│ )                                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+tempo: $25.14 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-oU6RTIOFp8FVNDsDXmI1lX
+Stopping app - uncaught exception raised locally: InvalidError('An image tried to run a build step after using `image.add_local_*` to include local files.\n\nRun `image.add_local_*` commands last in your image build to avoid rebuilding images with every local file change. Modal will then add these files to containers on startup instead, saving build time.\nIf you need to run other build steps after adding local files, set `copy=True` to copy the files directly into the image, at the expense of some added build time.\n\nExample:\n\nmy_image = (\n    Image.debian_slim()\n    .add_local_file("data.json", copy=True)\n    .run_commands("python -m mypak")  # this now works!\n)\n').
+╭─ Error ──────────────────────────────────────────────────────────────────────╮
+│ An image tried to run a build step after using `image.add_local_*` to        │
+│ include local files.                                                         │
+│                                                                              │
+│ Run `image.add_local_*` commands last in your image build to avoid           │
+│ rebuilding images with every local file change. Modal will then add these    │
+│ files to containers on startup instead, saving build time.                   │
+│ If you need to run other build steps after adding local files, set           │
+│ `copy=True` to copy the files directly into the image, at the expense of     │
+│ some added build time.                                                       │
+│                                                                              │
+│ Example:                                                                     │
+│                                                                              │
+│ my_image = (                                                                 │
+│     Image.debian_slim()                                                      │
+│     .add_local_file("data.json", copy=True)                                  │
+│     .run_commands("python -m mypak")  # this now works!                      │
+│ )                                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+agentopsd: $25.14 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-MhFsO5D76SY5hUVFaQ5ckG
+Building image im-LyQMpm24qIk7lLPceJXHcs
+
+=> Step 0: FROM base
+
+=> Step 1: RUN apt-get update
+Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages.diff/Index [21.8 kB]
+Ign:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages.diff/Index
+Get:6 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+Get:7 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [381 kB]
+Fetched 9441 kB in 1s (9089 kB/s)
+Reading package lists...
+
+=> Step 2: RUN apt-get install -y build-essential cmake git
+Reading package lists...
+Building dependency tree...
+Reading state information...
+build-essential is already the newest version (12.9).
+The following additional packages will be installed:
+  cmake-data git-man less libarchive13 libcbor0.8 libcurl3-gnutls libcurl4
+  libedit2 liberror-perl libfido2-1 libicu72 libjsoncpp25 libnghttp2-14
+  libproc2-0 libpsl5 librhash0 librtmp1 libssh2-1 libssl3 libuv1 libxext6
+  libxml2 libxmuu1 openssh-client openssl procps psmisc publicsuffix xauth
+Suggested packages:
+  cmake-doc cmake-format elpa-cmake-mode ninja-build gettext-base
+  git-daemon-run | git-daemon-sysvinit git-doc git-email git-gui gitk gitweb
+  git-cvs git-mediawiki git-svn lrzip keychain libpam-ssh monkeysphere
+  ssh-askpass
+The following NEW packages will be installed:
+  cmake cmake-data git git-man less libarchive13 libcbor0.8 libcurl3-gnutls
+  libcurl4 libedit2 liberror-perl libfido2-1 libicu72 libjsoncpp25
+  libnghttp2-14 libproc2-0 libpsl5 librhash0 librtmp1 libssh2-1 libuv1
+  libxext6 libxml2 libxmuu1 openssh-client procps psmisc publicsuffix xauth
+The following packages will be upgraded:
+  libssl3 openssl
+2 upgraded, 29 newly installed, 0 to remove and 66 not upgraded.
+Need to get 38.0 MB of archives.
+After this operation, 143 MB of additional disk space will be used.
+Get:1 http://deb.debian.org/debian bookworm/main amd64 less amd64 590-2.1~deb12u2 [132 kB]
+Get:2 http://deb.debian.org/debian bookworm/main amd64 libproc2-0 amd64 2:4.0.2-3 [62.8 kB]
+Get:3 http://deb.debian.org/debian bookworm/main amd64 procps amd64 2:4.0.2-3 [709 kB]
+Get:4 http://deb.debian.org/debian bookworm/main amd64 libedit2 amd64 3.1-20221030-2 [93.0 kB]
+Get:5 http://deb.debian.org/debian bookworm/main amd64 libcbor0.8 amd64 0.8.0-2+b1 [27.4 kB]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+Get:7 http://deb.debian.org/debian bookworm/main amd64 libfido2-1 amd64 1.12.0-2+b1 [77.2 kB]
+Get:8 http://deb.debian.org/debian bookworm/main amd64 openssh-client amd64 1:9.2p1-2+deb12u10 [994 kB]
+Get:9 http://deb.debian.org/debian bookworm/main amd64 libicu72 amd64 72.1-3+deb12u1 [9376 kB]
+Get:10 http://deb.debian.org/debian bookworm/main amd64 libxml2 amd64 2.9.14+dfsg-1.3~deb12u6 [689 kB]
+Get:11 http://deb.debian.org/debian-security bookworm-security/main amd64 libarchive13 amd64 3.6.2-1+deb12u5 [345 kB]
+Get:12 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+Get:13 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+Get:14 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+Get:15 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+Get:16 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+Get:17 http://deb.debian.org/debian bookworm/main amd64 libjsoncpp25 amd64 1.9.5-4 [78.6 kB]
+Get:18 http://deb.debian.org/debian bookworm/main amd64 librhash0 amd64 1.4.3-3 [134 kB]
+Get:19 http://deb.debian.org/debian bookworm/main amd64 libuv1 amd64 1.44.2-1+deb12u1 [136 kB]
+Get:20 http://deb.debian.org/debian bookworm/main amd64 cmake-data all 3.25.1-1 [2026 kB]
+Get:21 http://deb.debian.org/debian bookworm/main amd64 cmake amd64 3.25.1-1 [8692 kB]
+Get:22 http://deb.debian.org/debian bookworm/main amd64 libcurl3-gnutls amd64 7.88.1-10+deb12u15 [386 kB]
+Get:23 http://deb.debian.org/debian bookworm/main amd64 liberror-perl all 0.17029-2 [29.0 kB]
+Get:24 http://deb.debian.org/debian bookworm/main amd64 git-man all 1:2.39.5-0+deb12u3 [2053 kB]
+Get:25 http://deb.debian.org/debian bookworm/main amd64 git amd64 1:2.39.5-0+deb12u3 [7264 kB]
+Get:26 http://deb.debian.org/debian bookworm/main amd64 libxext6 amd64 2:1.3.4-1+b1 [52.9 kB]
+Get:27 http://deb.debian.org/debian bookworm/main amd64 libxmuu1 amd64 2:1.1.3-3 [23.9 kB]
+Get:28 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+Get:29 http://deb.debian.org/debian bookworm/main amd64 psmisc amd64 23.6-1 [259 kB]
+Get:30 http://deb.debian.org/debian bookworm/main amd64 publicsuffix all 20230209.2326-1 [126 kB]
+Get:31 http://deb.debian.org/debian bookworm/main amd64 xauth amd64 1:1.1.2-1 [36.0 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 38.0 MB in 0s (125 MB/s)
+Selecting previously unselected package less.
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%
+[1A(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 16439 files and directories currently installed.)
+Preparing to unpack .../00-less_590-2.1~deb12u2_amd64.deb ...
+Unpacking less (590-2.1~deb12u2) ...
+Selecting previously unselected package libproc2-0:amd64.
+Preparing to unpack .../01-libproc2-0_2%3a4.0.2-3_amd64.deb ...
+Unpacking libproc2-0:amd64 (2:4.0.2-3) ...
+Selecting previously unselected package procps.
+Preparing to unpack .../02-procps_2%3a4.0.2-3_amd64.deb ...
+Unpacking procps (2:4.0.2-3) ...
+Selecting previously unselected package libedit2:amd64.
+Preparing to unpack .../03-libedit2_3.1-20221030-2_amd64.deb ...
+Unpacking libedit2:amd64 (3.1-20221030-2) ...
+Selecting previously unselected package libcbor0.8:amd64.
+Preparing to unpack .../04-libcbor0.8_0.8.0-2+b1_amd64.deb ...
+Unpacking libcbor0.8:amd64 (0.8.0-2+b1) ...
+Preparing to unpack .../05-libssl3_3.0.22-1~deb12u2_amd64.deb ...
+Unpacking libssl3:amd64 (3.0.22-1~deb12u2) over (3.0.16-1~deb12u1) ...
+Selecting previously unselected package libfido2-1:amd64.
+Preparing to unpack .../06-libfido2-1_1.12.0-2+b1_amd64.deb ...
+Unpacking libfido2-1:amd64 (1.12.0-2+b1) ...
+Selecting previously unselected package openssh-client.
+Preparing to unpack .../07-openssh-client_1%3a9.2p1-2+deb12u10_amd64.deb ...
+Unpacking openssh-client (1:9.2p1-2+deb12u10) ...
+Selecting previously unselected package libicu72:amd64.
+Preparing to unpack .../08-libicu72_72.1-3+deb12u1_amd64.deb ...
+Unpacking libicu72:amd64 (72.1-3+deb12u1) ...
+Selecting previously unselected package libxml2:amd64.
+Preparing to unpack .../09-libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb ...
+Unpacking libxml2:amd64 (2.9.14+dfsg-1.3~deb12u6) ...
+Selecting previously unselected package libarchive13:amd64.
+Preparing to unpack .../10-libarchive13_3.6.2-1+deb12u5_amd64.deb ...
+Unpacking libarchive13:amd64 (3.6.2-1+deb12u5) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../11-libnghttp2-14_1.52.0-1+deb12u3_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+Selecting previously unselected package libpsl5:amd64.
+Preparing to unpack .../12-libpsl5_0.21.2-1_amd64.deb ...
+Unpacking libpsl5:amd64 (0.21.2-1) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../13-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+Selecting previously unselected package libssh2-1:amd64.
+Preparing to unpack .../14-libssh2-1_1.10.0-3+deb12u1_amd64.deb ...
+Unpacking libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+Selecting previously unselected package libcurl4:amd64.
+Preparing to unpack .../15-libcurl4_7.88.1-10+deb12u15_amd64.deb ...
+Unpacking libcurl4:amd64 (7.88.1-10+deb12u15) ...
+Selecting previously unselected package libjsoncpp25:amd64.
+Preparing to unpack .../16-libjsoncpp25_1.9.5-4_amd64.deb ...
+Unpacking libjsoncpp25:amd64 (1.9.5-4) ...
+Selecting previously unselected package librhash0:amd64.
+Preparing to unpack .../17-librhash0_1.4.3-3_amd64.deb ...
+Unpacking librhash0:amd64 (1.4.3-3) ...
+Selecting previously unselected package libuv1:amd64.
+Preparing to unpack .../18-libuv1_1.44.2-1+deb12u1_amd64.deb ...
+Unpacking libuv1:amd64 (1.44.2-1+deb12u1) ...
+Selecting previously unselected package cmake-data.
+Preparing to unpack .../19-cmake-data_3.25.1-1_all.deb ...
+Unpacking cmake-data (3.25.1-1) ...
+Selecting previously unselected package cmake.
+Preparing to unpack .../20-cmake_3.25.1-1_amd64.deb ...
+Unpacking cmake (3.25.1-1) ...
+Selecting previously unselected package libcurl3-gnutls:amd64.
+Preparing to unpack .../21-libcurl3-gnutls_7.88.1-10+deb12u15_amd64.deb ...
+Unpacking libcurl3-gnutls:amd64 (7.88.1-10+deb12u15) ...
+Selecting previously unselected package liberror-perl.
+Preparing to unpack .../22-liberror-perl_0.17029-2_all.deb ...
+Unpacking liberror-perl (0.17029-2) ...
+Selecting previously unselected package git-man.
+Preparing to unpack .../23-git-man_1%3a2.39.5-0+deb12u3_all.deb ...
+Unpacking git-man (1:2.39.5-0+deb12u3) ...
+Selecting previously unselected package git.
+Preparing to unpack .../24-git_1%3a2.39.5-0+deb12u3_amd64.deb ...
+Unpacking git (1:2.39.5-0+deb12u3) ...
+Selecting previously unselected package libxext6:amd64.
+Preparing to unpack .../25-libxext6_2%3a1.3.4-1+b1_amd64.deb ...
+Unpacking libxext6:amd64 (2:1.3.4-1+b1) ...
+Selecting previously unselected package libxmuu1:amd64.
+Preparing to unpack .../26-libxmuu1_2%3a1.1.3-3_amd64.deb ...
+Unpacking libxmuu1:amd64 (2:1.1.3-3) ...
+Preparing to unpack .../27-openssl_3.0.22-1~deb12u2_amd64.deb ...
+Unpacking openssl (3.0.22-1~deb12u2) over (3.0.16-1~deb12u1) ...
+Selecting previously unselected package psmisc.
+Preparing to unpack .../28-psmisc_23.6-1_amd64.deb ...
+Unpacking psmisc (23.6-1) ...
+Selecting previously unselected package publicsuffix.
+Preparing to unpack .../29-publicsuffix_20230209.2326-1_all.deb ...
+Unpacking publicsuffix (20230209.2326-1) ...
+Selecting previously unselected package xauth.
+Preparing to unpack .../30-xauth_1%3a1.1.2-1_amd64.deb ...
+Unpacking xauth (1:1.1.2-1) ...
+Setting up libpsl5:amd64 (0.21.2-1) ...
+Setting up libicu72:amd64 (72.1-3+deb12u1) ...
+Setting up psmisc (23.6-1) ...
+Setting up libcbor0.8:amd64 (0.8.0-2+b1) ...
+Setting up libedit2:amd64 (3.1-20221030-2) ...
+Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+Setting up libnghttp2-14:amd64 (1.52.0-1+deb12u3) ...
+Setting up less (590-2.1~deb12u2) ...
+Setting up libxext6:amd64 (2:1.3.4-1+b1) ...
+Setting up liberror-perl (0.17029-2) ...
+Setting up libuv1:amd64 (1.44.2-1+deb12u1) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b2) ...
+Setting up libproc2-0:amd64 (2:4.0.2-3) ...
+Setting up libjsoncpp25:amd64 (1.9.5-4) ...
+Setting up librhash0:amd64 (1.4.3-3) ...
+Setting up procps (2:4.0.2-3) ...
+Setting up git-man (1:2.39.5-0+deb12u3) ...
+Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
+Setting up cmake-data (3.25.1-1) ...
+Setting up libfido2-1:amd64 (1.12.0-2+b1) ...
+Setting up openssl (3.0.22-1~deb12u2) ...
+Setting up publicsuffix (20230209.2326-1) ...
+Setting up libxml2:amd64 (2.9.14+dfsg-1.3~deb12u6) ...
+Setting up libxmuu1:amd64 (2:1.1.3-3) ...
+Setting up libarchive13:amd64 (3.6.2-1+deb12u5) ...
+Setting up openssh-client (1:9.2p1-2+deb12u10) ...
+Setting up libcurl3-gnutls:amd64 (7.88.1-10+deb12u15) ...
+Setting up git (1:2.39.5-0+deb12u3) ...
+Setting up xauth (1:1.1.2-1) ...
+Setting up libcurl4:amd64 (7.88.1-10+deb12u15) ...
+Setting up cmake (3.25.1-1) ...
+Processing triggers for libc-bin (2.36-9+deb12u10) ...
+Saving image...
+Image saved, took 1.73s
+
+Built image im-LyQMpm24qIk7lLPceJXHcs in 10.78s
+
+
+Building image im-jdWaVy5kw9gFZw9ztAkNEU
+
+=> Step 0: FROM base
+
+=> Step 1: COPY --from=ghcr.io/astral-sh/uv:latest /uv /.uv/uv
+Getting image source signatures
+Copying blob sha256:f7381e89659e889c8a96ff3d4b2a2cb9f7bf087d7e4720e6914f614f296dc54a
+Copying blob sha256:d3cf3ce9490778fee2974a388fda4a300d3efadc1a0d70a21c4108b99ddc53bd
+Copying config sha256:dac3b321b249d289ee8d1e7fc6eb0cb6dff3c9368d5d3edf99a40ce38064b59f
+Writing manifest to image destination
+Unpacking OCI image
+   • unpacking rootfs ...     
+   • ... done                 
+   • unpacked image rootfs: /tmp/task-data/ta-01M8C4CBH5Q0V15EYT8AVCYHJB/registry-unpack3JagW3
+
+=> Step 2: RUN /.uv/uv pip install --python $(command -v python) --compile-bytecode alfworld==0.4.2 'numpy<2' 'textworld[pddl]==1.7.0'
+Using Python 3.12.10 environment at: /usr/local
+Resolved 56 packages in 481ms
+Downloading numpy (17.1MiB)
+Downloading blis (13.6MiB)
+Downloading textworld (4.2MiB)
+Downloading thinc (4.1MiB)
+Downloading spacy (33.9MiB)
+Downloading srsly (1.2MiB)
+ Downloaded srsly
+ Downloaded blis
+ Downloaded thinc
+ Downloaded textworld
+   Building jericho==3.3.1
+   Building fast-downward-textworld==20.6.4
+ Downloaded numpy
+ Downloaded spacy
+      Built jericho==3.3.1
+      Built fast-downward-textworld==20.6.4
+Prepared 31 packages in 14.27s
+Uninstalled 1 package in 179ms
+Installed 31 packages in 480ms
+Bytecode compiled 2302 files in 944ms
+ + alfworld==0.4.2
+ + blis==1.3.4
+ + catalogue==2.0.10
+ + charset-normalizer==3.5.3
+ + cloudpathlib==0.26.0
+ + confection==1.3.4
+ + cymem==2.0.16
+ + fast-downward-textworld==20.6.4
+ + hashids==1.3.1
+ + jericho==3.3.1
+ + mementos==1.3.1
+ + more-itertools==11.2.1
+ + murmurhash==1.0.16
+ - numpy==2.5.5
+ + numpy==1.26.4
+ + preshed==3.0.15
+ + prompt-toolkit==3.0.53
+ + requests==2.34.2
+ + smart-open==10.0.0
+ + spacy==3.8.18
+ + spacy-legacy==3.0.12
+ + spacy-loggers==1.0.5
+ + srsly==2.5.6
+ + tatsu==5.8.3
+ + termcolor==3.3.0
+ + textworld==1.7.0
+ + thinc==8.3.14
+ + urllib3==2.8.0
+ + wasabi==1.1.3
+ + wcwidth==0.9.5
+ + weasel==1.0.1
+ + wrapt==2.5.2
+Saving image...
+Image saved, took 2.92s
+
+Built image im-jdWaVy5kw9gFZw9ztAkNEU in 23.40s
+
+
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:alf_labs
+└── ✓ Created Function run_environment.
+Loading Qwen/Qwen3.5-4B on NVIDIA A10
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 795.35it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<07:59,  1.51it/s]
+[1ALoading weights:   3%|▎         | 24/723 [00:00<00:16, 41.72it/s]
+[1ALoading weights:   6%|▌         | 40/723 [00:00<00:10, 63.07it/s]
+[1ALoading weights:   7%|▋         | 54/723 [00:00<00:08, 79.48it/s]
+[1ALoading weights:  10%|█         | 74/723 [00:01<00:06, 102.80it/s]
+[1ALoading weights:  13%|█▎        | 95/723 [00:01<00:05, 124.39it/s]
+[1ALoading weights:  16%|█▌        | 117/723 [00:01<00:04, 144.34it/s]
+[1ALoading weights:  19%|█▉        | 137/723 [00:01<00:03, 157.85it/s]
+[1ALoading weights:  21%|██▏       | 155/723 [00:01<00:03, 156.03it/s]
+[1ALoading weights:  24%|██▍       | 173/723 [00:01<00:03, 159.34it/s]
+[1ALoading weights:  27%|██▋       | 197/723 [00:01<00:02, 179.78it/s]
+[1ALoading weights:  30%|██▉       | 216/723 [00:01<00:02, 177.89it/s]
+[1ALoading weights:  33%|███▎      | 236/723 [00:01<00:02, 175.95it/s]
+[1ALoading weights:  35%|███▌      | 255/723 [00:02<00:02, 173.45it/s]
+[1ALoading weights:  39%|███▉      | 282/723 [00:02<00:02, 195.21it/s]
+[1ALoading weights:  42%|████▏     | 302/723 [00:02<00:02, 191.27it/s]
+[1ALoading weights:  45%|████▍     | 322/723 [00:02<00:02, 192.00it/s]
+[1ALoading weights:  47%|████▋     | 342/723 [00:02<00:02, 180.02it/s]
+[1ALoading weights:  50%|████▉     | 361/723 [00:02<00:02, 175.87it/s]
+[1ALoading weights:  53%|█████▎    | 381/723 [00:02<00:01, 175.53it/s]
+[1ALoading weights:  56%|█████▋    | 408/723 [00:02<00:01, 192.99it/s]
+[1ALoading weights:  62%|██████▏   | 446/723 [00:03<00:01, 242.49it/s]
+[1ALoading weights:  73%|███████▎  | 530/723 [00:03<00:00, 407.44it/s]
+[1ALoading weights:  93%|█████████▎| 670/723 [00:03<00:00, 689.20it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:03<00:00, 222.53it/s]
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+agentopsd group 1: actor=1.31412, critic=0.00000
+agentopsd group 2: actor=1.36476, critic=0.00000
+agentopsd group 3: actor=1.10889, critic=0.00000
+agentopsd group 4: actor=1.23569, critic=0.00000
+Saved agentopsd results to /Users/yunshen/code/agentic-RL/runs/agentopsd/20261126-143327-862869
+Optimizer steps: 4
+Stopping app - local entrypoint completed.
+[modal-client] 2026-11-26T22:37:30+0800 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-MhFsO5D76SY5hUVFaQ5ckG
+spec-o3: $25.07 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-VuZgjRnQDG7IkszejFkBhy
+Building image im-B7ufyAjW05OSvhYxpoEUEU
+
+=> Step 0: FROM base
+
+=> Step 1: COPY --from=ghcr.io/astral-sh/uv:latest /uv /.uv/uv
+Getting image source signatures
+Copying blob sha256:f7381e89659e889c8a96ff3d4b2a2cb9f7bf087d7e4720e6914f614f296dc54a
+Copying blob sha256:d3cf3ce9490778fee2974a388fda4a300d3efadc1a0d70a21c4108b99ddc53bd
+Copying config sha256:dac3b321b249d289ee8d1e7fc6eb0cb6dff3c9368d5d3edf99a40ce38064b59f
+Writing manifest to image destination
+Unpacking OCI image
+   • unpacking rootfs ...     
+   • ... done                 
+   • unpacked image rootfs: /tmp/task-data/ta-01M8C4MTEZYHDKG029GAPTQ8VB/registry-unpackz3u9bY
+
+=> Step 2: RUN /.uv/uv pip install --python $(command -v python) --compile-bytecode matplotlib==3.10.8 torchvision==0.24.1
+Using Python 3.12.10 environment at: /usr/local
+Resolved 38 packages in 359ms
+Downloading fonttools (6.4MiB)
+Downloading pillow (6.8MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading matplotlib (8.3MiB)
+Downloading torchvision (7.7MiB)
+ Downloaded kiwisolver
+ Downloaded pillow
+ Downloaded torchvision
+ Downloaded fonttools
+ Downloaded matplotlib
+Prepared 10 packages in 211ms
+Installed 10 packages in 108ms
+Bytecode compiled 1012 files in 398ms
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + fonttools==4.69.1
+ + kiwisolver==1.5.1
+ + matplotlib==3.10.8
+ + pillow==13.0.0
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + torchvision==0.24.1
+ + tzdata==2026.6
+Saving image...
+Image saved, took 3.88s
+
+Built image im-B7ufyAjW05OSvhYxpoEUEU in 10.69s
+
+
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:visual_policy, 
+│   PythonPackage:distillation
+└── ✓ Created Function run_visual.
+Loading Qwen/Qwen3.5-4B on NVIDIA L4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 390.35it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:03<37:27,  3.11s/it]
+[1ALoading weights:   2%|▏         | 13/723 [00:03<02:08,  5.53it/s]
+[1ALoading weights:   3%|▎         | 25/723 [00:03<00:57, 12.21it/s]
+[1ALoading weights:   5%|▌         | 37/723 [00:03<00:33, 20.22it/s]
+[1ALoading weights:   7%|▋         | 47/723 [00:03<00:25, 26.31it/s]
+[1ALoading weights:   8%|▊         | 61/723 [00:03<00:16, 39.25it/s]
+[1ALoading weights:  10%|▉         | 71/723 [00:03<00:14, 46.50it/s]
+[1ALoading weights:  11%|█         | 81/723 [00:03<00:12, 53.04it/s]
+[1ALoading weights:  13%|█▎        | 94/723 [00:04<00:09, 66.88it/s]
+[1ALoading weights:  15%|█▍        | 105/723 [00:04<00:08, 73.04it/s]
+[1ALoading weights:  16%|█▋        | 118/723 [00:04<00:07, 79.25it/s]
+[1ALoading weights:  18%|█▊        | 133/723 [00:04<00:06, 85.26it/s]
+[1ALoading weights:  20%|██        | 147/723 [00:04<00:05, 97.02it/s]
+[1ALoading weights:  22%|██▏       | 158/723 [00:04<00:05, 97.21it/s]
+[1ALoading weights:  23%|██▎       | 169/723 [00:04<00:05, 100.00it/s]
+[1ALoading weights:  25%|██▍       | 180/723 [00:04<00:05, 101.22it/s]
+[1ALoading weights:  27%|██▋       | 196/723 [00:05<00:04, 109.82it/s]
+[1ALoading weights:  29%|██▉       | 208/723 [00:05<00:04, 107.22it/s]
+[1ALoading weights:  31%|███       | 221/723 [00:05<00:04, 111.20it/s]
+[1ALoading weights:  32%|███▏      | 233/723 [00:05<00:04, 107.73it/s]
+[1ALoading weights:  34%|███▍      | 247/723 [00:05<00:04, 113.64it/s]
+[1ALoading weights:  36%|███▌      | 259/723 [00:05<00:04, 107.05it/s]
+[1ALoading weights:  38%|███▊      | 278/723 [00:05<00:03, 117.98it/s]
+[1ALoading weights:  40%|████      | 292/723 [00:05<00:03, 118.48it/s]
+[1ALoading weights:  42%|████▏     | 307/723 [00:05<00:03, 120.60it/s]
+[1ALoading weights:  45%|████▌     | 327/723 [00:06<00:02, 136.19it/s]
+[1ALoading weights:  47%|████▋     | 341/723 [00:06<00:02, 127.73it/s]
+[1ALoading weights:  49%|████▉     | 355/723 [00:06<00:02, 126.40it/s]
+[1ALoading weights:  51%|█████     | 368/723 [00:06<00:03, 112.97it/s]
+[1ALoading weights:  53%|█████▎    | 382/723 [00:06<00:02, 115.73it/s]
+[1ALoading weights:  55%|█████▍    | 397/723 [00:06<00:02, 123.22it/s]
+[1ALoading weights:  57%|█████▋    | 412/723 [00:06<00:02, 121.65it/s]
+[1ALoading weights:  60%|█████▉    | 431/723 [00:06<00:02, 136.29it/s]
+[1ALoading weights:  64%|██████▍   | 465/723 [00:07<00:01, 186.55it/s]
+[1ALoading weights:  73%|███████▎  | 530/723 [00:07<00:00, 306.29it/s]
+[1ALoading weights:  84%|████████▍ | 610/723 [00:07<00:00, 431.13it/s]
+[1ALoading weights:  98%|█████████▊| 708/723 [00:07<00:00, 580.77it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:07<00:00, 97.51it/s] 
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_labs.py", line 56, in run_visual
+    result = visual_policy.run(task, model, processor, optimizer, MOUNT / path, steps, offset, max_tokens, group_size)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 185, in run
+    warmup = spec_sft(model, processor, optimizer, offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 127, in spec_sft
+    loss = -logprobs(model, prompt, tokens).mean()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 48, in logprobs
+    scores = model(**inputs, use_cache=False, logits_to_keep=len(completion)).logits[0].float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/peft/peft_model.py", line 945, in forward
+    return self.get_base_model()(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", line 887, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1918, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", line 887, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1674, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", line 963, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 248, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1275, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/modeling_layers.py", line 93, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 759, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 499, in forward
+    core_attn_out, last_recurrent_state = self.chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 284, in torch_chunk_gated_delta_rule
+    k_cumdecay = attn @ (k_beta * g.exp().unsqueeze(-1))
+                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 has a total capacity of 22.08 GiB of which 11.75 MiB is free. Process 1 has 22.07 GiB memory in use. Of the allocated memory 21.69 GiB is allocated by PyTorch, and 148.35 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Stopping app - uncaught exception raised locally: ExecutionError('Could not deserialize remote exception due to local error:\nDeserialization failed because the \'torch\' module is not available in the local environment.\nThis can happen if your local environment does not have the remote exception definitions.\nHere is the remote traceback:\nTraceback (most recent call last):\n  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception\n    yield\n  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync\n    values = io_context.call_function_sync()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync\n    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/root/modal_labs.py", line 56, in run_visual\n    result = visual_policy.run(task, model, processor, optimizer, MOUNT / path, steps, offset, m.
+Runner terminated.
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_serialization.py:117 in deserialize                                       │
+│                                                                              │
+│   116 │   try:                                                               │
+│ ❱ 117 │   │   return Unpickler(client, io.BytesIO(s)).load()                 │
+│   118 │   except AttributeError as exc:                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ModuleNotFoundError: No module named 'torch'
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/yunshen/code/agentic-RL/modal_labs.py:96 in visual                    │
+│                                                                              │
+│    95 │   │   raise ValueError("Choose vision-grpo or spec-o3 with up to 8 g │
+│ ❱  96 │   save_local(run_visual.remote(task, new_id(), steps, offset, max_to │
+│    97                                                                        │
+│                                                                              │
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_object.py:49 in wrapped                                                   │
+│                                                                              │
+│    48 │   │   await self.hydrate()                                           │
+│ ❱  49 │   │   return await method(self, *args, **kwargs)                     │
+│    50                                                                        │
+│                                                                              │
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_functions.py:2081 in remote                                               │
+│                                                                              │
+│   2080 │   │                                                                 │
+│ ❱ 2081 │   │   return await self._call_function(args, kwargs)                │
+│   2082                                                                       │
+│                                                                              │
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_functions.py:2018 in _call_function                                       │
+│                                                                              │
+│   2017 │   │                                                                 │
+│ ❱ 2018 │   │   return await invocation.run_function()                        │
+│   2019                                                                       │
+│                                                                              │
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_functions.py:517 in run_function                                          │
+│                                                                              │
+│    516 │   │   │   # No more retries left.                                   │
+│ ❱  517 │   │   │   return await _process_result(                             │
+│    518 │   │   │   │   await_response.output.result, await_response.output.d │
+│                                                                              │
+│ /Users/yunshen/.local/share/uv/tools/modal/lib/python3.13/site-packages/moda │
+│ l/_utils/function_utils.py:547 in _process_result                            │
+│                                                                              │
+│   546 │   │   │   except DeserializationError as deser_exc:                  │
+│ ❱ 547 │   │   │   │   raise ExecutionError(                                  │
+│   548 │   │   │   │   │   "Could not deserialize remote exception due to loc │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ExecutionError: Could not deserialize remote exception due to local error:
+Deserialization failed because the 'torch' module is not available in the local 
+environment.
+This can happen if your local environment does not have the remote exception 
+definitions.
+Here is the remote traceback:
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in 
+handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in 
+call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_labs.py", line 56, in run_visual
+    result = visual_policy.run(task, model, processor, optimizer, MOUNT / path, 
+steps, offset, max_tokens, group_size)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 185, in run
+    warmup = spec_sft(model, processor, optimizer, offset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 127, in spec_sft
+    loss = -logprobs(model, prompt, tokens).mean()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/visual_policy.py", line 48, in logprobs
+    scores = model(**inputs, use_cache=False, 
+logits_to_keep=len(completion)).logits[0].float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/peft/peft_model.py", line 945, 
+in forward
+    return self.get_base_model()(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", 
+line 887, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 1918, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", 
+line 887, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 1674, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/transformers/utils/generic.py", 
+line 963, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/utils/output_capturing.py"
+, line 248, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 1275, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/modeling_layers.py", line 
+93, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 759, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/torch/nn/modules/module.py", 
+line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 499, in forward
+    core_attn_out, last_recurrent_state = self.chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/usr/local/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qw
+en3_5.py", line 284, in torch_chunk_gated_delta_rule
+    k_cumdecay = attn @ (k_beta * g.exp().unsqueeze(-1))
+                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 14.00 MiB. GPU 0 
+has a total capacity of 22.08 GiB of which 11.75 MiB is free. Process 1 has 
+22.07 GiB memory in use. Of the allocated memory 21.69 GiB is allocated by 
+PyTorch, and 148.35 MiB is reserved by PyTorch but unallocated. If reserved but 
+unallocated memory is large try setting 
+PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See 
+documentation for Memory Management  
+(https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+tournament-grpo: $25.07 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-F5vTbk87rw1xuoSUls5xXP
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime
+├── ✓ Uploaded PythonPackage:tournament_lab, PythonPackage:agent_tasks, 
+│   PythonPackage:alf_labs, PythonPackage:distillation
+└── ✓ Created Function run_tournament.
+Loading Qwen/Qwen3.5-4B on NVIDIA A10
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 705.22it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<05:04,  2.37it/s]
+[1ALoading weights:   2%|▏         | 14/723 [00:00<00:21, 32.75it/s]
+[1ALoading weights:   4%|▍         | 32/723 [00:00<00:09, 70.22it/s]
+[1ALoading weights:   6%|▋         | 46/723 [00:00<00:08, 78.45it/s]
+[1ALoading weights:   9%|▉         | 67/723 [00:00<00:06, 106.27it/s]
+[1ALoading weights:  12%|█▏        | 89/723 [00:01<00:04, 134.86it/s]
+[1ALoading weights:  15%|█▍        | 106/723 [00:01<00:04, 137.87it/s]
+[1ALoading weights:  18%|█▊        | 127/723 [00:01<00:03, 155.68it/s]
+[1ALoading weights:  20%|██        | 146/723 [00:01<00:03, 158.26it/s]
+[1ALoading weights:  23%|██▎       | 167/723 [00:01<00:03, 166.07it/s]
+[1ALoading weights:  26%|██▌       | 185/723 [00:01<00:03, 168.38it/s]
+[1ALoading weights:  28%|██▊       | 203/723 [00:01<00:03, 162.26it/s]
+[1ALoading weights:  31%|███       | 224/723 [00:01<00:02, 174.26it/s]
+[1ALoading weights:  33%|███▎      | 242/723 [00:01<00:02, 168.57it/s]
+[1ALoading weights:  36%|███▌      | 260/723 [00:02<00:02, 167.27it/s]
+[1ALoading weights:  40%|███▉      | 286/723 [00:02<00:02, 187.71it/s]
+[1ALoading weights:  42%|████▏     | 306/723 [00:02<00:02, 186.74it/s]
+[1ALoading weights:  45%|████▍     | 325/723 [00:02<00:02, 182.81it/s]
+[1ALoading weights:  48%|████▊     | 344/723 [00:02<00:02, 179.19it/s]
+[1ALoading weights:  50%|█████     | 362/723 [00:02<00:02, 167.76it/s]
+[1ALoading weights:  53%|█████▎    | 380/723 [00:02<00:02, 166.75it/s]
+[1ALoading weights:  55%|█████▌    | 399/723 [00:02<00:01, 171.82it/s]
+[1ALoading weights:  58%|█████▊    | 417/723 [00:02<00:01, 166.70it/s]
+[1ALoading weights:  67%|██████▋   | 481/723 [00:03<00:00, 291.73it/s]
+[1ALoading weights:  83%|████████▎ | 598/723 [00:03<00:00, 534.01it/s]
+[1ALoading weights: 100%|██████████| 723/723 [00:03<00:00, 225.06it/s]
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+tournament group 1: 6 comparisons, rewards=[1, 1, 0, 4], gradient=0.67782
+tournament group 2: 6 comparisons, rewards=[0, 2, 0, 4], gradient=0.90686
+Saved tournament-grpo results to /Users/yunshen/code/agentic-RL/runs/tournament-grpo/20261126-143902-343f35
+Optimizer steps: 2
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-F5vTbk87rw1xuoSUls5xXP
+Pending verification: vision-grpo, alfworld, tempo, spec-o3

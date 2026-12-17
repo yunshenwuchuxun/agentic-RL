@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-004353-5d09ef",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-004353-5d09ef",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 170,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "88bc83094da56b360ca07834caba87d6b38ad3d560f46198d6ed0a86e513f6d7",
+    "9ba6bc62521e272d574838f595df6635350aafeec948b49073aaed160856a24b",
+    "a1f065b6912ef1a6933452cc931f968ef16c411ef798677d4a3e190fe068ade0",
+    "26f01bccae24bab18f42201b6c02ebaed7f5a2cfc7c3299b77c0512354209fcf",
+    "b5f82fe7beb2c711bd974fd9bd1f83a5dff1a3c3f94699963572954c8972ec0d",
+    "7588f7e816026ce9039cae073bf681eca9681de0a7a9bc14039b8c757ba40bbf",
+    "e8aa751873f681ba49d9116ae9a8bf525ac1a162b75bf041e891e6c841774c26",
+    "55091194deedd01e75ab16a799766d76ad0ecc478b159e0a72c51a19eba1dcbc"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "The marching band is ordering new uniforms. Each uniform comes with a hat that costs $25, a jacket that costs three times as much as the hat, and pants that cost the average of the costs of the hat and jacket. How much does each uniform cost total?",
+        "reference": "First find the cost of the jacket: $25 * 3 = $<<25*3=75>>75\nThen add the cost of the jacket and hat: $25 + $75 = $<<25+75=100>>100\nThen divide that amount by 2 to find the average cost, which is the cost of the pants: $100 / 2 = $<<100/2=50>>50\nThen add the cost of each item of clothing to find the total cost of the uniform: $25 + $75 + $50 = $<<25+75+50=150>>150\n#### 150",
+        "answer": "Let's break down the costs step by step:\n\n1.  **Cost of the hat**: Given as $\\$25$.\n2.  **Cost of the jacket**: It costs three times as much as the hat.\n    $$ \\text{Jacket} = 3 \\times 25 = 75 $$\n3.  **Cost of the pants**: It costs the average of the costs of the hat and the jacket.\n    $$ \\text{Pants} = \\frac{\\text{Hat} + \\text{Jacket}}{2} = \\frac{25 + 75}{2} = \\frac{100}{2} = 50 $$\n4.  **Total cost of the uniform**: Sum of the hat, jacket, and pants.\n    $$ \\text{Total} = \\text{Hat} + \\text{Jacket} + \\text{Pants} = 25 + 75 + 50 $$\n    $$ \\text{Total} = 100 + 50 = 150 $$\n\nThe total cost is 150.\n\n\\boxed{150}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jake is walking through the Museum of Entomology. He sees 80 spiders with 8 legs each, 90 insects with 6 legs each, and 3 rare mutant invertebrates with 10 legs each. How many legs does Jake see total?",
+        "reference": "First find the total number of spider legs: 80 spiders * 8 legs/spider = <<80*8=640>>640 legs\nThen find the total number of insect legs: 90 spiders * 6 legs/spider = <<90*6=540>>540 legs\nThen find the total number of mutant invertebrate legs: 3 mutants * 10 legs/mutant = <<3*10=30>>30 legs\nThen add the number of each kind of leg to find the total he saw: 640 legs + 540 legs + 30 legs = <<640+540+30=1210>>1210 legs\n#### 1210",
+        "answer": "To find the total number of legs Jake sees, we calculate the legs for each group of creatures separately and then sum them up.\n\n1.  **Spiders**:\n    *   Number of spiders: 80\n    *   Legs per spider: 8\n    *   Total spider legs: $80 \\times 8 = 640$\n\n2.  **Insects**:\n    *   Number of insects: 90\n    *   Legs per insect: 6\n    *   Total insect legs: $90 \\times 6 = 540$\n\n3.  **Mutant Invertebrates**:\n    *   Number of mutants: 3\n    *   Legs per mutant: 10\n    *   Total mutant legs: $3 \\times 10 = 30$\n\n**Total Legs**:\n$$640 + 540 + 30 = 1210$$\n\n\\boxed{1210}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "There are four birds at the Caboose. Sally Two is three years older than Granny Red. Granny Red is two times as old as Sally Four. If Sally Four is the same age as Sally Thirtytwo, and Sally Thirtytwo is 8 years old, what's the total age of the four birds?",
+        "reference": "If Sally Thirtytwo is 8 years old, same as Sally four, their total age 8+8 = <<8+8=16>>16 years.\nGranny red is two times as old as Sally four, meaning Granny red is 2*8 = <<2*8=16>>16 years old.\nSally Thirtytwo, Sally four, and Sally red are 16+16 = <<32=32>>32 years old.\nSally two is three years older than Granny red, meaning Sally two is 16+3= <<16+3=19>>19 years old.\nThe four birds have a total age of 32+19 = <<32+19=51>>51 years old.\n#### 51",
+        "answer": "Let's break down the ages of the four birds step by step:\n\n1.  **Sally Thirtytwo**: The problem states she is **8** years old.\n2.  **Sally Four**: The problem states she is the same age as Sally Thirtytwo.\n    *   Age of Sally Four = 8.\n3.  **Granny Red**: The problem states she is two times as old as Sally Four.\n    *   Age of Granny Red = $2 \\times 8 = 16$.\n4.  **Sally Two**: The problem states she is three years older than Granny Red.\n    *   Age of Sally Two = $16 + 3 = 19$.\n5.  **The fourth bird**: The problem mentions \"four birds at the Caboose\" and names three of them (Sally Two, Granny Red, Sally Four). The fourth bird is not explicitly named with an age in the text provided, but typically in such riddles, if a bird isn't mentioned with an age, it might be implied to be 0 or the question implies the sum of the named birds. However, re-reading carefully: \"There are four birds... Sally Two... Granny Red... Sally Four...\". Wait, the list of names is:\n    *   Sally Two\n    *   Granny Red\n    *   Sally Four\n    *   Sally Thirtytwo (who is the same age as Sally Four)\n\n    Let's re-evaluate the set of four birds based on the names given:\n    1.  Sally Two (Age: 19)\n    2.  Granny Red (Age: 16)\n    3.  Sally Four (Age: 8)\n    4.  Sally Thirtytwo (Age: 8)\n\n   ",
+        "correct": false,
+        "truncated": true
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "The marching band is ordering new uniforms. Each uniform comes with a hat that costs $25, a jacket that costs three times as much as the hat, and pants that cost the average of the costs of the hat and jacket. How much does each uniform cost total?",
+        "reference": "First find the cost of the jacket: $25 * 3 = $<<25*3=75>>75\nThen add the cost of the jacket and hat: $25 + $75 = $<<25+75=100>>100\nThen divide that amount by 2 to find the average cost, which is the cost of the pants: $100 / 2 = $<<100/2=50>>50\nThen add the cost of each item of clothing to find the total cost of the uniform: $25 + $75 + $50 = $<<25+75+50=150>>150\n#### 150",
+        "answer": "Let's break down the costs step by step:\n\n1.  **Cost of the hat**: Given as $\\$25$.\n2.  **Cost of the jacket**: It costs three times as much as the hat.\n    $$ \\text{Jacket Cost} = 3 \\times 25 = \\$75 $$\n3.  **Cost of the pants**: It costs the average of the costs of the hat and the jacket.\n    $$ \\text{Pants Cost} = \\frac{\\text{Hat Cost} + \\text{Jacket Cost}}{2} $$\n    $$ \\text{Pants Cost} = \\frac{25 + 75}{2} = \\frac{100}{2} = \\$50 $$\n4.  **Total cost of the uniform**: Sum of the hat, jacket, and pants.\n    $$ \\text{Total Cost} = \\text{Hat Cost} + \\text{Jacket Cost} + \\text{Pants Cost} $$\n    $$ \\text{Total Cost} = 25 + 75 + 50 = 150 $$\n\nThe total cost is 150.\n\n\\boxed{150}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jake is walking through the Museum of Entomology. He sees 80 spiders with 8 legs each, 90 insects with 6 legs each, and 3 rare mutant invertebrates with 10 legs each. How many legs does Jake see total?",
+        "reference": "First find the total number of spider legs: 80 spiders * 8 legs/spider = <<80*8=640>>640 legs\nThen find the total number of insect legs: 90 spiders * 6 legs/spider = <<90*6=540>>540 legs\nThen find the total number of mutant invertebrate legs: 3 mutants * 10 legs/mutant = <<3*10=30>>30 legs\nThen add the number of each kind of leg to find the total he saw: 640 legs + 540 legs + 30 legs = <<640+540+30=1210>>1210 legs\n#### 1210",
+        "answer": "To find the total number of legs Jake sees, we calculate the legs for each group of creatures separately and then sum them up.\n\n1.  **Spiders**:\n    *   Number of spiders: 80\n    *   Legs per spider: 8\n    *   Total spider legs: $80 \\times 8 = 640$\n\n2.  **Insects**:\n    *   Number of insects: 90\n    *   Legs per insect: 6\n    *   Total insect legs: $90 \\times 6 = 540$\n\n3.  **Mutant Invertebrates**:\n    *   Number of mutants: 3\n    *   Legs per mutant: 10\n    *   Total mutant legs: $3 \\times 10 = 30$\n\n**Total Legs**:\n$$640 + 540 + 30 = 1210$$\n\n\\boxed{1210}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "There are four birds at the Caboose. Sally Two is three years older than Granny Red. Granny Red is two times as old as Sally Four. If Sally Four is the same age as Sally Thirtytwo, and Sally Thirtytwo is 8 years old, what's the total age of the four birds?",
+        "reference": "If Sally Thirtytwo is 8 years old, same as Sally four, their total age 8+8 = <<8+8=16>>16 years.\nGranny red is two times as old as Sally four, meaning Granny red is 2*8 = <<2*8=16>>16 years old.\nSally Thirtytwo, Sally four, and Sally red are 16+16 = <<32=32>>32 years old.\nSally two is three years older than Granny red, meaning Sally two is 16+3= <<16+3=19>>19 years old.\nThe four birds have a total age of 32+19 = <<32+19=51>>51 years old.\n#### 51",
+        "answer": "Let's break down the information given to find the ages of the four birds:\n\n1.  **Sally Thirtytwo**: The problem states, \"Sally Thirtytwo is 8 years old.\"\n    *   Age of Sally Thirtytwo = 8.\n\n2.  **Sally Four**: The problem states, \"Sally Four is the same age as Sally Thirtytwo.\"\n    *   Age of Sally Four = 8.\n\n3.  **Granny Red**: The problem states, \"Granny Red is two times as old as Sally Four.\"\n    *   Age of Granny Red = $2 \\times 8 = 16$.\n\n4.  **Sally Two**: The problem states, \"Sally Two is three years older than Granny Red.\"\n    *   Age of Sally Two = $16 + 3 = 19$.\n\n5.  **The Fourth Bird**: The problem mentions \"four birds at the Caboose\" and names three of them (Sally Two, Granny Red, Sally Four). The fourth bird is named **Sally Thirtytwo** (based on the list of names used in the riddle structure, specifically the one defined as 8 years old).\n    *   Age of the fourth bird (Sally Thirtytwo) = 8.\n\nNow, let's calculate the total age of the four birds:\n*   Sally Two: 19\n*   Granny Red: 16\n*   Sally Four: 8\n*   Sally Thirtytwo: 8\n\nTotal Age = $19 + 16 + 8 + 8$\nTotal Age = $35 + 16$\nTotal Age = $51$\n\n\\boxed{51}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 279.43
+}

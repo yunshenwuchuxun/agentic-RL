@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-062704-1cfbb0",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-062704-1cfbb0",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 480,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae0f6f5554299422ee99583",
+    "5adc1ae5554299438c868d5c",
+    "5ae6860e5542991bbc976112",
+    "5ae1316555429901ffe4adda",
+    "5adfeb0555429942ec259b88",
+    "5ab5499e5542992aa134a295"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Which record label released Van Morrison's \"I've Been Working\" on the album \"His Band and the Street Choir\"?",
+        "reference": "Warner Bros",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Van Morrison \"I've Been Working\" \"His Band and the Street Choir\" record label</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "His Band and the Street Choir: His Band and the Street Choir (also referred to as \"Street Choir\") is the fourth studio album by Northern Irish singer-songwriter Van Morrison.  It was released on 15 November 1970 by Warner Bros.  Records.  Originally titled \"Virgo's Fool\", \"Street Choir\" was renamed by Warner Bros. without Morrison's consent.  Recording began in early 1970 with a demo session in a small church in Woodstock, New York.  Morrison booked the A&R Studios on 46th Street in New York City in the second quarter of 1970 to produce two sessions of songs that were released on \"His Band and the Street Choir\".\n\nI've Been Working: \"I've Been Working\" is a song written by Northern Irish singer-songwriter Van Morrison appearing on the album \"His Band and the Street Choir\", released in 1970.  The song was first an outtake from Morrison's well received album \"Astral Weeks\" of 1968.  Other versions of \"I've Been Working\" were recorded for Morrison's next album \"Moondance\", of which, three were released on the 2013 deluxe edition.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Warner Bros. Records</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which record label released Van Morrison's \"I've Been Working\" on the album \"His Band and the Street Choir\"?",
+        "reference": "Warner Bros",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Van Morrison \"I've Been Working\" album \"His Band and the Street Choir\" record label</search>",
+            "tokens": 25,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "His Band and the Street Choir: His Band and the Street Choir (also referred to as \"Street Choir\") is the fourth studio album by Northern Irish singer-songwriter Van Morrison.  It was released on 15 November 1970 by Warner Bros.  Records.  Originally titled \"Virgo's Fool\", \"Street Choir\" was renamed by Warner Bros. without Morrison's consent.  Recording began in early 1970 with a demo session in a small church in Woodstock, New York.  Morrison booked the A&R Studios on 46th Street in New York City in the second quarter of 1970 to produce two sessions of songs that were released on \"His Band and the Street Choir\".\n\nI've Been Working: \"I've Been Working\" is a song written by Northern Irish singer-songwriter Van Morrison appearing on the album \"His Band and the Street Choir\", released in 1970.  The song was first an outtake from Morrison's well received album \"Astral Weeks\" of 1968.  Other versions of \"I've Been Working\" were recorded for Morrison's next album \"Moondance\", of which, three were released on the 2013 deluxe edition.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Warner Bros. Records</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which record label released Van Morrison's \"I've Been Working\" on the album \"His Band and the Street Choir\"?",
+        "reference": "Warner Bros",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Van Morrison's album *His Band and the Street Choir* was released in 1971. At that time, Van Morrison was signed to **Island Records**, which was founded by Chris Blackwell and released the album.\n\n<answer>Island Records</answer>",
+            "tokens": 58,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 131.86
+}

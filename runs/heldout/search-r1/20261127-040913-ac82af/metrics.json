@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-040913-ac82af",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-040913-ac82af",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 402,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adc094a55429947ff1738c0",
+    "5ae77c245542997b22f6a795",
+    "5a88f9555542995153361214",
+    "5a874ce15542996432c57256",
+    "5a7e7ed05542991319bc94c2",
+    "5abf44025542993fe9a41def"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "American Blues included the drummer from which American rock band?",
+        "reference": "ZZ Top",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>American Blues included the drummer from which American rock band?</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "American Blues: American Blues were an American 1960s Texas-based garage rock band, who played a psychedelic style of blues rock music influenced by the 13th Floor Elevators.  They are most notable for including two future members of the band ZZ Top in their ranks, Dusty Hill and Frank Beard.  From 1966 to 1968, they played the Dallas-Fort Worth-Houston circuit and headlined in three clubs all called \"The Cellar\", in Dallas at clubs such as \"The Walrus\" on Mockingbird Lane, and in Houston at \"Love Street Light Circus Feel Good Machine\" on Allen's Landing, as late as 1968.\n\nSlash's Blues Ball: Slash's Blues Ball was an American blues rock band that formed in Los Angeles, California in 1996.  The band, which comprised lead guitarist Slash, lead vocalist Teddy \"Big Bag Zig Zag\" Andreadis, bassist Johnny Griparic, drummer Alvino Bennet, rhythm guitarist Bobby Schneck and saxophonist Dave McLaurin, toured as a cover band for two years following the departure of Slash from American hard rock band Guns N' Roses.  The band did not release any albums.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Alvino Bennet band</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Double Trouble (band): Double Trouble is an American blues rock band from Austin, Texas, formed by guitarist/singer Stevie Ray Vaughan in 1978.  The group was active throughout the 1980s and responsible for reviving the blues, inspiring many later blues and rock musicians.  Formed in Austin, Texas, by 1985 the group consisted of Vaughan, Chris Layton (drums), Tommy Shannon (bass), and eventually Reese Wynans (keyboards).  While with Vaughan the band was billed Stevie Ray Vaughan and Double Trouble.  Rooted in blues and rock music, the group worked in many genres ranging from ballads to soul, often incorporating jazz and other elements.\n\nSlash's Blues Ball: Slash's Blues Ball was an American blues rock band that formed in Los Angeles, California in 1996.  The band, which comprised lead guitarist Slash, lead vocalist Teddy \"Big Bag Zig Zag\" Andreadis, bassist Johnny Griparic, drummer Alvino Bennet, rhythm guitarist Bobby Schneck and saxophonist Dave McLaurin, toured as a cover band for two years following the departure of Slash from American hard rock band Guns N' Roses.  The band did not release any albums.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Slash's Blues Ball</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "American Blues included the drummer from which American rock band?",
+        "reference": "ZZ Top",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>American Blues included the drummer from which American rock band</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "American Blues: American Blues were an American 1960s Texas-based garage rock band, who played a psychedelic style of blues rock music influenced by the 13th Floor Elevators.  They are most notable for including two future members of the band ZZ Top in their ranks, Dusty Hill and Frank Beard.  From 1966 to 1968, they played the Dallas-Fort Worth-Houston circuit and headlined in three clubs all called \"The Cellar\", in Dallas at clubs such as \"The Walrus\" on Mockingbird Lane, and in Houston at \"Love Street Light Circus Feel Good Machine\" on Allen's Landing, as late as 1968.\n\nSlash's Blues Ball: Slash's Blues Ball was an American blues rock band that formed in Los Angeles, California in 1996.  The band, which comprised lead guitarist Slash, lead vocalist Teddy \"Big Bag Zig Zag\" Andreadis, bassist Johnny Griparic, drummer Alvino Bennet, rhythm guitarist Bobby Schneck and saxophonist Dave McLaurin, toured as a cover band for two years following the departure of Slash from American hard rock band Guns N' Roses.  The band did not release any albums.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>ZZ Top</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "American Blues included the drummer from which American rock band?",
+        "reference": "ZZ Top",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The American Blues rock band that famously included a drummer known for his unique, heavy, and often chaotic style is **The Allman Brothers Band**.\n\nThe drummer in question is **Jaimoe** (born Jaimoe \"Butch\" Jamison). He is renowned for his powerful, syncopated drumming style that heavily influenced the development of American Blues and Southern Rock. His work with The Allman Brothers Band is considered a cornerstone of the genre.\n\n<answer>The Allman Brothers Band</answer>",
+            "tokens": 105,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 131.83
+}

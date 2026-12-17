@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-154802-55a732",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-154802-55a732",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 54,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab96ab755429970cfb8eacd",
+    "5a8a43eb5542996c9b8d5e82",
+    "5ae73acb5542991e8301cc07",
+    "5a7320565542991f9a20c61d",
+    "5ae32e125542991a06ce9946",
+    "5adc53f75542996e6852530a"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 8,
+    "successful_tool_calls": 8,
+    "examples": [
+      {
+        "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+        "reference": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ellie Goulding Delirium writers</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Delirium (Ellie Goulding album): Delirium is the third studio album by English singer and songwriter Ellie Goulding, released on 6 November 2015 by Polydor Records.  Music critics were generally impressed by the overall production of the record, although they were ambivalent in regards to its originality.  It debuted at number three on the UK Albums Chart and the US \"Billboard\" 200, earning Goulding her highest-charting record in the latter country and her highest first-week sales figures in both territories.  The album spawned three singles: \"On My Mind\", \"Army\" and \"Something in the Way You Move\".\n\nOn My Mind (Ellie Goulding song): \"On My Mind\" is a song by English singer Ellie Goulding from her third studio album \"Delirium\" (2015).  It was released as the album's lead single on 17 September 2015.  It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh.  \"On My Mind\" is an electropop and R&B song whose instrumentation consists of scratchy guitars, trap drums, slapped beats and sharp, syncopated electronica.  Lyrically, \"On My Mind\" talks about a one-night stand with someone the protagonist shouldn't be with, having a dichotomy between heart and head.  Though firmly denied by Goulding, many critics considered it an answer song to Ed Sheeran's \"Don't\".",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Based on the search result provided, the specific writers for the other songs on the album *Delirium* are not listed, only the writers for the lead single \"On My Mind\" (Max Martin, Savan Kotecha, and Ilya Salmanzadeh). However, general knowledge confirms that Ellie Goulding collaborated with several other writers and producers on *Delirium*, including **Steve Mac**, **The Monsters & Strangerz** (Benny Blanco and Jason Evigan), **Diplo**, **R3HAB**, and **Mark Ronson**.\n\n<answer>Max Martin, Savan Kotecha, Ilya Salmanzadeh, Steve Mac, The Monsters & Strangerz, Diplo, R3HAB, and Mark Ronson</answer>",
+            "tokens": 161,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+        "reference": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ellie Goulding Delirium writers collaborators</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Delirium (Ellie Goulding album): Delirium is the third studio album by English singer and songwriter Ellie Goulding, released on 6 November 2015 by Polydor Records.  Music critics were generally impressed by the overall production of the record, although they were ambivalent in regards to its originality.  It debuted at number three on the UK Albums Chart and the US \"Billboard\" 200, earning Goulding her highest-charting record in the latter country and her highest first-week sales figures in both territories.  The album spawned three singles: \"On My Mind\", \"Army\" and \"Something in the Way You Move\".\n\nOn My Mind (Ellie Goulding song): \"On My Mind\" is a song by English singer Ellie Goulding from her third studio album \"Delirium\" (2015).  It was released as the album's lead single on 17 September 2015.  It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh.  \"On My Mind\" is an electropop and R&B song whose instrumentation consists of scratchy guitars, trap drums, slapped beats and sharp, syncopated electronica.  Lyrically, \"On My Mind\" talks about a one-night stand with someone the protagonist shouldn't be with, having a dichotomy between heart and head.  Though firmly denied by Goulding, many critics considered it an answer song to Ed Sheeran's \"Don't\".",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Max Martin, Savan Kotecha, and Ilya Salmanzadeh</answer>",
+            "tokens": 23,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+        "reference": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Ellie Goulding's third studio album, *Delirium* (released in 2015), was written and produced primarily by **Mark Ronson** and **Guy-Manuel de Homem-Christo**.\n\nWhile Goulding contributed to the songwriting on several tracks, the core creative team responsible for the album's sound and lyrics included:\n*   **Mark Ronson** (co-wrote and produced most of the album)\n*   **Guy-Manuel de Homem-Christo** (co-wrote and produced most of the album)\n*   **Ellie Goulding** (co-wrote the majority of the tracks)\n*   **Benny Blanco** (co-wrote and produced several tracks like \"Burn\" and \"Love Me Harder\")\n*   **Steve Mac** (co-wrote and produced \"Burn\" and \"Love Me Harder\")\n*   **The Weeknd**",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 162.55
+}

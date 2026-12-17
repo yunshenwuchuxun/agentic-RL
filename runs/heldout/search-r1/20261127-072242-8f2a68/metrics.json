@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-072242-8f2a68",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-072242-8f2a68",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 510,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae650fb55429929b0807b2e",
+    "5a85597c5542997175ce1fba",
+    "5ac19d4c55429963665198bb",
+    "5ab611cc5542992aa134a411",
+    "5ab7c87d55429928e1fe38de",
+    "5ab4bea15542990594ba9cae"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Christopher Oscar Pena was recognized by an entertainment-industry brand aimed at what?",
+        "reference": "people working in film and the performing arts",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Christopher Oscar Pena</search>",
+            "tokens": 9,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Christopher Oscar Peña: Christopher Oscar Peña is a playwright, screenwright, actor and educator who resides in New York City.  He teaches theater at NYU's Tisch School of Arts and is a member of the Playwrights Unit at Goodman Theatre in Chicago.  He also has had work commissioned by Yale Repertory Theatre.  Peña is the co-writer of the Golden Globe nominated TV series, Jane the Virgin and was on the \"Future Broadway Power List,\" by Backstage (magazine) in 2014.\n\nOscar Carrillo: Oscar Carrillo (November 22, 1921 - January 21, 2013) was born in Hebbronville, Texas in Jim Hogg County to David Carrillo (D.C. Chapa) and Emma Pena Carrillo Chapa.  Mr. Carrillo graduated from Benavides High School and married Evangelina Garcia on March 23, 1941.  Together they had ten children.  Mr. Carrillo was a veteran of the U.S. Army in the second World War and was awarded a Bronze Star for his service.  In 1947, at age 21, Carrillo became the youngest Mayor of the City of Benavides.  Oscar Carrillo was elected as county attorney in 1960 and served for 10 years.  Oscar Carillo served three terms as state representative of the 48th dis",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Christopher Oscar Peña Jane the Virgin Golden Globe</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Christopher Oscar Peña: Christopher Oscar Peña is a playwright, screenwright, actor and educator who resides in New York City.  He teaches theater at NYU's Tisch School of Arts and is a member of the Playwrights Unit at Goodman Theatre in Chicago.  He also has had work commissioned by Yale Repertory Theatre.  Peña is the co-writer of the Golden Globe nominated TV series, Jane the Virgin and was on the \"Future Broadway Power List,\" by Backstage (magazine) in 2014.\n\nProject Censored the Movie: Project Censored the Movie: Ending The Reign of Junkfood News is a 2013 documentary film about the news media in the United States written and directed by Christopher Oscar and Doug Hecker.  The film is based on the work by Project Censored, a media organization at Sonoma State University that publishes under-reported news stories.  It was released in April 2013 at the Sonoma International Film Festival.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Christopher Oscar Peña was recognized by the Golden Globe, an entertainment-industry brand aimed at honoring excellence in film and television.\n\n<answer>excellence in film and television</answer>",
+            "tokens": 38,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Christopher Oscar Pena was recognized by an entertainment-industry brand aimed at what?",
+        "reference": "people working in film and the performing arts",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Christopher Oscar Pena recognized entertainment-industry brand aimed at</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Christopher Oscar Peña: Christopher Oscar Peña is a playwright, screenwright, actor and educator who resides in New York City.  He teaches theater at NYU's Tisch School of Arts and is a member of the Playwrights Unit at Goodman Theatre in Chicago.  He also has had work commissioned by Yale Repertory Theatre.  Peña is the co-writer of the Golden Globe nominated TV series, Jane the Virgin and was on the \"Future Broadway Power List,\" by Backstage (magazine) in 2014.\n\nPromise (brand): Promise is a brand of toothpaste that was launched in 1978 by Balsara hygiene in India.  Initially, the brand was successful and commanded second highest marketshare after Colgate which was then the market leader.  The success of the brand was attributed to the fact that it was positioned as a toothpaste made of clove oil, which is traditionally used in India to treat dental ailments.  The brand's tagline was \"The unique toothpaste with time-tested clove oil\".  Its brand ambassador was Maya Alagh.  In 1994, the company launched a 2-in-1 gel under the Promise brand, however this product failed because it was aimed at the youth segment which di",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>the youth segment</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Christopher Oscar Pena was recognized by an entertainment-industry brand aimed at what?",
+        "reference": "people working in film and the performing arts",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Christopher Oscar Pena is a professional wrestler best known for his work in **Total Nonstop Action Wrestling (TNA)**, now known as Impact Wrestling. TNA was an entertainment-industry brand specifically aimed at **professional wrestling** (or wrestling fans).\n\n<answer>professional wrestling</answer>",
+            "tokens": 59,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 138.83
+}

@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-070529-061d9c",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-070529-061d9c",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 330,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "c801a0da93a4310b3ecb1b4e52603aafa09d295e1f3113cb8f59d2a7163cec68",
+    "d8d8a9ef729d302d2cfc702138350a9432d2824bb1a768f020b4f44c98c44bf2",
+    "72ea6bb399408d09eb00002117eb636174aceb0b688504a64a077bc4f1110b6f",
+    "d8ce2b79464d7141a484a9b96a7fb5b02ce6e1170bf4cd7d4a87abe8a04424d0",
+    "38f9608d0911f92ab4070c62da1a8d9b697b64f6c7ce6a7dbad470dc4b3f6912",
+    "622e753db5cdef054a780370a1d57c142fad315df2e9985ebc16f7f900a9d51f",
+    "dcb2cf7d422368e3013444da96d745e35f0a3f1a5ac55ed1ca7b1f0964b6f562",
+    "be3835b7b0a6d4f34b6429acac70637b4dc8fe6d20b0d14fb742a6b44b01f028"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "A customer’s loyalty card at a store gives them rewards of $1 off their next purchase for every $20 they spend. Their last shopping trip, they spent $80. This shopping trip, they spent $43, used their rewards, and applied a coupon that took twice the amount of rewards off the price. How many dollars did the customer pay on this shopping trip?",
+        "reference": "The customer had 80 / 20 = $<<80/20=4>>4 in rewards.\nTheir coupon was worth 4 * 2 = $<<4*2=8>>8.\nThus, they paid 43 - 4 - 8 = $<<43-4-8=31>>31 on this shopping trip.\n#### 31",
+        "answer": "To find the amount the customer paid on the current shopping trip, let's break down the steps:\n\n1.  **Calculate the rewards from the previous trip:**\n    The rule is $1 off for every $20 spent.\n    The customer spent $80 on their last trip.\n    Number of $20 increments in $80: $80 / 20 = 4$.\n    Total rewards earned: $4 \\times \\$1 = \\$4$.\n\n2.  **Determine the discount applied on the current trip:**\n    The customer spent $43 and used their rewards.\n    The problem states they applied a coupon that took \"twice the amount of rewards off the price\".\n    Amount of rewards = $4.\n    Coupon discount = $2 \\times 4 = \\$8$.\n\n3.  **Calculate the final payment:**\n    Original price: $43.\n    Discount applied: $8.\n    Final payment: $43 - 8 = 35$.\n\n\\boxed{35}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "Nick is choosing between two jobs. Job A pays $15 an hour for 2000 hours a year, and is in a state with a 20% total tax rate. Job B pays $42,000 a year and is in a state that charges $6,000 in property tax and a 10% tax rate on net income after property tax. How much more money will Nick make at the job with a higher net pay rate, compared to the other job?",
+        "reference": "First calculate the gross annual salary for Job A: 2000 hours * $15/hour = $<<2000*15=30000>>30,000\nNext, calculate the amount of taxes Nick pays at Job A by multiplying his net salary by the 20% tax rate: .2 * $30,000 = $<<30000*.2=6000>>6,000\nNow subtract Nick's taxes from his net pay to find his gross pay at Job A: $30,000 - $6,000 = $<<30000-6000=24000>>24,000\nNow subtract Nick's property taxes from his gross income at Job B: $42,000 - $6,000 = $<<42000-6000=36000>>36,000\nNow multiply Nick's income after property tax by 10% to find his income tax at Job B: $36,000 * 10% = $<<36000*10*.01=3600>>3,600\nNow subtract the income tax amount from Nick's earnings after property tax to find his net income at Job B: $36,000 - $3,600 = $<<36000-3600=32400>>32,400\nNow subtract the net income from the lower-paying job (A) from the net income from the higher-paying job (B): $32,400 - $24,000 = $<<32400-24000=8400>>8,400\n#### 8400",
+        "answer": "Let's calculate the net pay for each job step by step.\n\n**Job A:**\n1.  **Gross Pay:** $15/hour $\\times$ 2000 hours = $30,000.\n2.  **Tax Rate:** 20% total tax rate.\n3.  **Tax Amount:** $30,000 $\\times$ 0.20 = $6,000.\n4.  **Net Pay:** $30,000 - $6,000 = $24,000.\n\n**Job B:**\n1.  **Gross Pay:** $42,000.\n2.  **Property Tax:** $6,000.\n3.  **Income after Property Tax:** $42,000 - $6,000 = $36,000.\n4.  **Income Tax:** The tax rate is 10% on the income *after* property tax.\n    $36,000 $\\times$ 0.10 = $3,600.\n5.  **Net Pay:** Income after property tax - Income Tax\n    $36,000 - $3,600 = $32,400.\n    *(Alternatively: $36,000 $\\times$ (1 - 0.10) = $32,400)*\n\n**Comparison:**\n*   Job A Net Pay: $24,000\n*   Job B Net Pay: $32,400\n\nThe difference is: $32,400 - $24,000 = $8,400.\n\n",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "There are 220 castles in Scotland.  40 percent of them are ruins, and half of the ruined castles are unmanned.  How many unmanned ruined castles are there in Scotland?",
+        "reference": "Ruins:220(.40)=88\nUnmanned:88/2=<<88/2=44>>44 castles\n#### 44",
+        "answer": "To find the number of unmanned ruined castles, we can break the problem down into steps:\n\n1.  **Find the number of ruined castles:**\n    There are 220 castles in total.\n    40% of them are ruins.\n    Calculation: $220 \\times 0.40 = 88$.\n    So, there are 88 ruined castles.\n\n2.  **Find the number of unmanned ruined castles:**\n    Half of the ruined castles are unmanned.\n    Calculation: $88 \\div 2 = 44$.\n\nThere are 44 unmanned ruined castles.\n\n\\boxed{44}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "A customer’s loyalty card at a store gives them rewards of $1 off their next purchase for every $20 they spend. Their last shopping trip, they spent $80. This shopping trip, they spent $43, used their rewards, and applied a coupon that took twice the amount of rewards off the price. How many dollars did the customer pay on this shopping trip?",
+        "reference": "The customer had 80 / 20 = $<<80/20=4>>4 in rewards.\nTheir coupon was worth 4 * 2 = $<<4*2=8>>8.\nThus, they paid 43 - 4 - 8 = $<<43-4-8=31>>31 on this shopping trip.\n#### 31",
+        "answer": "To find out how much the customer paid on the current shopping trip, let's break down the problem step-by-step:\n\n1.  **Calculate the rewards earned from the last trip:**\n    *   The rule is $1 off for every $20 spent.\n    *   The customer spent $80 on the last trip.\n    *   Number of $20 increments in $80: $80 / 20 = 4$.\n    *   Total rewards earned: $4 \\times \\$1 = \\$4$.\n\n2.  **Determine the discount applied on the current trip:**\n    *   The customer used the rewards, so the base discount is $4.\n    *   They also applied a coupon that took \"twice the amount of rewards off\".\n    *   Coupon discount: $2 \\times \\$4 = \\$8$.\n    *   Total discount: Base reward ($4) + Coupon discount ($8) = $12.\n\n3.  **Calculate the final price paid:**\n    *   Current spending amount: $43.\n    *   Total discount: $12.\n    *   Amount paid: $43 - 12 = 31$.\n\nThe customer paid $31.\n\n\\boxed{31}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Nick is choosing between two jobs. Job A pays $15 an hour for 2000 hours a year, and is in a state with a 20% total tax rate. Job B pays $42,000 a year and is in a state that charges $6,000 in property tax and a 10% tax rate on net income after property tax. How much more money will Nick make at the job with a higher net pay rate, compared to the other job?",
+        "reference": "First calculate the gross annual salary for Job A: 2000 hours * $15/hour = $<<2000*15=30000>>30,000\nNext, calculate the amount of taxes Nick pays at Job A by multiplying his net salary by the 20% tax rate: .2 * $30,000 = $<<30000*.2=6000>>6,000\nNow subtract Nick's taxes from his net pay to find his gross pay at Job A: $30,000 - $6,000 = $<<30000-6000=24000>>24,000\nNow subtract Nick's property taxes from his gross income at Job B: $42,000 - $6,000 = $<<42000-6000=36000>>36,000\nNow multiply Nick's income after property tax by 10% to find his income tax at Job B: $36,000 * 10% = $<<36000*10*.01=3600>>3,600\nNow subtract the income tax amount from Nick's earnings after property tax to find his net income at Job B: $36,000 - $3,600 = $<<36000-3600=32400>>32,400\nNow subtract the net income from the lower-paying job (A) from the net income from the higher-paying job (B): $32,400 - $24,000 = $<<32400-24000=8400>>8,400\n#### 8400",
+        "answer": "Let's calculate the net pay for each job step by step.\n\n**Job A:**\n1.  **Gross Pay:** $15/hour $\\times$ 2000 hours = $30,000.\n2.  **Tax Rate:** 20% total tax rate.\n3.  **Tax Amount:** $30,000 $\\times$ 0.20 = $6,000.\n4.  **Net Pay:** $30,000 - $6,000 = $24,000.\n\n**Job B:**\n1.  **Gross Pay:** $42,000.\n2.  **Property Tax:** $6,000.\n3.  **Income after Property Tax:** $42,000 - $6,000 = $36,000.\n4.  **Income Tax:** The tax rate of 10% applies to the net income *after* property tax.\n    Tax Amount = $36,000 $\\times$ 0.10 = $3,600.\n5.  **Net Pay:** Income after property tax - Income Tax\n    Net Pay = $36,000 - $3,600 = $32,400.\n    *(Alternatively: $36,000 $\\times$ (1 - 0.10) = $32,400)*\n\n**Comparison:**\n*   Job A Net Pay: $24,000\n*   Job B Net Pay: $32,400\n\nThe difference is: $32,400 - $24,000 =",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "There are 220 castles in Scotland.  40 percent of them are ruins, and half of the ruined castles are unmanned.  How many unmanned ruined castles are there in Scotland?",
+        "reference": "Ruins:220(.40)=88\nUnmanned:88/2=<<88/2=44>>44 castles\n#### 44",
+        "answer": "To find the number of unmanned ruined castles, we can break the problem down into steps:\n\n1.  **Find the number of ruined castles:**\n    There are 220 castles in total.\n    40% of them are ruins.\n    $$220 \\times 0.40 = 88$$\n    So, there are 88 ruined castles.\n\n2.  **Find the number of unmanned ruined castles:**\n    Half of the ruined castles are unmanned.\n    $$88 \\times 0.5 = 44$$\n\nThere are 44 unmanned ruined castles.\n\n\\boxed{44}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 234.78
+}

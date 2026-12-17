@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-070250-435f17",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-070250-435f17",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 498,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ac537975542996feb3fea3c",
+    "5a8f45ca5542997ba9cb320e",
+    "5a8ac4085542992d82986f74",
+    "5a7b374c5542995eb53be8cc",
+    "5ab92e02554299753720f775",
+    "5ab58f9a554299488d4d99da"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Walt Zeboski photographed which 40th President during his campaign in 1980?",
+        "reference": "Ronald Wilson Reagan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Walt Zeboski photographed 40th President campaign 1980</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Walt Zeboski: Walt Zeboski (died 12 November 2012), was an American photographer and photojournalist for the Associated Press for more than thirty years.  Zeboski extensively photographed Ronald Reagan during his 1980 presidential campaign, snapping some of the most iconic pictures of Reagan's campaign.  Zeboski, who often focused on California politics, covered the political terms of four consecutive Governors of California from the 1960s to the 1980s - Pat Brown, Ronald Reagan, Jerry Brown and George Deukmejian.\n\nJohn F. Kennedy presidential campaign, 1960: The 1960 presidential campaign of John F. Kennedy, a United States Senator from Massachusetts, began on January 2, 1960, when Kennedy formally announced his candidacy for 35th President of the United States, replacing incumbent President of the United States Dwight D. Eisenhower.  Kennedy was nominated by the Democratic Party at the Democratic National Convention of 1960, taking place between July 11 and July 15, 1960.  On July 15, 1960, Kennedy named Senator Lyndon B. Johnson of Texas as his official running mate.  Kennedy and Johnson won the election on November 8, 1960, defeating incumbent Vice President and Republican nominee Richard Nixo",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Walt Zeboski photographed Ronald Reagan during his 1980 presidential campaign. Reagan became the 40th President of the United States.</answer>",
+            "tokens": 38,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Walt Zeboski photographed which 40th President during his campaign in 1980?",
+        "reference": "Ronald Wilson Reagan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Walt Zeboski photographed 40th President campaign 1980</search>",
+            "tokens": 24,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Walt Zeboski: Walt Zeboski (died 12 November 2012), was an American photographer and photojournalist for the Associated Press for more than thirty years.  Zeboski extensively photographed Ronald Reagan during his 1980 presidential campaign, snapping some of the most iconic pictures of Reagan's campaign.  Zeboski, who often focused on California politics, covered the political terms of four consecutive Governors of California from the 1960s to the 1980s - Pat Brown, Ronald Reagan, Jerry Brown and George Deukmejian.\n\nJohn F. Kennedy presidential campaign, 1960: The 1960 presidential campaign of John F. Kennedy, a United States Senator from Massachusetts, began on January 2, 1960, when Kennedy formally announced his candidacy for 35th President of the United States, replacing incumbent President of the United States Dwight D. Eisenhower.  Kennedy was nominated by the Democratic Party at the Democratic National Convention of 1960, taking place between July 11 and July 15, 1960.  On July 15, 1960, Kennedy named Senator Lyndon B. Johnson of Texas as his official running mate.  Kennedy and Johnson won the election on November 8, 1960, defeating incumbent Vice President and Republican nominee Richard Nixo",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Ronald Reagan</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Walt Zeboski photographed which 40th President during his campaign in 1980?",
+        "reference": "Ronald Wilson Reagan",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Walt Zeboski is a well-known photographer who has documented various political figures. In 1980, during the presidential campaign, he photographed **Ronald Reagan**. Reagan went on to win the election and became the 40th President of the United States.\n\n<answer>Ronald Reagan</answer>",
+            "tokens": 67,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 135.83
+}

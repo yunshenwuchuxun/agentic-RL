@@ -1,0 +1,686 @@
+{
+  "optimizer_steps": 4,
+  "history": [
+    {
+      "optimizer_step": true,
+      "grad_norm": 1.4420595169067383,
+      "critic_grad_norm": 0.0,
+      "endpoint_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "branch_returns": [
+        0.27999999999999997,
+        0.27999999999999997,
+        0.1,
+        0.25999999999999995
+      ],
+      "train_actions": 32,
+      "wins": 0
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 1.2288516759872437,
+      "critic_grad_norm": 0.0,
+      "endpoint_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "branch_returns": [
+        0.25999999999999995,
+        0.27999999999999997,
+        0.3999999999999999,
+        0.25999999999999995
+      ],
+      "train_actions": 32,
+      "wins": 0
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 0.9245259165763855,
+      "critic_grad_norm": 0.0,
+      "endpoint_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "branch_returns": [
+        0.27999999999999997,
+        0.27999999999999997,
+        0.27999999999999997,
+        0.4
+      ],
+      "train_actions": 32,
+      "wins": 0
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 5.066776275634766,
+      "critic_grad_norm": 0.0,
+      "endpoint_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "branch_returns": [
+        0.27999999999999997,
+        0.5,
+        1.22,
+        0.58
+      ],
+      "train_actions": 29,
+      "wins": 1
+    }
+  ],
+  "adapter": "adapter",
+  "data_sources": [
+    "https://github.com/alfworld/alfworld/releases/download/0.4.2/json_2.1.3_tw-pddl.zip"
+  ],
+  "eval_before": {
+    "wins": 0,
+    "total": 2,
+    "mean_reward": 0.26999999999999996,
+    "examples": [
+      {
+        "trace": [
+          {
+            "action": "go to sidetable 2",
+            "observation": "You arrive at sidetable 2. On the sidetable 2, you see nothing.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          }
+        ],
+        "goal": "Your task is to: put some book on sidetable.",
+        "won": false,
+        "terminal": false,
+        "reward": 0.04,
+        "game": "valid_seen/pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514/game.tw-pddl"
+      },
+      {
+        "trace": [
+          {
+            "action": "go to sofa 1",
+            "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take pillow 1 from sofa 1",
+            "observation": "You pick up the pillow 1 from the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "go to armchair 1",
+            "observation": "You arrive at armchair 1. On the armchair 1, you see nothing.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "move pillow 1 to armchair 1",
+            "observation": "You move the pillow 1 to the armchair 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "go to sofa 1",
+            "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, and a keychain 2.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take keychain 2 from sofa 1",
+            "observation": "You pick up the keychain 2 from the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "move keychain 2 to sofa 1",
+            "observation": "You move the keychain 2 to the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take keychain 2 from sofa 1",
+            "observation": "You pick up the keychain 2 from the sofa 1.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          }
+        ],
+        "goal": "Your task is to: put a book in sofa.",
+        "won": false,
+        "terminal": false,
+        "reward": 0.49999999999999994,
+        "game": "valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl"
+      }
+    ]
+  },
+  "eval_after": {
+    "wins": 0,
+    "total": 2,
+    "mean_reward": 0.27,
+    "examples": [
+      {
+        "trace": [
+          {
+            "action": "go to sidetable 2",
+            "observation": "You arrive at sidetable 2. On the sidetable 2, you see nothing.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine sidetable 2",
+            "observation": "On the sidetable 2, you see nothing.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          }
+        ],
+        "goal": "Your task is to: put some book on sidetable.",
+        "won": false,
+        "terminal": false,
+        "reward": 0.04,
+        "game": "valid_seen/pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514/game.tw-pddl"
+      },
+      {
+        "trace": [
+          {
+            "action": "go to sofa 1",
+            "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take pillow 1 from sofa 1",
+            "observation": "You pick up the pillow 1 from the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "move pillow 1 to sofa 1",
+            "observation": "You move the pillow 1 to the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take keychain 2 from sofa 1",
+            "observation": "You pick up the keychain 2 from the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "move keychain 2 to sofa 1",
+            "observation": "You move the keychain 2 to the sofa 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "take keychain 2 from sofa 1",
+            "observation": "You pick up the keychain 2 from the sofa 1.",
+            "new_observation": false,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "go to coffeetable 1",
+            "observation": "You arrive at coffeetable 1. On the coffeetable 1, you see a box 1, a keychain 1, a pencil 2, a statue 2, and a tissuebox 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          },
+          {
+            "action": "examine coffeetable 1",
+            "observation": "On the coffeetable 1, you see a box 1, a keychain 1, a pencil 2, a statue 2, and a tissuebox 1.",
+            "new_observation": true,
+            "environment_tokens_in_loss": false
+          }
+        ],
+        "goal": "Your task is to: put a book in sofa.",
+        "won": false,
+        "terminal": false,
+        "reward": 0.5,
+        "game": "valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "trace": [
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 1",
+          "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take cd 2 from drawer 1",
+          "observation": "You pick up the cd 2 from the drawer 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "close drawer 1",
+          "observation": "You close the drawer 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 3",
+          "observation": "You arrive at drawer 3. The drawer 3 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 3",
+          "observation": "You open the drawer 3. The drawer 3 is open. In it, you see a cellphone 2.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine drawer 2",
+          "observation": "The drawer 2 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put a alarmclock in desk.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.27999999999999997,
+      "game": "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl"
+    },
+    {
+      "trace": [
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take pencil 1 from desk 1",
+          "observation": "You pick up the pencil 1 from the desk 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 1",
+          "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 2",
+          "observation": "You arrive at drawer 2. The drawer 2 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 2",
+          "observation": "You open the drawer 2. The drawer 2 is open. In it, you see a cellphone 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine desk 1",
+          "observation": "On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put a alarmclock in desk.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.27999999999999997,
+      "game": "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl"
+    },
+    {
+      "trace": [
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine desk 1",
+          "observation": "On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 1",
+          "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "close drawer 1",
+          "observation": "You close the drawer 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 1",
+          "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put a alarmclock in desk.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.1,
+      "game": "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl"
+    },
+    {
+      "trace": [
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "open drawer 1",
+          "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a cd 2.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take cd 2 from drawer 1",
+          "observation": "You pick up the cd 2 from the drawer 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "close drawer 1",
+          "observation": "You close the drawer 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "move cd 2 to desk 1",
+          "observation": "You move the cd 2 to the desk 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine desk 1",
+          "observation": "On the desk 1, you see a book 2, a bowl 1, a cd 3, a cd 2, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put a alarmclock in desk.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.25999999999999995,
+      "game": "train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl"
+    },
+    {
+      "trace": [
+        {
+          "action": "go to sidetable 2",
+          "observation": "You arrive at sidetable 2. On the sidetable 2, you see nothing.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine sidetable 2",
+          "observation": "On the sidetable 2, you see nothing.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put some book on sidetable.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.04,
+      "game": "valid_seen/pick_and_place_simple-Book-None-SideTable-329/trial_T20190908_050633_745514/game.tw-pddl"
+    },
+    {
+      "trace": [
+        {
+          "action": "go to sofa 1",
+          "observation": "You arrive at sofa 1. On the sofa 1, you see a keychain 3, a keychain 2, and a pillow 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take pillow 1 from sofa 1",
+          "observation": "You pick up the pillow 1 from the sofa 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "move pillow 1 to sofa 1",
+          "observation": "You move the pillow 1 to the sofa 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take keychain 2 from sofa 1",
+          "observation": "You pick up the keychain 2 from the sofa 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "move keychain 2 to sofa 1",
+          "observation": "You move the keychain 2 to the sofa 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "take keychain 2 from sofa 1",
+          "observation": "You pick up the keychain 2 from the sofa 1.",
+          "new_observation": false,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "go to coffeetable 1",
+          "observation": "You arrive at coffeetable 1. On the coffeetable 1, you see a box 1, a keychain 1, a pencil 2, a statue 2, and a tissuebox 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        },
+        {
+          "action": "examine coffeetable 1",
+          "observation": "On the coffeetable 1, you see a box 1, a keychain 1, a pencil 2, a statue 2, and a tissuebox 1.",
+          "new_observation": true,
+          "environment_tokens_in_loss": false
+        }
+      ],
+      "goal": "Your task is to: put a book in sofa.",
+      "won": false,
+      "terminal": false,
+      "reward": 0.5,
+      "game": "valid_seen/pick_and_place_simple-Book-None-Sofa-229/trial_T20190907_042856_259139/game.tw-pddl"
+    }
+  ],
+  "task": "alfworld",
+  "run_id": "20261126-144747-195d80",
+  "remote_path": "runs/alfworld/20261126-144747-195d80",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA A10",
+  "peak_allocated_gib": 13.97,
+  "config": {
+    "steps": 4,
+    "offset": 0,
+    "max_turns": 8,
+    "group_size": 4,
+    "seed": 23
+  },
+  "seconds": 183.54
+}

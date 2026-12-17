@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261127-071656-5eb343",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261127-071656-5eb343",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 337,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "be3835b7b0a6d4f34b6429acac70637b4dc8fe6d20b0d14fb742a6b44b01f028",
+    "068ad465dc69dcf134b06dcdb0d2bd0fef3dab11f30db7a6af63c56014284d0f",
+    "a3be434bda93c9fca99f515753f37256b85677d569c0039ff3ac76996d687c5f",
+    "c275e3cce4ee8fcbd2b0c2d7b44743f2303fb9098c7fbe133d901e909ffc01ef",
+    "29793875cc349773e2c73a18a649120a7c106dac59835e1c26ec455b067a9566",
+    "88e4221248f4c5b33faccfa3d5e9eb42507800912eac258ceaa88c030a7cd5fd"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Luke ate 2 hot dogs. Thomas ate three times more hot dogs than Luke. John ate half the amount Thomas ate. How many more hot dogs did John eat than Luke?",
+        "reference": "Thomas ate 3 * 2 = <<3*2=6>>6 hot dogs.\nJohn ate 6/2 = <<6/2=3>>3 hot dogs.\nJohn ate 3 - 2 = <<3-2=1>>1 more hot dog than Luke.\n#### 1",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\nluke = 2\nthomas = 3 * luke\njohn = thomas / 2\ndifference = john - luke\nprint(difference)\n</python>",
+            "tokens": 39,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "1.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{1}",
+            "tokens": 6,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Luke ate 2 hot dogs. Thomas ate three times more hot dogs than Luke. John ate half the amount Thomas ate. How many more hot dogs did John eat than Luke?",
+        "reference": "Thomas ate 3 * 2 = <<3*2=6>>6 hot dogs.\nJohn ate 6/2 = <<6/2=3>>3 hot dogs.\nJohn ate 3 - 2 = <<3-2=1>>1 more hot dog than Luke.\n#### 1",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Luke's hot dogs\nluke = 2\n\n# Thomas's hot dogs (3 times Luke)\nthomas = 3 * luke\n\n# John's hot dogs (half of Thomas)\njohn = thomas / 2\n\n# Difference between John and Luke\ndifference = john - luke\n\nprint(f\"Luke: {luke}\")\nprint(f\"Thomas: {thomas}\")\nprint(f\"John: {john}\")\nprint(f\"Difference: {difference}\")\n</python>",
+            "tokens": 107,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "Arithmetic tool error: Unsupported Python arithmetic",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Luke ate 2 hot dogs.\nThomas ate $3 \\times 2 = 6$ hot dogs.\nJohn ate $6 / 2 = 3$ hot dogs.\nThe difference is $3 - 2 = 1$.\n\n\\boxed{1}",
+            "tokens": 58,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Luke ate 2 hot dogs. Thomas ate three times more hot dogs than Luke. John ate half the amount Thomas ate. How many more hot dogs did John eat than Luke?",
+        "reference": "Thomas ate 3 * 2 = <<3*2=6>>6 hot dogs.\nJohn ate 6/2 = <<6/2=3>>3 hot dogs.\nJohn ate 3 - 2 = <<3-2=1>>1 more hot dog than Luke.\n#### 1",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the answer, let's break down the number of hot dogs each person ate step by step:\n\n1.  **Luke's hot dogs**: The problem states Luke ate **2** hot dogs.\n2.  **Thomas's hot dogs**: Thomas ate three times more than Luke.\n    *   Calculation: $2 \\times 3 = 6$ hot dogs.\n3.  **John's hot dogs**: John ate half the amount Thomas ate.\n    *   Calculation: $6 / 2 = 3$ hot dogs.\n\nNow, we need to find how many more hot dogs John ate than Luke:\n*   John's amount: 3\n*   Luke's amount: 2\n*   Difference: $3 - 2 = 1$\n\n\\boxed{1}",
+            "tokens": 171,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 320.74
+}

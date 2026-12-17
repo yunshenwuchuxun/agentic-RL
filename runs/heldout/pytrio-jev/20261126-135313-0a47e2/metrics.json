@@ -1,0 +1,2599 @@
+{
+  "algorithm": "pytrio-jev",
+  "run_id": "20261126-135313-0a47e2",
+  "checkpoint": "runs/pytrio-jev/20261126-131614-6fcd99",
+  "remote_path": "runs/heldout/pytrio-jev/20261126-135313-0a47e2",
+  "dataset": "LocalLLaMA/typed-decisions",
+  "dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "eval_dataset": "LocalLLaMA/typed-decisions",
+  "eval_dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "dataset_config": "all",
+  "offset": 120,
+  "size": 40,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "customer_service_000020",
+    "customer_service_000021",
+    "customer_service_000022",
+    "customer_service_000023",
+    "customer_service_000024",
+    "customer_service_000025",
+    "customer_service_000026",
+    "customer_service_000027",
+    "customer_service_000028",
+    "customer_service_000029",
+    "customer_service_000030",
+    "customer_service_000031",
+    "customer_service_000032",
+    "customer_service_000033",
+    "customer_service_000034",
+    "customer_service_000035",
+    "customer_service_000036",
+    "customer_service_000037",
+    "customer_service_000038",
+    "customer_service_000039",
+    "customer_service_000040",
+    "customer_service_000041",
+    "customer_service_000042",
+    "customer_service_000043",
+    "customer_service_000044",
+    "customer_service_000045",
+    "customer_service_000046",
+    "customer_service_000047",
+    "customer_service_000048",
+    "customer_service_000049",
+    "customer_service_000050",
+    "customer_service_000051",
+    "customer_service_000052",
+    "customer_service_000053",
+    "customer_service_000054",
+    "customer_service_000055",
+    "customer_service_000056",
+    "customer_service_000057",
+    "customer_service_000058",
+    "customer_service_000059"
+  ],
+  "eval_before": {
+    "correct": 110,
+    "total": 200,
+    "examples": [
+      {
+        "id": "customer_service_000020",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "technical",
+              "The product or service is not working as expected."
+            ],
+            "reference": [
+              "technical",
+              "The product or service is not working as expected."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ],
+            "reference": [
+              "3",
+              "Imminent: threatening to cancel, dispute or leave."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000021",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "technical",
+              "The product or service is not working as expected."
+            ],
+            "reference": [
+              "technical",
+              "The product or service is not working as expected."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ],
+            "reference": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000022",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "technical",
+              "The product or service is not working as expected."
+            ],
+            "reference": [
+              "account",
+              "Login, plan changes, profile or access management."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "3",
+              "Critical; requires action within the same day."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6877968907356262
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9944031238555908
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.6887599229812622
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6837887167930603
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4678371548652649
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9944936037063599
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6670184135437012
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5018251538276672
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.9371611475944519
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.8879706263542175
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4965347647666931
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.713896632194519
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7754313945770264
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.7227308750152588
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.38620731234550476
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3712720572948456
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7040780782699585
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9371812343597412
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6090560555458069
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6099327802658081
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6995112299919128
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.5739552974700928
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.695867657661438
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3719601333141327
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5530133247375488
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.6144342422485352
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7033567428588867
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4733048677444458
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7413765788078308
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.754702091217041
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7351663708686829
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4751090407371521
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.49423205852508545
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9880550503730774
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4202549159526825
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4737931489944458
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.780331552028656
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.6576908826828003
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.39405548572540283
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3030891716480255
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6792768836021423
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9567379951477051
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.33302152156829834
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.40962186455726624
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7652740478515625
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.990179717540741
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.6087698340415955
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5397136807441711
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5308665633201599
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9875702261924744
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7464567422866821
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6691218018531799
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.3607090711593628
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9433250427246094
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.46652767062187195
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4597000479698181
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9390895962715149
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8275144696235657
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6366677284240723
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7872822284698486
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5084325075149536
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.93902587890625
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6338539123535156
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4226078987121582
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4810938537120819
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.8880074620246887
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.358882337808609
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.517240047454834
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6428709030151367
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9913187623023987
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7099494934082031
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5733966827392578
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6511881351470947
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.844529926776886
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4749867022037506
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.480451375246048
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7757754921913147
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9873101711273193
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.44385647773742676
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.45421332120895386
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9848775267601013
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9652406573295593
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8408949971199036
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7182729840278625
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9282383322715759
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9945793151855469
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4992907643318176
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6847437024116516
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.40153220295906067
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.865078330039978
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.6348419785499573
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5490986108779907
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.3931960463523865
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8667221069335938
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7612633109092712
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.44280314445495605
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7821012139320374
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9676664471626282
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.4009692370891571
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6662976741790771
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7100158333778381
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.876785159111023
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7815248966217041
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3482118248939514
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5523154735565186
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9608988761901855
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5197933316230774
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5887422561645508
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4158070683479309
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.7834821343421936
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4005347192287445
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4337180554866791
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9099804162979126
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9954472780227661
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8198294639587402
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6279634237289429
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.9321316480636597
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8357486128807068
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6635462641716003
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7574505805969238
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9761664271354675
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.8778692483901978
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8669846653938293
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5975190997123718
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9422187805175781
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9229558110237122
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.669353187084198
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6548435091972351
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.686840832233429
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.5939075946807861
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4494260847568512
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5540052652359009
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7047659754753113
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9477012157440186
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6718510985374451
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5281005501747131
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9507741332054138
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.9222397804260254
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.46701669692993164
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7374041676521301
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7663511633872986
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.49083632230758667
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.804669976234436
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.615424633026123
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4252035915851593
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.6208387017250061
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6012392640113831
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4226078987121582
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.28470396995544434
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9531932473182678
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.39344465732574463
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3236616551876068
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9175049066543579
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9940454363822937
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5009465217590332
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7828913331031799
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.731873095035553
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.927668571472168
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7409477233886719
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6572329998016357
+        }
+      ]
+    ],
+    "mean_confidence": 0.6579364946484566,
+    "mean_negative_log_likelihood": 1.1197813625680282
+  },
+  "eval_after": {
+    "correct": 140,
+    "total": 200,
+    "examples": [
+      {
+        "id": "customer_service_000020",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "technical",
+              "The product or service is not working as expected."
+            ],
+            "reference": [
+              "technical",
+              "The product or service is not working as expected."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "3",
+              "Imminent: threatening to cancel, dispute or leave."
+            ],
+            "reference": [
+              "3",
+              "Imminent: threatening to cancel, dispute or leave."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000021",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "technical",
+              "The product or service is not working as expected."
+            ],
+            "reference": [
+              "technical",
+              "The product or service is not working as expected."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ],
+            "reference": [
+              "2",
+              "Clearly unhappy; repeat problems or explicit complaints."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000022",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "escalate_to_human",
+              "Hand off to a human agent with the appropriate authority."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "account",
+              "Login, plan changes, profile or access management."
+            ],
+            "reference": [
+              "account",
+              "Login, plan changes, profile or access management."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "3",
+              "Critical; requires action within the same day."
+            ],
+            "reference": [
+              "3",
+              "Critical; requires action within the same day."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8177413940429688
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8597416281700134
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5898501873016357
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.48771408200263977
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6099132299423218
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9573039412498474
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6708737015724182
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7148362994194031
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6434352993965149
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9590812921524048
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5087827444076538
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6270418763160706
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5129982829093933
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9820865392684937
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.42945560812950134
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5781300067901611
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5282238721847534
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9829120635986328
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5562830567359924
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6794242262840271
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7648672461509705
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9679180383682251
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6500610709190369
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.680374801158905
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.8154277205467224
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9450575709342957
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6895414590835571
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6195197701454163
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8487039804458618
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.6701902151107788
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5715782046318054
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6441395878791809
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6273464560508728
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9781813025474548
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.505761981010437
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6204588413238525
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4603978097438812
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9799422025680542
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7847211360931396
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5320794582366943
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5767013430595398
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9713570475578308
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.4959081709384918
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.61089688539505
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7524737119674683
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.6898689270019531
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5866886377334595
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6400597095489502
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7722708582878113
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8523828983306885
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6278602480888367
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5161464214324951
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6254162192344666
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9201316237449646
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5290693640708923
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6011605262756348
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7281770706176758
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9146775603294373
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5985938310623169
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5724695324897766
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5172663927078247
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9806717038154602
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.47949886322021484
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5695763826370239
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4797264337539673
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9875687956809998
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7639961242675781
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5561947822570801
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.882932186126709
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9959426522254944
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7936093807220459
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6121787428855896
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5749927759170532
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.935462236404419
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6443578600883484
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5330825448036194
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.45592066645622253
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9052219986915588
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5664491057395935
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6456151604652405
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5031898617744446
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9151144623756409
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5955535173416138
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.8204717040061951
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8552675247192383
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8589114546775818
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.9035531282424927
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5780096650123596
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6061258912086487
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.964185893535614
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.48416224122047424
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4830755293369293
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.649332582950592
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8410013318061829
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6605187654495239
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5951110124588013
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8567227125167847
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.571566641330719
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5489203333854675
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5155737400054932
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.49009379744529724
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9610711932182312
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5663053393363953
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4830962121486664
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5326299667358398
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9888467192649841
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.4606798589229584
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5095311999320984
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.570641815662384
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8734386563301086
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.5414754152297974
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5630364418029785
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8671038746833801
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9950422644615173
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6421077251434326
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5911707878112793
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.8065508604049683
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8820338845252991
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6612770557403564
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7569268941879272
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9144461750984192
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9683207869529724
+        },
+        {
+          "field": "churn_risk",
+          "correct": false,
+          "confidence": 0.52690190076828
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5061520338058472
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8722077012062073
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9625759720802307
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8334197998046875
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7369309067726135
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7628716230392456
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "confidence": 0.4941656291484833
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8741230964660645
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7496767640113831
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5909584760665894
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.8792079091072083
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6718510985374451
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5804387927055359
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7790382504463196
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.966891348361969
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.774104654788971
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6785602569580078
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.481819748878479
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9708526730537415
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5825082063674927
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6356899738311768
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5976407527923584
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9863464832305908
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.8039072751998901
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4697679877281189
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5502839684486389
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.9819466471672058
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.5866037607192993
+        },
+        {
+          "field": "needs_human",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6490123867988586
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.789982795715332
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.943610668182373
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.7958422303199768
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6128551363945007
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8156085014343262
+        },
+        {
+          "field": "category",
+          "correct": true,
+          "confidence": 0.914457380771637
+        },
+        {
+          "field": "churn_risk",
+          "correct": true,
+          "confidence": 0.6106186509132385
+        },
+        {
+          "field": "needs_human",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.47773879766464233
+        }
+      ]
+    ],
+    "mean_confidence": 0.6825452299416065,
+    "mean_negative_log_likelihood": 0.646391062035691
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L40S",
+  "seconds": 33.67
+}

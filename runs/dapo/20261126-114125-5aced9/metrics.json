@@ -1,0 +1,146 @@
+{
+  "run_id": "20261126-114125-5aced9",
+  "algorithm": "dapo",
+  "remote_path": "runs/dapo/20261126-114125-5aced9",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "train_question_ids": [
+    "73429d562982300e6643d83a84428a22e0656773b67dad037d2de2f8bc0b45b9",
+    "3f23a7d4df7cb484dc2414bb2632f29e51a580a202d5968f1dbca00ed0f210bc",
+    "9eea4e53dec08963ef76fdee76346277a0ae3356c2c1bb67223507ebd6340740",
+    "4ed90b091532ab4071ce410731d178b500525d6700568f1e94035e7694c22d23",
+    "d38bacc8724a241927dec39e1459b3c17295f79d244c7ec4a518303968c9dc01",
+    "16f83fb4320c9faf79cc5ef0cf235beb70b19a06e9e4dc4f03dd9d0ca78d5e75",
+    "cf2595dad6a3ad5bbef4cb35fdf9d90cf2ea8ea8cfa675e9c0af771abd2dea12",
+    "99c93669d063c21f3c4160988005ee0b93ca9cc212e4815db446c28f9bbff151"
+  ],
+  "eval_question_ids": [
+    "2b2e3f9639f6fa282a0b0c1d622e0c75cc03797b43268945f32b134da4fee344",
+    "de563650cee0d9af13492eae156046720df4ca9c1f177f29d4ea25b2c9d82c83",
+    "d3c6224db7dd6691e29bc2962559f2e3a24bdfacba0eb526357d59462b7ea046",
+    "94ff3611e184b3ba921a04a94b9310b4a3ada972c4966ff11054d227cc6d7c3c"
+  ],
+  "config": {
+    "steps": 2,
+    "batch_size": 4,
+    "group_size": 4,
+    "max_tokens": 256,
+    "eval_size": 4,
+    "seed": 42,
+    "candidate_groups_per_step": 4
+  },
+  "gpu": "NVIDIA A10",
+  "peak_allocated_gib": 19.0,
+  "seconds": 233.04,
+  "optimizer_steps": 2,
+  "eval_before": {
+    "correct": 3,
+    "total": 4
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 4
+  },
+  "history": [
+    {
+      "reward": 0.875,
+      "degenerate_fraction": 0.75,
+      "candidate_groups": 4,
+      "effective_groups": 1,
+      "mean_completion_tokens": 178.4375,
+      "train_tokens": 998,
+      "loss_mean": 0.02410072088241577,
+      "max_abs_logprob_delta": 0.19115400314331055,
+      "clip_fraction": 0.0,
+      "grad_norm": 0.7295361161231995,
+      "optimizer_step": true,
+      "seconds": 60.2,
+      "examples": [
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Let's break down the problem step by step:\n\n1.  **Total Cost**: The wallet costs $\\$100$.\n2.  **Betty's Current Savings**: She has half of the money she needs.\n    $$ \\text{Betty's money} = \\frac{100}{2} = \\$50 $$\n3.  **Parents' Contribution**: They give her $\\$15$.\n4.  **Grandparents' Contribution**: They give her twice as much as her parents.\n    $$ \\text{Grandparents' money} = 2 \\times 15 = \\$30 $$\n5.  **Total Money Received**:\n    $$ \\text{Total received} = \\text{Betty's savings} + \\text{Parents' gift} + \\text{Grandparents' gift} $$\n    $$ \\text{Total received} = 50 + 15 + 30 = \\$95 $$\n6.  **Money Still Needed**:\n    $$ \\text{Money needed} = \\text{Total Cost} - \\text{Total received} $$\n    $$ \\text{Money needed} = 100 - 95",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -0.8632509179541769
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Let's break down the problem step by step:\n\n1.  **Cost of the wallet:** $100.\n2.  **Betty's current savings:** She has half of the money she needs. Since the total cost is $100, she has $100 / 2 = $50.\n3.  **Parents' contribution:** They give her $15.\n4.  **Grandparents' contribution:** They give her twice as much as her parents. So, 2 * $15 = $30.\n5.  **Total money received so far:** Add Betty's savings, parents' gift, and grandparents' gift.\n    *   $50 (Betty) + $15 (Parents) + $30 (Grandparents) = $95.\n6.  **Amount still needed:** Subtract the total money she has from the cost of the wallet.\n    *   $100 (Cost) - $95 (Total Funded) = $5.\n\nBetty needs $5 more.\n\n\\boxed{5}",
+          "reward": 1.0,
+          "shaped_reward": 0.328125,
+          "advantage": 0.9612084689277004
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "To find out how much more money Betty needs, let's break down the costs and contributions step-by-step:\n\n1.  **Cost of the wallet**: $100.\n2.  **Betty's current money**: She has only half of the money she needs. Since she needs $100, half of $100 is $50. So, Betty has $50.\n3.  **Estimate (Initial check)**: If she has $50 and needs $100, she is short by $50. However, she will receive money from her family.\n\n4.  **Contribution from parents**: They give her $15.\n5.  **Contribution from grandparents**: They give her twice as much as her parents.\n    *   Calculation: $15 \\times 2 = \\$30$.\n6.  **Total money received from family**: $15 \\text{ (parents)} + $30 \\text{ (grandparents)} = $45.\n7.  **Total money Betty has now**:\n    *   Her own money: $50\n    *   From parents: $15\n    *   From",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -0.8632509179541769
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Let's break down the problem step-by-step:\n\n1.  **Cost of the wallet**: $100.\n2.  **Money Betty currently has**: She has half of the money she needs.\n    *   Betty's current money = $\\frac{1}{2} \\times 100 = $50$.\n3.  **Money from parents**: $15.\n4.  **Money from grandparents**: Twice as much as the parents.\n    *   Grandparents' money = $2 \\times 15 = $30$.\n5.  **Total money received from parents and grandparents**:\n    *   $15 + 30 = $45$.\n6.  **Total money Betty will have**:\n    *   Current money ($50$) + Parents ($15$) + Grandparents ($30$) = $50 + 15 + 30 = $95$.\n7.  **Money still needed**:\n    *   Cost ($100$) - Total money ($95$) = $5$.\n\nThe numerical answer is 5.\n\n\\boxed{5}",
+          "reward": 1.0,
+          "shaped_reward": 0.078125,
+          "advantage": 0.7652933669806532
+        }
+      ],
+      "step": 1
+    },
+    {
+      "reward": 0.625,
+      "degenerate_fraction": 0.5,
+      "candidate_groups": 4,
+      "effective_groups": 2,
+      "mean_completion_tokens": 193.5625,
+      "train_tokens": 1985,
+      "loss_mean": 0.04820641875267029,
+      "max_abs_logprob_delta": 0.23959040641784668,
+      "clip_fraction": 0.0,
+      "grad_norm": 0.46864861249923706,
+      "optimizer_step": true,
+      "seconds": 73.45,
+      "examples": [
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To calculate the total number of pages James writes in a year:\n\n1.  **Pages per letter**: James writes a letter that is 3 pages long.\n2.  **Frequency of writing**: He writes to 2 different friends twice each.\n    *   Letters to friend A: 2 times per week\n    *   Letters to friend B: 2 times per week\n    *   Total letters per week = $2 + 2 = 4$ letters.\n    *   (Alternatively, \"writes ... to 2 different friends twice a week\" is interpreted as 2 opportunities, each resulting in 2 letters, or simply 2 letters $\\times$ 2 friends = 4 letters. Given the phrasing usually implies duplicating the action to 2 recipients, the frequency is 4 letters per week).\n\n3.  **Weekly page count**:\n    *   $4 \\text{ letters/week} \\times 3 \\text{ pages/letter} = 12 \\text{ pages/week}$.\n\n4.  **Yearly page count**:\n    *   There are 52 weeks in a year.\n    *   $12 \\text{ pages/week}",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -0.49999999657754013
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To find the total number of pages James writes a year, let's break down the information:\n\n1.  **Pages per letter**: 3 pages.\n2.  **Number of friends**: 2 friends.\n3.  **Frequency**: Twice a week.\n4.  **Duration**: 1 year.\n\nFirst, calculate the pages written per week:\n$$ \\text{Pages per week} = \\text{Pages per letter} \\times \\text{Number of letters per week} $$\n$$ \\text{Pages per week} = 3 \\times (2 \\text{ friends} \\times 2 \\text{ times}) $$\n$$ \\text{Pages per week} = 3 \\times 4 = 12 \\text{ pages} $$\n\nNext, calculate the total pages written in a year. There are typically 52 weeks in a year.\n$$ \\text{Total pages} = \\text{Pages per week} \\times \\text{Weeks per year} $$\n$$ \\text{Total pages} = 12 \\times 52 $$\n\nCalculation:\n$$ 12 \\times 50 = 600 $$\n$$ 12",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -0.49999999657754013
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "To find the total number of pages James writes in a year, we break down the information given:\n\n1.  **Pages per letter**: James writes a 3-page letter.\n2.  **Number of friends**: He writes to 2 different friends.\n3.  **Frequency per week**: He does this twice a week.\n\nFirst, calculate the number of pages written per week:\n$$ \\text{Pages per week} = \\text{Pages per letter} \\times \\text{Friends} \\times \\text{Times per week} $$\n$$ \\text{Pages per week} = 3 \\times 2 \\times 2 = 12 \\text{ pages} $$\n\nNext, calculate the number of weeks in a year (standard calculation for this type of problem assumes 52 weeks):\n$$ \\text{Total pages per year} = \\text{Pages per week} \\times \\text{Weeks in a year} $$\n$$ \\text{Total pages per year} = 12 \\times 52 $$\n\nCalculation:\n$$ 12 \\times 50 = 600 $$\n$$ 12 \\times 2 = 24 $$\n",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -0.49999999657754013
+        },
+        {
+          "question": "James writes a 3-page letter to 2 different friends twice a week.  How many pages does he write a year?",
+          "reference": "624",
+          "answer": "Let's break down the calculation step by step:\n\n1.  **Pages per letter**: James writes a 3-page letter.\n2.  **Number of friends**: He writes to 2 different friends. So, he writes $3 \\text{ pages} \\times 2 \\text{ friends} = 6$ pages per session.\n3.  **Frequency**: He does this twice a week. So, $6 \\text{ pages/session} \\times 2 \\text{ sessions/week} = 12$ pages per week.\n4.  **Duration**: There are 52 weeks in a year.\n5.  **Total pages**: $12 \\text{ pages/week} \\times 52 \\text{ weeks/year} = 624$ pages.\n\nCalculation: $12 \\times 52 = 624$.\n\n\\boxed{624}",
+          "reward": 1.0,
+          "shaped_reward": 0.921875,
+          "advantage": 1.4999999897326204
+        }
+      ],
+      "step": 2
+    }
+  ]
+}

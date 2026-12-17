@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-034125-783380",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-034125-783380",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 390,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab5057b5542991779162d56",
+    "5a837d9a554299123d8c213e",
+    "5a81ebee554299676cceb16d",
+    "5ab48c325542996a3a969f93",
+    "5a8488f45542992a431d1a47",
+    "5abe689a55429976d4830b16"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "What type of movie are Wishing Stairs and Voice?",
+        "reference": "South Korean horror film",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Wishing Stairs movie</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Wishing Stairs: Wishing Stairs ( also known as Whispering Corridors 3: Wishing Stairs) is a 2003 South Korean horror film.  It is the third installment of the \"Whispering Corridors\" film series set in girls high schools, but, as with all films in the series, is unrelated to the others; apart from a song being sung in one scene that is a pivotal plot in \"Voice\".\n\nList of ancient spiral stairs: The list of ancient spiral stairs contains a selection of Greco-Roman spiral stairs constructed during classical antiquity.  The spiral stair is a type of stairway which, due to its complex helical structure, has been introduced relatively late into architecture.  Although the oldest example dates back to the 5th century BC, it was only in the wake of the influential design of the Trajan's Column that this space-saving new type permanently caught hold in Roman architecture.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Voice 2003 movie</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Voice type: A voice type is a particular human singing voice identified as having certain qualities or characteristics of vocal range, vocal weight, tessitura, vocal timbre, and vocal transition points (\"passaggio\"), such as breaks and lifts within the voice.  Other considerations are physical characteristics, speech level, scientific testing, and vocal register.  A singer's voice type is identified by a process known as voice classification, by which the human voice is evaluated and thereby designated into a particular voice type.  The discipline of voice classification developed within European classical music and is not generally applicable to other f\n\nVoice (film): Voice ( also known as Whispering Corridors 4: Voice and Voice Letter) is a 2005 South Korean horror film, and the fourth installment of the \"Whispering Corridors\" film series.  This film was the debut film for its three young actresses, as well as director Choi Ik-Hwan, who had served as an assistant director on the first film of the series.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Wishing Stairs and Voice are both South Korean horror films.</answer>",
+            "tokens": 19,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What type of movie are Wishing Stairs and Voice?",
+        "reference": "South Korean horror film",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Wishing Stairs Voice movie type</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Wishing Stairs: Wishing Stairs ( also known as Whispering Corridors 3: Wishing Stairs) is a 2003 South Korean horror film.  It is the third installment of the \"Whispering Corridors\" film series set in girls high schools, but, as with all films in the series, is unrelated to the others; apart from a song being sung in one scene that is a pivotal plot in \"Voice\".\n\nVoice type: A voice type is a particular human singing voice identified as having certain qualities or characteristics of vocal range, vocal weight, tessitura, vocal timbre, and vocal transition points (\"passaggio\"), such as breaks and lifts within the voice.  Other considerations are physical characteristics, speech level, scientific testing, and vocal register.  A singer's voice type is identified by a process known as voice classification, by which the human voice is evaluated and thereby designated into a particular voice type.  The discipline of voice classification developed within European classical music and is not generally applicable to other f",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Horror</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What type of movie are Wishing Stairs and Voice?",
+        "reference": "South Korean horror film",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Both **Wishing Stairs** (2017) and **Voice** (2016) are **animated** movies.\n\n*   **Wishing Stairs** is a stop-motion animated film produced by the South Korean studio Studio Choon.\n*   **Voice** is a 3D computer-animated film produced by the South Korean studio Studio Mir.\n\n<answer>Animated</answer>",
+            "tokens": 87,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 128.54
+}

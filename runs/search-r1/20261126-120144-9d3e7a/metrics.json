@@ -1,0 +1,284 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-120144-9d3e7a",
+  "remote_path": "runs/search-r1/20261126-120144-9d3e7a",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "config": {
+    "steps": 2,
+    "batch_size": 2,
+    "group_size": 3,
+    "max_tokens": 112,
+    "eval_size": 2,
+    "max_calls": 2,
+    "seed": 42,
+    "offset": 0,
+    "eval_offset": 0
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 199.7,
+  "peak_allocated_gib": 19.83,
+  "optimizer_steps": 2,
+  "history": [
+    {
+      "reward": 0.8333333333333334,
+      "correct": 5,
+      "episodes": 6,
+      "tool_calls": 9,
+      "successful_tool_calls": 9,
+      "effective_tool_episodes": 3,
+      "train_tokens": 166,
+      "optimizer_step": true,
+      "grad_norm": 2.0749306678771973,
+      "loss_mean": 0.2819793298840523,
+      "seconds": 68.01,
+      "examples": [
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "reference": "Arthur's Magazine",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Arthur's Magazine</search>",
+              "tokens": 9
+            },
+            {
+              "role": "tool",
+              "content": "Arthur's Magazine: Arthur's Magazine (1844–1846) was an American literary periodical published in Philadelphia in the 19th century.  Edited by T.S. Arthur, it featured work by Edgar A. Poe, J.H. Ingraham, Sarah Josepha Hale, Thomas G. Spear, and others.  In May 1846 it was merged into \"Godey's Lady's Book\".\n\nWomen's colleges in the Southern United States: Women's colleges in the Southern United States refers to undergraduate, bachelor's degree–granting institutions, often liberal arts colleges, whose student populations consist exclusively or almost exclusively of women, located in the Southern United States.  Many started first as girls' seminaries or academies.  Salem College is the oldest female educational institution in the South and Wesleyan College is the first that was established specifically as a college for women.  Some schools, such as Mary Baldwin University and Salem College, offer coeducational courses at the graduate level.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>First for Women magazine</search>",
+              "tokens": 10
+            },
+            {
+              "role": "tool",
+              "content": "First for Women: First for Women is a woman's magazine published by Bauer Media Group in the USA.  The magazine was started in 1989.  It is based in Englewood Cliffs, New Jersey.  In 2011 the circulation of the magazine was 1,310,696 copies.\n\nWomen's colleges in the Southern United States: Women's colleges in the Southern United States refers to undergraduate, bachelor's degree–granting institutions, often liberal arts colleges, whose student populations consist exclusively or almost exclusively of women, located in the Southern United States.  Many started first as girls' seminaries or academies.  Salem College is the oldest female educational institution in the South and Wesleyan College is the first that was established specifically as a college for women.  Some schools, such as Mary Baldwin University and Salem College, offer coeducational courses at the graduate level.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>Arthur's Magazine</answer>",
+              "tokens": 10
+            }
+          ],
+          "reward": 1.0,
+          "correct": true,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.0
+        },
+        {
+          "question": "Which magazine was started first Arthur's Magazine or First for Women?",
+          "reference": "Arthur's Magazine",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Arthur's Magazine magazine started</search>",
+              "tokens": 11
+            },
+            {
+              "role": "tool",
+              "content": "Arthur's Magazine: Arthur's Magazine (1844–1846) was an American literary periodical published in Philadelphia in the 19th century.  Edited by T.S. Arthur, it featured work by Edgar A. Poe, J.H. Ingraham, Sarah Josepha Hale, Thomas G. Spear, and others.  In May 1846 it was merged into \"Godey's Lady's Book\".\n\nWomen's colleges in the Southern United States: Women's colleges in the Southern United States refers to undergraduate, bachelor's degree–granting institutions, often liberal arts colleges, whose student populations consist exclusively or almost exclusively of women, located in the Southern United States.  Many started first as girls' seminaries or academies.  Salem College is the oldest female educational institution in the South and Wesleyan College is the first that was established specifically as a college for women.  Some schools, such as Mary Baldwin University and Salem College, offer coeducational courses at the graduate level.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<search>First for Women magazine started</search>",
+              "tokens": 11
+            },
+            {
+              "role": "tool",
+              "content": "First for Women: First for Women is a woman's magazine published by Bauer Media Group in the USA.  The magazine was started in 1989.  It is based in Englewood Cliffs, New Jersey.  In 2011 the circulation of the magazine was 1,310,696 copies.\n\nWomen's colleges in the Southern United States: Women's colleges in the Southern United States refers to undergraduate, bachelor's degree–granting institutions, often liberal arts colleges, whose student populations consist exclusively or almost exclusively of women, located in the Southern United States.  Many started first as girls' seminaries or academies.  Salem College is the oldest female educational institution in the South and Wesleyan College is the first that was established specifically as a college for women.  Some schools, such as Mary Baldwin University and Salem College, offer coeducational courses at the graduate level.",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>Arthur's Magazine</answer>",
+              "tokens": 10
+            }
+          ],
+          "reward": 1.0,
+          "correct": true,
+          "tool_calls": 2,
+          "successful_tool_calls": 2,
+          "advantage": 0.0
+        }
+      ],
+      "step": 1
+    },
+    {
+      "reward": -0.016666666666666666,
+      "correct": 0,
+      "episodes": 6,
+      "tool_calls": 9,
+      "successful_tool_calls": 9,
+      "effective_tool_episodes": 3,
+      "train_tokens": 98,
+      "optimizer_step": true,
+      "grad_norm": 0.5697367191314697,
+      "loss_mean": 0.002162003191187978,
+      "seconds": 60.36,
+      "examples": [
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "reference": "President Richard Nixon",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>Milhouse  Matt Groening named after</search>",
+              "tokens": 14
+            },
+            {
+              "role": "tool",
+              "content": "Milhouse Van Houten: Milhouse Mussolini van Houten is a fictional character featured in the animated television series \"The Simpsons\", voiced by Pamela Hayden, and created by Matt Groening who named the character after President Richard Nixon's middle name.  Later in the series, it is revealed that Milhouse's middle name is \"Mussolini.\"\n\nLisa Simpson: Lisa Marie Simpson is a fictional character in the animated television series \"The Simpsons\".  She is the middle child and most intelligent of the Simpson family.  Voiced by Yeardley Smith, Lisa first appeared on television in \"The Tracey Ullman Show\" short \"Good Night\" on April 19, 1987.  Cartoonist Matt Groening created and designed her while waiting to meet James L. Brooks.  Groening had been invited to pitch a series of shorts based on his comic \"Life in Hell\", but instead decided to create a new set of characters.  He named the elder Simpson daughter after his younger sister Lisa Groening.  After appearing on \"The Tracey Ullman Show\" for",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>Richard Nixon</answer>",
+              "tokens": 10
+            }
+          ],
+          "reward": 0.0,
+          "correct": false,
+          "tool_calls": 1,
+          "successful_tool_calls": 1,
+          "advantage": 0.0
+        },
+        {
+          "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+          "reference": "President Richard Nixon",
+          "trace": [
+            {
+              "role": "assistant",
+              "content": "<search>query=\"Milhouse name origin Matt Groening named after who\"</search>",
+              "tokens": 18
+            },
+            {
+              "role": "tool",
+              "content": "Milhouse Van Houten: Milhouse Mussolini van Houten is a fictional character featured in the animated television series \"The Simpsons\", voiced by Pamela Hayden, and created by Matt Groening who named the character after President Richard Nixon's middle name.  Later in the series, it is revealed that Milhouse's middle name is \"Mussolini.\"\n\nBart Simpson: Bartholomew JoJo \"Bart\" Simpson is a fictional character in the American animated television series \"The Simpsons\" and part of the Simpson family.  He is voiced by Nancy Cartwright and first appeared on television in \"The Tracey Ullman Show\" short \"Good Night\" on April 19, 1987.  Cartoonist Matt Groening created and designed Bart while waiting in the lobby of James L. Brooks' office.  Groening had been called to pitch a series of shorts based on his comic strip, \"Life in Hell\", but instead decided to create a new set of characters.  While the rest of the characters were named after Groening's family members, Bart's name is an anagram of the w",
+              "included_in_loss": false
+            },
+            {
+              "role": "assistant",
+              "content": "<answer>Richard Nixon</answer>",
+              "tokens": 10
+            }
+          ],
+          "reward": 0.0,
+          "correct": false,
+          "tool_calls": 1,
+          "successful_tool_calls": 1,
+          "advantage": 0.0
+        }
+      ],
+      "step": 2
+    }
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 2,
+    "tool_calls": 4,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+        "reference": "yes",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Scott Derrickson nationality</search>",
+            "tokens": 10
+          },
+          {
+            "role": "tool",
+            "content": "Scott Derrickson: Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.  He lives in Los Angeles, California.  He is best known for directing horror films such as \"Sinister\", \"The Exorcism of Emily Rose\", and \"Deliver Us From Evil\", as well as the 2016 Marvel Cinematic Universe installment, \"Doctor Strange.\"\n\nTyler Bates: Tyler Bates (born June 5, 1965) is an American musician, music producer, and composer for films, television, and video games.  Much of his work is in the action and horror film genres, with films like \"Dawn of the Dead, 300, Sucker Punch,\" and \"John Wick.\"  He has collaborated with directors like Zack Snyder, Rob Zombie, Neil Marshall, William Friedkin, Scott Derrickson, and James Gunn.  With Gunn, he has scored every one of the director's films; including \"Guardians of the Galaxy\", which became one of the highest grossing domestic movies of 2014, and its 2017 sequel.  In addition, he is also the lead guitarist of the American rock band Maril",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Ed Wood director nationality</search>",
+            "tokens": 10
+          },
+          {
+            "role": "tool",
+            "content": "Ed Wood (film): Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood.  The film concerns the period in Wood's life when he made his best-known films as well as his relationship with actor Bela Lugosi, played by Martin Landau.  Sarah Jessica Parker, Patricia Arquette, Jeffrey Jones, Lisa Marie, and Bill Murray are among the supporting cast.\n\nEd Wood: Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Yes, both Scott Derrickson and Ed Wood were American.\n\n<answer>Yes</answer>",
+            "tokens": 21
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 2,
+    "tool_calls": 2,
+    "successful_tool_calls": 2,
+    "examples": [
+      {
+        "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+        "reference": "yes",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>query=\"Scott Derrickson nationality\" AND \"Ed Wood nationality\"</search>",
+            "tokens": 18
+          },
+          {
+            "role": "tool",
+            "content": "Ed Wood (film): Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood.  The film concerns the period in Wood's life when he made his best-known films as well as his relationship with actor Bela Lugosi, played by Martin Landau.  Sarah Jessica Parker, Patricia Arquette, Jeffrey Jones, Lisa Marie, and Bill Murray are among the supporting cast.\n\nScott Derrickson: Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.  He lives in Los Angeles, California.  He is best known for directing horror films such as \"Sinister\", \"The Exorcism of Emily Rose\", and \"Deliver Us From Evil\", as well as the 2016 Marvel Cinematic Universe installment, \"Doctor Strange.\"",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Yes</answer>",
+            "tokens": 8
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 2,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+        "reference": "yes",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Scott Derrickson is a Canadian film director, while Ed Wood was an American filmmaker. Therefore, they were not of the same nationality.\n\n<answer>No</answer>",
+            "tokens": 35
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  }
+}

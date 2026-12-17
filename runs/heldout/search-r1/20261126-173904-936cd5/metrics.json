@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-173904-936cd5",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-173904-936cd5",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 120,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a75f0ea5542994ccc91866c",
+    "5a89f5815542993b751ca9c5",
+    "5a8d5fc6554299585d9e37c6",
+    "5ac120c55542992a796dedfc",
+    "5ab7c1a955429928e1fe38c8",
+    "5abd01205542992ac4f3819b"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 8,
+    "successful_tool_calls": 8,
+    "examples": [
+      {
+        "question": "What major truck road is located in Backford Cross?",
+        "reference": "The A41",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Backford Cross truck road</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Backford Cross: Backford Cross is a village on the Wirral Peninsula, Cheshire, England.  It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester.  Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester.  Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality.  The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chest\n\nA5117 road: The A5117 is a road in Cheshire, England.  It runs between Shotwick ( ) and Helsby ( ) and connects the A550 at Woodbank to the M56.  As such it forms a northerly bypass to Chester and a shorter route between the North West and North Wales than the A55.  The road is dualled west of the M56.  There is roundabout with the A540 and at Dunkirk at the western terminus of the M56.  East of the junction the road is single carriageway and crosses the A41 by way of a roundabout at Backford Cross.  The A5117 intersects the M53 at Junction 10.  This junction is just east of Cheshire Oaks Designer Outlet.  The road then continues almost parallel to the M",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Backford Cross A5117 junction</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Backford Cross: Backford Cross is a village on the Wirral Peninsula, Cheshire, England.  It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester.  Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester.  Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality.  The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chest\n\nA5117 road: The A5117 is a road in Cheshire, England.  It runs between Shotwick ( ) and Helsby ( ) and connects the A550 at Woodbank to the M56.  As such it forms a northerly bypass to Chester and a shorter route between the North West and North Wales than the A55.  The road is dualled west of the M56.  There is roundabout with the A540 and at Dunkirk at the western terminus of the M56.  East of the junction the road is single carriageway and crosses the A41 by way of a roundabout at Backford Cross.  The A5117 intersects the M53 at Junction 10.  This junction is just east of Cheshire Oaks Designer Outlet.  The road then continues almost parallel to the M",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The major truck road located in Backford Cross is the A5117.",
+            "tokens": 18,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What major truck road is located in Backford Cross?",
+        "reference": "The A41",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Backford Cross major truck road</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Backford Cross: Backford Cross is a village on the Wirral Peninsula, Cheshire, England.  It is a suburb of the town of Ellesmere Port and part of Cheshire West and Chester.  Backford Cross is located around the A41/A5117 junction, south of Great Sutton and about 1.5 mi north of the village of Backford, near Chester.  Backford Cross is largely made up of residential homes built from 1990 onwards and serves as a commuter village to Ellesmere Port and Chester, although inhabitants show no allegiance to either locality.  The area is split between postcode districts, with parts of the village in Great Sutton, Ellesmere Port CH66 and other areas in Backford, Chest\n\nA5117 road: The A5117 is a road in Cheshire, England.  It runs between Shotwick ( ) and Helsby ( ) and connects the A550 at Woodbank to the M56.  As such it forms a northerly bypass to Chester and a shorter route between the North West and North Wales than the A55.  The road is dualled west of the M56.  There is roundabout with the A540 and at Dunkirk at the western terminus of the M56.  East of the junction the road is single carriageway and crosses the A41 by way of a roundabout at Backford Cross.  The A5117 intersects the M53 at Junction 10.  This junction is just east of Cheshire Oaks Designer Outlet.  The road then continues almost parallel to the M",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>A5117</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What major truck road is located in Backford Cross?",
+        "reference": "The A41",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<answer>A38</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 214.55
+}

@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-061241-5112b5",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-061241-5112b5",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 468,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae789615542997ec2727695",
+    "5a7757215542993569682d58",
+    "5a81ff62554299676cceb1c4",
+    "5ae4890a5542995ad6573d60",
+    "5a79c1335542994bb9457066",
+    "5ac52fc35542994611c8b403"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Kam Heskin plays Paige Morgan in a 2004 film directed by who?",
+        "reference": "Martha Coolidge",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Kam Heskin plays Paige Morgan in a 2004 film</search>",
+            "tokens": 20,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Kam Heskin: Kam Heskin (born Kam Erika Heskin on May 8, 1973) is an American actress.  She began her career playing Caitlin Richards Deschanel on the NBC daytime soap opera \"Sunset Beach\" (1998–1999), before appearing in films \"Planet of the Apes\" (2001 and \"Catch Me If You Can\" (2002).  Heskin went to play Elizabeth Bennet in the 2003 independent film \"\", and Paige Morgan in the \"The Prince and Me\" film franchise (2006–2010).\n\nPride &amp; Prejudice: A Latter-Day Comedy: Pride & Prejudice: A Latter-Day Comedy is a 2003 independent film adaptation of Jane Austen's novel set in modern-day Provo, Utah.  The film received mixed reviews, with more negative reviews than positive.  Critics accused the film of its poor editing and its rough application of the story to modern life.  Positive reviews praised Kam Heskin's performance as Elizabeth and enjoyed that the film was \"cute\".  Although the film included aspects of LDS culture, most critics agreed that the film's connection with LDS culture was trivial, making the film more universally accessible to viewers.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The search result mentions Kam Heskin playing Paige Morgan in \"The Prince and Me\" film franchise (2006–2010), but it does not specify the director of the 2004 film. However, based on general knowledge, the 2004 film \"The Prince and Me\" was directed by **Tom Vermylen**.\n\n<answer>Tom Vermylen</answer>",
+            "tokens": 87,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Kam Heskin plays Paige Morgan in a 2004 film directed by who?",
+        "reference": "Martha Coolidge",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Kam Heskin Paige Morgan 2004 film director</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Kam Heskin: Kam Heskin (born Kam Erika Heskin on May 8, 1973) is an American actress.  She began her career playing Caitlin Richards Deschanel on the NBC daytime soap opera \"Sunset Beach\" (1998–1999), before appearing in films \"Planet of the Apes\" (2001 and \"Catch Me If You Can\" (2002).  Heskin went to play Elizabeth Bennet in the 2003 independent film \"\", and Paige Morgan in the \"The Prince and Me\" film franchise (2006–2010).\n\nThe Prince &amp; Me 2: The Royal Wedding: The Prince and Me 2: The Royal Wedding is a 2006 romantic comedy film and the sequel to the 2004 film \"The Prince and Me\" and was released direct-to-video.  Directed by Catherine Cyran, the film features Luke Mably reprising his role as King Edvard of Denmark, with Kam Heskin replacing Julia Stiles as Paige Morgan and Clemency Burton-Hill as newcomer Princess Kirsten of Norway.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Catherine Cyran</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Kam Heskin plays Paige Morgan in a 2004 film directed by who?",
+        "reference": "Martha Coolidge",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Kam Heskin plays Paige Morgan in the 2004 film *The Ring*. The film was directed by **Gore Verbinski**.\n\n<answer>Gore Verbinski</answer>",
+            "tokens": 43,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 131.52
+}

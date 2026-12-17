@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261126-202013-192dcb",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261126-202013-192dcb",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 122,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "7a79da6f9180ba86c27323bc567d1ffccac4c6917837e2392e63ecd7ed614c24",
+    "1cccf292fc66a7ada2c99df24e69fb414f26da86719384d80245eb964f3ad0ce",
+    "67aad8ea1a02fa71c4f1ec3113ad7fa5aaf003c1e077872a4a8cca020d67357e",
+    "6681b8e0f2abf7a9433078fa0f5dc6be495c2eb8934b873704046b64d44048a9",
+    "d0798145442485f3c0cfcdfd90a7ce1c5d2eb7496d997bc8c3423c1b8e99e49e",
+    "3170174688bb66f77a62769e7bcd7dfbf1f6aa4280b7d5a55e61a5b6f8e63d4b",
+    "02ab543616687a352fa9409dc82fc2d21437b3297a6cfd0060feaf1c96c3f789",
+    "883512359703bdbc7e311e6da14ba2907fd2bb0fc50a077602ba081145d88afa"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Sadie slept 8 hours on Monday. For the next two days, she slept 2 hours less, each, because she had to complete some assignments. If the rest of the week she slept 1 hour more than those two days, how many hours did she sleep in total throughout the week?",
+        "reference": "If on Monday she slept 8 hours, then she slept 8-2 = <<8-2=6>>6 hours on each of the next two days.\nThe total number of hours slept for the two days will be 6*2 = <<6*2=12>>12 hours.\nIf she slept 1 hour more for the rest of the week each day, then each day she slept 6+1 = <<6+1=7>>7 hours.\nThe total for the rest of the week will be 4*7 = <<4*7=28>>28 hours.\nThe total number of hours slept for the whole week will be 8+12+28 = <<8+12+28=48>>48 hours.\n#### 48",
+        "answer": "Let's break down the sleep hours day by day:\n\n1.  **Monday**: Sadie slept **8** hours.\n2.  **Tuesday and Wednesday** (the next two days): She slept 2 hours less than Monday each day.\n    *   $8 - 2 = 6$ hours per day.\n    *   Total for these two days: $6 + 6 = 12$ hours.\n3.  **Thursday through Sunday** (the rest of the week): There are 4 days left in the week. She slept 1 hour more than the two days mentioned above (which were 6 hours).\n    *   $6 + 1 = 7$ hours per day.\n    *   Total for these 4 days: $7 \\times 4 = 28$ hours.\n\nNow, sum the total hours for the entire week:\n$$8 \\text{ (Mon)} + 12 \\text{ (Tue/Wed)} + 28 \\text{ (Thu-Sun)} = 48$$\n\n\\boxed{48}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Rosie can run 10 miles per hour for 3 hours. After that, she runs 5 miles per hour. How many miles can she run in 7 hours?",
+        "reference": "For the first 3 hours, Rosie runs 10 miles per hour, so she runs 10*3=<<10*3=30>>30 miles.\nHowever, she still has 7-3=<<7-3=4>>4 hours left to room.\nFor the next 4 hours, she runs 5 miles per hour, so she runs 5*4=<<5*4=20>>20 miles.\nIn total she runs 30+20=<<30+20=50>>50 miles.\n#### 50",
+        "answer": "To find the total distance Rosie can run in 7 hours, we break the problem into two parts based on her speed changes:\n\n1.  **First part:** She runs at 10 miles per hour for 3 hours.\n    *   Distance = Speed $\\times$ Time\n    *   Distance = $10 \\text{ mph} \\times 3 \\text{ hours} = 30 \\text{ miles}$.\n\n2.  **Second part:** She has a total of 7 hours, and she has already run for 3 hours. So, the remaining time is $7 - 3 = 4$ hours. During this time, she runs at 5 miles per hour.\n    *   Distance = Speed $\\times$ Time\n    *   Distance = $5 \\text{ mph} \\times 4 \\text{ hours} = 20 \\text{ miles}$.\n\n3.  **Total distance:** Add the distances from both parts.\n    *   Total Distance = $30 \\text{ miles} + 20 \\text{ miles} = 50 \\text{ miles}$.\n\n\\boxed{50}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jennie is helping at her mom's office. She has a pile of 60 letters needing stamps, and a pile of letters already stamped. She puts stamps on one-third of the letters needing stamps. If there are now 30 letters in the pile of already-stamped letters, how many were in that pile when Jennie began?",
+        "reference": "She stamped 60/3=<<60/3=20>>20 letters.\nThen there were 30-20=<<30-20=10>>10 in the already-stamped pile to begin with.\n#### 10",
+        "answer": "Let $x$ be the number of letters in the pile of already-stamped letters when Jennie began.\n\n1.  **Identify the total number of letters needing stamps:**\n    The problem states there are 60 letters needing stamps.\n\n2.  **Calculate the number of stamps applied:**\n    Jennie puts stamps on one-third of the letters needing stamps.\n    $$ \\text{Stamps applied} = \\frac{1}{3} \\times 60 = 20 $$\n\n3.  **Determine the new total of already-stamped letters:**\n    After stamping 20 letters, the pile of already-stamped letters has 30 letters.\n    $$ \\text{New total} = \\text{Stamps applied} + \\text{Original already-stamped pile} $$\n    $$ 30 = 20 + x $$\n\n4.  **Solve for $x$:**\n    $$ x = 30 - 20 $$\n    $$ x = 10 $$\n\nThere were 10 letters in the pile of already-stamped letters when Jennie began.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Sadie slept 8 hours on Monday. For the next two days, she slept 2 hours less, each, because she had to complete some assignments. If the rest of the week she slept 1 hour more than those two days, how many hours did she sleep in total throughout the week?",
+        "reference": "If on Monday she slept 8 hours, then she slept 8-2 = <<8-2=6>>6 hours on each of the next two days.\nThe total number of hours slept for the two days will be 6*2 = <<6*2=12>>12 hours.\nIf she slept 1 hour more for the rest of the week each day, then each day she slept 6+1 = <<6+1=7>>7 hours.\nThe total for the rest of the week will be 4*7 = <<4*7=28>>28 hours.\nThe total number of hours slept for the whole week will be 8+12+28 = <<8+12+28=48>>48 hours.\n#### 48",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Monday**: Sadie slept **8** hours.\n2.  **Tuesday and Wednesday** (the next two days): She slept 2 hours less than Monday each day.\n    *   Hours per day = $8 - 2 = 6$ hours.\n    *   Total for these two days = $6 + 6 = 12$ hours.\n3.  **The rest of the week**: This refers to Thursday, Friday, and Saturday (3 days). She slept 1 hour more than the two days mentioned above (Tuesday/Wednesday).\n    *   Hours per day = $6 + 1 = 7$ hours.\n    *   Total for these three days = $7 \\times 3 = 21$ hours.\n4.  **Sunday**: The problem states \"the rest of the week\". Usually, a week consists of 7 days.\n    *   Days accounted for so far: Monday (1) + Tuesday/Wednesday (2) + Thursday/Friday/Saturday (3) = 6 days.\n    *   Remaining day: Sunday.\n    *   The phrase \"If the rest of the week she slept...\" implies the condition applies to the remaining days. So, Sunday also follows the rule of sleeping 1 hour more than the two days.\n    *   Hours for Sunday = 7 hours.\n\nLet's sum the total hours:\n*   Monday: 8\n*   Tuesday & Wednesday: 12\n*   Thursday, Friday, Saturday, Sunday: $7 \\times 4 = 28$\n\nTotal = $8 + 12 + 28 = 48$.\n\nAlternatively, counting day by day:\n*   Mon: 8\n",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Rosie can run 10 miles per hour for 3 hours. After that, she runs 5 miles per hour. How many miles can she run in 7 hours?",
+        "reference": "For the first 3 hours, Rosie runs 10 miles per hour, so she runs 10*3=<<10*3=30>>30 miles.\nHowever, she still has 7-3=<<7-3=4>>4 hours left to room.\nFor the next 4 hours, she runs 5 miles per hour, so she runs 5*4=<<5*4=20>>20 miles.\nIn total she runs 30+20=<<30+20=50>>50 miles.\n#### 50",
+        "answer": "To find the total distance Rosie can run in 7 hours, we break the problem into two parts based on her speed changes:\n\n1.  **First part:** She runs at 10 miles per hour for 3 hours.\n    *   Distance = Speed $\\times$ Time\n    *   Distance = $10 \\text{ mph} \\times 3 \\text{ hours} = 30 \\text{ miles}$.\n\n2.  **Second part:** She has a total of 7 hours, and she has already run for 3 hours.\n    *   Remaining time = $7 \\text{ hours} - 3 \\text{ hours} = 4 \\text{ hours}$.\n    *   During this remaining time, she runs at 5 miles per hour.\n    *   Distance = $5 \\text{ mph} \\times 4 \\text{ hours} = 20 \\text{ miles}$.\n\n3.  **Total distance:** Add the distances from both parts.\n    *   Total Distance = $30 \\text{ miles} + 20 \\text{ miles} = 50 \\text{ miles}$.\n\n\\boxed{50}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Jennie is helping at her mom's office. She has a pile of 60 letters needing stamps, and a pile of letters already stamped. She puts stamps on one-third of the letters needing stamps. If there are now 30 letters in the pile of already-stamped letters, how many were in that pile when Jennie began?",
+        "reference": "She stamped 60/3=<<60/3=20>>20 letters.\nThen there were 30-20=<<30-20=10>>10 in the already-stamped pile to begin with.\n#### 10",
+        "answer": "Let $x$ be the number of letters in the pile of already-stamped letters when Jennie began.\n\n1.  **Identify the initial number of letters needing stamps:**\n    The problem states there are 60 letters needing stamps.\n\n2.  **Calculate the number of stamps applied:**\n    Jennie puts stamps on one-third of the letters needing stamps.\n    $$ \\text{Stamps applied} = \\frac{1}{3} \\times 60 = 20 $$\n\n3.  **Determine the final count of already-stamped letters:**\n    The problem states that after stamping, there are 30 letters in the pile of already-stamped letters.\n    This final count consists of the original already-stamped letters plus the new ones she just stamped.\n    $$ \\text{Final count} = \\text{Original count} + \\text{Stamps applied} $$\n    $$ 30 = x + 20 $$\n\n4.  **Solve for $x$:**\n    $$ x = 30 - 20 $$\n    $$ x = 10 $$\n\nJennie began with 10 letters in the pile of already-stamped letters.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 151.72
+}

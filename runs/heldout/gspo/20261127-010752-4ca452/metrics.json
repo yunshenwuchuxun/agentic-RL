@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-010752-4ca452",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-010752-4ca452",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 178,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "e2c3edfe6881860228f62cbb2dba4a9e84a6beebb1159c7206bb132725343a28",
+    "fb405227a6c4379195ef2cec314434cb65c172dc6cac8aa07694266d16e87852",
+    "be2e53f5d8e20c08cbf4eb8ce747ae64b01428d19a7abed1529ef1042b238b12",
+    "16b3730457e34d4a2abf5213162ab6ba80a709a4cfc59eed4a008162179b933d",
+    "399133d2721b513176a6d5ec42c24c27a922dbab61212020b81e7ad0e08a3b55",
+    "f29cc49868a9b93fc1f8bc183ee65933c5743a67523e973f84fc6014cd9d4809",
+    "deb7c4010383be036c6f43eefd041361bbc79180b6522049b1416b179a7e2164",
+    "85ff4f96b8c7828badc6e85e55d3e685addb248181cfe06744c0500c24fcf229"
+  ],
+  "eval_before": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Rani has ten more crabs than Monic, who has 4 fewer crabs than Bo. If Bo has 40 crabs, calculate the total number of crabs the three have together.",
+        "reference": "If Bo has 40 crabs, then Monic, who has 4 fewer crabs than Bo, has 40-4 = <<40-4=36>>36 crabs.\nBo and Monic have a total of 36+40 = <<36+40=76>>76 crabs.\nSince Monic has 36 crabs, Rani's number of crabs is 36+ 10 = <<36+10=46>>46.\nTogether, the three have 76+46 = <<76+46=122>>122 crabs.\n#### 122",
+        "answer": "Let's break down the information given:\n1.  **Bo** has 40 crabs.\n2.  **Monic** has 4 fewer crabs than Bo.\n    *   Monic's crabs = $40 - 4 = 36$.\n3.  **Rani** has 10 more crabs than Monic.\n    *   Rani's crabs = $36 + 10 = 46$.\n\nNow, calculate the total number of crabs the three have together:\n*   Total = Bo's crabs + Monic's crabs + Rani's crabs\n*   Total = $40 + 36 + 46$\n*   Total = $76 + 46$\n*   Total = $122$\n\n\\boxed{122}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Lloyd earns $10 an hour on Math tutoring.  He tutored 5 hours for the first week and 8 hours for the second week. How much did he earn for the first two weeks?",
+        "reference": "Lloyd tutored 5 + 8 = <<5+8=13>>13 hours for the first two weeks.\nTherefore, he earned 13 x $10 = $<<13*10=130>>130 for the first two weeks.\n#### 130",
+        "answer": "To find the total earnings, we first calculate the total number of hours Lloyd tutored over the two weeks:\n$$5 \\text{ hours} + 8 \\text{ hours} = 13 \\text{ hours}$$\n\nNext, we multiply the total hours by his hourly rate of $10:\n$$13 \\text{ hours} \\times \\$10/\\text{hour} = \\$130$$\n\n\\boxed{130}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Two candidates are running for class representative at Sarai's school. If the winner got 3/4 of the votes and the total number of students who voted in the class was 80, calculate the number of votes the loser got.",
+        "reference": "The winner got 3/4*80 = <<3/4*80=60>>60 votes.\nThe loser got 80-60 = <<80-60=20>>20 votes.\n#### 20",
+        "answer": "To find the number of votes the loser got, we can follow these steps:\n\n1.  **Calculate the votes received by the winner:**\n    The winner received $\\frac{3}{4}$ of the total votes.\n    Total votes = 80.\n    Winner's votes = $\\frac{3}{4} \\times 80 = 3 \\times 20 = 60$.\n\n2.  **Calculate the votes received by the loser:**\n    Since there are only two candidates, the loser received the remaining votes.\n    Loser's votes = Total votes - Winner's votes\n    Loser's votes = $80 - 60 = 20$.\n\nAlternatively, the loser received $1 - \\frac{3}{4} = \\frac{1}{4}$ of the votes.\nLoser's votes = $\\frac{1}{4} \\times 80 = 20$.\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Rani has ten more crabs than Monic, who has 4 fewer crabs than Bo. If Bo has 40 crabs, calculate the total number of crabs the three have together.",
+        "reference": "If Bo has 40 crabs, then Monic, who has 4 fewer crabs than Bo, has 40-4 = <<40-4=36>>36 crabs.\nBo and Monic have a total of 36+40 = <<36+40=76>>76 crabs.\nSince Monic has 36 crabs, Rani's number of crabs is 36+ 10 = <<36+10=46>>46.\nTogether, the three have 76+46 = <<76+46=122>>122 crabs.\n#### 122",
+        "answer": "Let's break down the information given:\n\n1.  **Bo's crabs**: Bo has 40 crabs.\n2.  **Monic's crabs**: Monic has 4 fewer crabs than Bo.\n    *   Calculation: $40 - 4 = 36$ crabs.\n3.  **Rani's crabs**: Rani has 10 more crabs than Monic.\n    *   Calculation: $36 + 10 = 46$ crabs.\n\nNow, we calculate the total number of crabs the three have together:\n*   Total = Bo's crabs + Monic's crabs + Rani's crabs\n*   Total = $40 + 36 + 46$\n*   Total = $76 + 46$\n*   Total = $122$\n\n\\boxed{122}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Lloyd earns $10 an hour on Math tutoring.  He tutored 5 hours for the first week and 8 hours for the second week. How much did he earn for the first two weeks?",
+        "reference": "Lloyd tutored 5 + 8 = <<5+8=13>>13 hours for the first two weeks.\nTherefore, he earned 13 x $10 = $<<13*10=130>>130 for the first two weeks.\n#### 130",
+        "answer": "To find the total earnings for the first two weeks, we calculate the earnings for each week separately and then add them together.\n\n1.  **Calculate earnings for the first week:**\n    *   Hourly rate: $10\n    *   Hours worked: 5\n    *   Earnings = $10 \\times 5 = 50$\n\n2.  **Calculate earnings for the second week:**\n    *   Hourly rate: $10\n    *   Hours worked: 8\n    *   Earnings = $10 \\times 8 = 80$\n\n3.  **Calculate total earnings:**\n    *   Total = Earnings (Week 1) + Earnings (Week 2)\n    *   Total = $50 + 80 = 130$\n\nAlternatively, you can sum the total hours first:\n*   Total hours = $5 + 8 = 13$ hours\n*   Total earnings = $13 \\times 10 = 130$\n\n\\boxed{130}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Two candidates are running for class representative at Sarai's school. If the winner got 3/4 of the votes and the total number of students who voted in the class was 80, calculate the number of votes the loser got.",
+        "reference": "The winner got 3/4*80 = <<3/4*80=60>>60 votes.\nThe loser got 80-60 = <<80-60=20>>20 votes.\n#### 20",
+        "answer": "To find the number of votes the loser got, we can follow these steps:\n\n1.  **Calculate the number of votes the winner received:**\n    The winner received $\\frac{3}{4}$ of the total votes.\n    Total votes = 80\n    Winner's votes = $\\frac{3}{4} \\times 80$\n    Winner's votes = $3 \\times 20 = 60$\n\n2.  **Calculate the number of votes the loser received:**\n    Since there are only two candidates, the loser received the remaining votes.\n    Loser's votes = Total votes - Winner's votes\n    Loser's votes = $80 - 60 = 20$\n\nAlternatively, the loser received $1 - \\frac{3}{4} = \\frac{1}{4}$ of the votes.\nLoser's votes = $\\frac{1}{4} \\times 80 = 20$.\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 256.37
+}

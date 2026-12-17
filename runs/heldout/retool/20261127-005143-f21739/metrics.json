@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261127-005143-f21739",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261127-005143-f21739",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 217,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "1cadaca3f746edc6758410e1e3ed8f379adccbfae94a017ae67f8b1f68b9ca4a",
+    "294f2782d6452e02f5181a29721163f0914705ed7c28c56f034c9d3ed09b0cb3",
+    "7aca3c05914d1ecaf56593b3f0b44a5b318307b2e117c41632bc38c0cb3e9b72",
+    "ca8264c5040be49ee75ec25aad2e456775908d3e047301209b393917822ec74c",
+    "e1285b19802da406262539cf604f1667f0a3e8367242b96ecc762b3c075a0e52",
+    "38359054b5633c61ac082cf7ae6f73979ab6591917e87e1231107b49c5202a86"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "There are 4 roses in the vase. There are 7 more dahlias than roses in the vase. How many flowers are there in the vase in total?",
+        "reference": "There are 4 + 7 = <<4+7=11>>11 dahlias in the vase.\nIn total there are 4 + 11 = <<4+11=15>>15 flowers in the vase.\n#### 15",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>roses = 4\ndahlias = roses + 7\ntotal = roses + dahlias\nprint(total)</python>",
+            "tokens": 26,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "15",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{15}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "There are 4 roses in the vase. There are 7 more dahlias than roses in the vase. How many flowers are there in the vase in total?",
+        "reference": "There are 4 + 7 = <<4+7=11>>11 dahlias in the vase.\nIn total there are 4 + 11 = <<4+11=15>>15 flowers in the vase.\n#### 15",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\nroses = 4\ndahlias = roses + 7\ntotal = roses + dahlias\nprint(total)\n</python>",
+            "tokens": 29,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "15",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{15}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "There are 4 roses in the vase. There are 7 more dahlias than roses in the vase. How many flowers are there in the vase in total?",
+        "reference": "There are 4 + 7 = <<4+7=11>>11 dahlias in the vase.\nIn total there are 4 + 11 = <<4+11=15>>15 flowers in the vase.\n#### 15",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of flowers in the vase, we follow these steps:\n\n1.  **Identify the number of roses:**\n    The problem states there are 4 roses.\n    $$ \\text{Roses} = 4 $$\n\n2.  **Calculate the number of dahlias:**\n    The problem states there are 7 more dahlias than roses.\n    $$ \\text{Dahlias} = \\text{Roses} + 7 $$\n    $$ \\text{Dahlias} = 4 + 7 = 11 $$\n\n3.  **Calculate the total number of flowers:**\n    Add the number of roses and dahlias together.\n    $$ \\text{Total} = \\text{Roses} + \\text{Dahlias} $$\n    $$ \\text{Total} = 4 + 11 = 15 $$\n\nThere are",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA L4",
+  "seconds": 343.87
+}

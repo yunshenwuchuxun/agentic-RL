@@ -1,0 +1,2599 @@
+{
+  "algorithm": "pytrio-jev",
+  "run_id": "20261126-160740-3d13bc",
+  "checkpoint": "runs/pytrio-jev/20261126-131614-6fcd99",
+  "remote_path": "runs/heldout/pytrio-jev/20261126-160740-3d13bc",
+  "dataset": "LocalLLaMA/typed-decisions",
+  "dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "eval_dataset": "LocalLLaMA/typed-decisions",
+  "eval_dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "dataset_config": "all",
+  "offset": 320,
+  "size": 40,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "security_incidents_000024",
+    "security_incidents_000025",
+    "security_incidents_000026",
+    "security_incidents_000027",
+    "security_incidents_000028",
+    "security_incidents_000029",
+    "security_incidents_000030",
+    "security_incidents_000031",
+    "security_incidents_000032",
+    "security_incidents_000033",
+    "security_incidents_000034",
+    "security_incidents_000035",
+    "security_incidents_000036",
+    "security_incidents_000037",
+    "security_incidents_000038",
+    "security_incidents_000039",
+    "security_incidents_000040",
+    "security_incidents_000041",
+    "security_incidents_000042",
+    "security_incidents_000043",
+    "security_incidents_000044",
+    "security_incidents_000045",
+    "security_incidents_000046",
+    "security_incidents_000047",
+    "security_incidents_000048",
+    "security_incidents_000049",
+    "security_incidents_000050",
+    "security_incidents_000051",
+    "security_incidents_000052",
+    "security_incidents_000053",
+    "security_incidents_000054",
+    "security_incidents_000055",
+    "security_incidents_000056",
+    "security_incidents_000057",
+    "security_incidents_000058",
+    "security_incidents_000059",
+    "security_incidents_000060",
+    "security_incidents_000061",
+    "security_incidents_000062",
+    "security_incidents_000063"
+  ],
+  "eval_before": {
+    "correct": 95,
+    "total": 200,
+    "examples": [
+      {
+        "id": "security_incidents_000024",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "0",
+              "Negligible: no access to anything sensitive."
+            ],
+            "reference": [
+              "3",
+              "High: access to production, secrets or customer data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "security_incidents_000025",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "true",
+              "Yes"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "0",
+              "Negligible: no access to anything sensitive."
+            ],
+            "reference": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "3",
+              "Critical; requires action within the same day."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "security_incidents_000026",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "0",
+              "Negligible: no access to anything sensitive."
+            ],
+            "reference": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.726260781288147
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5296330451965332
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.41209301352500916
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7724196314811707
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.551646888256073
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5600989460945129
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7158129215240479
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6130152940750122
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4272071421146393
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5664295554161072
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5107986927032471
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4963695704936981
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9626731276512146
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5649715662002563
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5140527486801147
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4290234446525574
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9626731276512146
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6810910105705261
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.41239482164382935
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.388557493686676
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9324532747268677
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6081381440162659
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.3882506191730499
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4437805116176605
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9149009585380554
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5117968320846558
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5155837535858154
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5288089513778687
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.45482632517814636
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7787674069404602
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6181320548057556
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6854873895645142
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6896504163742065
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.45703157782554626
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.893309473991394
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8335245251655579
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.555896520614624
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4489383101463318
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7991545796394348
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.483571857213974
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.41771388053894043
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9149009585380554
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5199098587036133
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.41367673873901367
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4527646601200104
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8183765411376953
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6450686454772949
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.42442843317985535
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6303518414497375
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5018095970153809
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4582083225250244
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.946596622467041
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5178719162940979
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.4462570250034332
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5212252736091614
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6869430541992188
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6866421103477478
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.49066296219825745
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.763725757598877
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.8284295201301575
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.48028451204299927
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5637559294700623
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.563849687576294
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.3938402235507965
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9149009585380554
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.49297279119491577
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.4972072243690491
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5015366077423096
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7351419925689697
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.4561794102191925
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4615040719509125
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.612029492855072
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5029503703117371
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.49021854996681213
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9399133324623108
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6277474761009216
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.600356936454773
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.43413129448890686
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.3755444884300232
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7974272966384888
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4802553057670593
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7071162462234497
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5784128904342651
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.47838500142097473
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5881471633911133
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5536496043205261
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5371408462524414
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.893309473991394
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6012805700302124
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5785087943077087
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5603136420249939
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.48640990257263184
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7705398201942444
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5955413579940796
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.893309473991394
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6917965412139893
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6154256463050842
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.40344083309173584
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5431959629058838
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6373445987701416
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5431527495384216
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.893309473991394
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5929564237594604
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6029770970344543
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.48908647894859314
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5872665643692017
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6714937090873718
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.452847421169281
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5355124473571777
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6802771687507629
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.44283607602119446
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.7011284232139587
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5156659483909607
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4395076632499695
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7167232036590576
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.34126192331314087
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4820862114429474
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.9399133324623108
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5385157465934753
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6835750341415405
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.54781574010849
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.7781471610069275
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7708281874656677
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6606078147888184
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.7356840968132019
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.41730886697769165
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5289887189865112
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7478877902030945
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6754271388053894
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.46909886598587036
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.4240044951438904
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6393830180168152
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.47326773405075073
+        }
+      ]
+    ],
+    "mean_confidence": 0.6253565014898776,
+    "mean_negative_log_likelihood": 1.749610957428813
+  },
+  "eval_after": {
+    "correct": 137,
+    "total": 200,
+    "examples": [
+      {
+        "id": "security_incidents_000024",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "3",
+              "High: access to production, secrets or customer data."
+            ],
+            "reference": [
+              "3",
+              "High: access to production, secrets or customer data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "security_incidents_000025",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "true",
+              "Yes"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ],
+            "reference": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "3",
+              "Critical; requires action within the same day."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "security_incidents_000026",
+        "decisions": [
+          {
+            "field": "credential_compromise",
+            "selected": [
+              "true",
+              "Yes"
+            ],
+            "reference": [
+              "false",
+              "No"
+            ]
+          },
+          {
+            "field": "disposition",
+            "selected": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ],
+            "reference": [
+              "investigate",
+              "Warrants an analyst opening an investigation."
+            ]
+          },
+          {
+            "field": "severity",
+            "selected": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ],
+            "reference": [
+              "2",
+              "Moderate: access to internal systems or non-public data."
+            ]
+          },
+          {
+            "field": "true_positive",
+            "selected": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ],
+            "reference": [
+              "true",
+              "The underlying behaviour is malicious or unauthorised."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7282443642616272
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6225581765174866
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5231900811195374
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6843999028205872
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7885682582855225
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5535821318626404
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7402003407478333
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6816255450248718
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5510400533676147
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6108404397964478
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7737301588058472
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.49353325366973877
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6386432647705078
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.9106522798538208
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6007968187332153
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5161464214324951
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.644460141658783
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.42720144987106323
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6405212879180908
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.4393964409828186
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5411324501037598
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5869764685630798
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7738674283027649
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4815993905067444
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5534176230430603
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.8032006621360779
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.544394314289093
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8483893871307373
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7107102274894714
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6283616423606873
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6055118441581726
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5535134673118591
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.43427884578704834
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6162121891975403
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6222087740898132
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4883279800415039
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.576593279838562
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6497763395309448
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4618946313858032
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6940243244171143
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7293144464492798
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5674502849578857
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6046189665794373
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.4416876435279846
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.44885241985321045
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6144269704818726
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6104037761688232
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.47258055210113525
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7890154719352722
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.8052104711532593
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5610446929931641
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.7861496806144714
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6398582458496094
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.593745231628418
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.6476287245750427
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5402726531028748
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.49241042137145996
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6401110887527466
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6039604544639587
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5170798301696777
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8203397989273071
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6076827645301819
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5683677792549133
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6940243244171143
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6971909403800964
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5228084921836853
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5543684363365173
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6335640549659729
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.41945555806159973
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6136953830718994
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.7786937355995178
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5819664597511292
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8154296875
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6532227993011475
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5771828293800354
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7885845303535461
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7656144499778748
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5719722509384155
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5508331060409546
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.41272836923599243
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4521150588989258
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7237116098403931
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.6343328356742859
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.662822961807251
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.8069739937782288
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.47762802243232727
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5314011573791504
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7843428254127502
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5795918703079224
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6041949987411499
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5460498332977295
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5067036747932434
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4412011504173279
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6118636727333069
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.5926328301429749
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5157256126403809
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.7942495942115784
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5678126811981201
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5938491821289062
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.7404321432113647
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.858797013759613
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6041951775550842
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5495368838310242
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.4593876600265503
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4407222270965576
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6183879971504211
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.6821105480194092
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4819023609161377
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.5214464068412781
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7198386788368225
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.3738058805465698
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "disposition",
+          "correct": false,
+          "confidence": 0.552283525466919
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.8133167028427124
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.48086869716644287
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.6824132204055786
+        },
+        {
+          "field": "severity",
+          "correct": false,
+          "confidence": 0.7182119488716125
+        },
+        {
+          "field": "true_positive",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.607997477054596
+        }
+      ],
+      [
+        {
+          "field": "credential_compromise",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "disposition",
+          "correct": true,
+          "confidence": 0.5527217984199524
+        },
+        {
+          "field": "severity",
+          "correct": true,
+          "confidence": 0.5949819684028625
+        },
+        {
+          "field": "true_positive",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4817134737968445
+        }
+      ]
+    ],
+    "mean_confidence": 0.6397628924250602,
+    "mean_negative_log_likelihood": 0.7173810663819313
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L40S",
+  "seconds": 30.9
+}

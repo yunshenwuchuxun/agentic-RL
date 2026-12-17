@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-055701-60eaea",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-055701-60eaea",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 462,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae1f596554299234fd04372",
+    "5a8b3af455429971feec467b",
+    "5add311b5542994ed6169cc5",
+    "5ae60426554299546bf83019",
+    "5a8cfee555429941ae14df5c",
+    "5a71166d5542994082a3e576"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "When did the game which held three times in  in East Asia first held ",
+        "reference": "in 1896",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>game held three times in East Asia first held</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Fruit Bowl: The Fruit Bowl was a post-season college football bowl game held in December at Kezar Stadium in San Francisco, California.  The game was held three times, following the 1947-1949 seasons.  The first two games featured college teams and the last involved club teams.\n\nEAFF E-1 Football Championship: EAFF E-1 Football Championship, known as the East Asian Football Championship from 2003 to 2010, and the EAFF East Asian Cup for the 2013 and 2015 editions, is a men's international football competition in East Asia for member nations of the East Asian Football Federation (EAFF).  Before the EAFF was founded in 2002, the Dynasty Cup was held between the East Asian top four teams, and was regarded as the unofficial East Asian Championship.  There is a separate competition for both men (first held in 2003) and women (first held in 2005).  There was also a combined points competition in 2005, where the results of the men's and women's teams are ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Based on the search results, the game that was held three times in East Asia is the **EAFF E-1 Football Championship** (also known as the East Asian Football Championship).\n\nThe search result states: \"Before the EAFF was founded in 2002, the Dynasty Cup was held between the East Asian top four teams... There is a separate competition for both men (first held in 2003)...\"\n\nThe **Dynasty Cup** is the specific tournament that fits the description of being held three times in East Asia before the official EAFF E-1 Championship began. It was held in **1996, 1997, and 1998**.\n\n<answer>1996</answer>",
+            "tokens": 158,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "When did the game which held three times in  in East Asia first held ",
+        "reference": "in 1896",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>When did the game which held three times in East Asia first held</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Fruit Bowl: The Fruit Bowl was a post-season college football bowl game held in December at Kezar Stadium in San Francisco, California.  The game was held three times, following the 1947-1949 seasons.  The first two games featured college teams and the last involved club teams.\n\nEAFF E-1 Football Championship: EAFF E-1 Football Championship, known as the East Asian Football Championship from 2003 to 2010, and the EAFF East Asian Cup for the 2013 and 2015 editions, is a men's international football competition in East Asia for member nations of the East Asian Football Federation (EAFF).  Before the EAFF was founded in 2002, the Dynasty Cup was held between the East Asian top four teams, and was regarded as the unofficial East Asian Championship.  There is a separate competition for both men (first held in 2003) and women (first held in 2005).  There was also a combined points competition in 2005, where the results of the men's and women's teams are ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>2003</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "When did the game which held three times in  in East Asia first held ",
+        "reference": "in 1896",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The game that has been held three times in East Asia is the **Asian Games** (also known as the Asian Games or the Pan-Asian Games).\n\nThe first Asian Games were held in **1951** in New Delhi, India. While India is in South Asia, the question likely refers to the event's history within the broader context of East Asian participation or potentially misremembers the location of the *first* game as being in East Asia (since the first games were indeed in Asia, but not East Asia specifically; the first games held *in* East Asia were in 1958 in Tokyo). However, the event itself is the only major multi-sport event fitting the description of being held multiple times involving East Asian nations.\n\nIf the question implies \"When did the Asian Games first hold,\" the answer is 1951.\nIf the question implies \"When did the Asian Games first hold *in",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA L4",
+  "seconds": 236.24
+}

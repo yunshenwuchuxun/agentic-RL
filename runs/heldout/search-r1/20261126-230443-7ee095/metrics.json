@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-230443-7ee095",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-230443-7ee095",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 264,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adea9ea55429939a52fe934",
+    "5a7caae75542996dd594b971",
+    "5ac01bb8554299012d1db5a6",
+    "5abc3a65554299700f9d782d",
+    "5ae3ff575542995dadf242aa",
+    "5a89fb525542993b751ca9d6"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "What was the name of the fanzine that interviewed the Sex Pistols bassist when he was in the band \"The Flowers of Romance?\"",
+        "reference": "SKUM",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Sex Pistols bassist Flowers of Romance fanzine interview</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Flowers of Romance (band): The Flowers of Romance were an early punk band, formed in mid-1976 by Jo Faull and Sarah Hall.  The band never played live or released any recordings, and, like London SS and Masters of the Backside, are more famed for the number of band members that later became well known, including: Sid Vicious of the Sex Pistols, Keith Levene (an early member of The Clash and later of Public Image Ltd) and Palmolive and Viv Albertine, who went on to play in The Slits.  Despite never playing live, they were interviewed by a fanzine named \"SKUM\", in which Sid Vicious proclaimed \"I'll just be the yob that I am now\".\n\nBodies (Sex Pistols song): \"Bodies\" is a Sex Pistols song about the shock of abortion from the 1977 album \"Never Mind the Bollocks, Here's the Sex Pistols\".  The lyrics contain very graphic imagery about a terminated fetus and feature a great deal of profanity for the time: the third and final verse begins with a couplet in which the word \"fuck\" is repeated five times in rapid succession.  Along with the later \"Belsen Was a Gas,\" it is probably the most graphic and controversial Sex Pistols song in both its subject matter and style.  Musically, it is also the fastest and heaviest song in the Sex Pistols canon — characterized by thudding drums, droning buzzsaw guitar, a",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>SKUM</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What was the name of the fanzine that interviewed the Sex Pistols bassist when he was in the band \"The Flowers of Romance?\"",
+        "reference": "SKUM",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>fanazine interviewed Sex Pistols bassist Flowers of Romance</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Flowers of Romance (band): The Flowers of Romance were an early punk band, formed in mid-1976 by Jo Faull and Sarah Hall.  The band never played live or released any recordings, and, like London SS and Masters of the Backside, are more famed for the number of band members that later became well known, including: Sid Vicious of the Sex Pistols, Keith Levene (an early member of The Clash and later of Public Image Ltd) and Palmolive and Viv Albertine, who went on to play in The Slits.  Despite never playing live, they were interviewed by a fanzine named \"SKUM\", in which Sid Vicious proclaimed \"I'll just be the yob that I am now\".\n\nBodies (Sex Pistols song): \"Bodies\" is a Sex Pistols song about the shock of abortion from the 1977 album \"Never Mind the Bollocks, Here's the Sex Pistols\".  The lyrics contain very graphic imagery about a terminated fetus and feature a great deal of profanity for the time: the third and final verse begins with a couplet in which the word \"fuck\" is repeated five times in rapid succession.  Along with the later \"Belsen Was a Gas,\" it is probably the most graphic and controversial Sex Pistols song in both its subject matter and style.  Musically, it is also the fastest and heaviest song in the Sex Pistols canon — characterized by thudding drums, droning buzzsaw guitar, a",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>SKUM</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What was the name of the fanzine that interviewed the Sex Pistols bassist when he was in the band \"The Flowers of Romance?\"",
+        "reference": "SKUM",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The fanzine that interviewed the Sex Pistols bassist, Steve Jones, when he was in the band \"The Flowers of Romance\" (a short-lived side project formed in 1975), was **Zoo**.\n\nThe interview, titled \"The Flowers of Romance,\" was published in the October 1975 issue of *Zoo* magazine. It is one of the most famous interviews in punk history, as it captured Jones shortly before the band dissolved and the Sex Pistols were formed.\n\n<answer>Zoo</answer>",
+            "tokens": 114,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 174.19
+}

@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261126-153746-ff3df4",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261126-153746-ff3df4",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 26,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "43b2c24727802a1c39e04506803752ec2e9f26cf3e894cb21b1c78188365d240",
+    "4b21e8a399668c636de5129d98d9e97e0683f311dff045f4a42e0fd2cb824094",
+    "d24440763988694e30a619e1d7b2374adaa0d5edad6d3b3c24753f6aa9d44c64",
+    "b41cc7b74e66b5972a8575426d0318010c05db8ff7a0549c27e9f99610ceec7b",
+    "d48d64857c030e034f71da94f5e35cff47fb2a5ccd1fb851966e89a2659bb45d",
+    "2e203ecfb155ce3e67c787a3b80cb06953260d5b4373623abc67d5aa14c07490",
+    "af4f388da257aab7d2fb5431b03949fa119570d13bdffdb0bf8745795f4d39bc",
+    "885eb87ff9b444b18bec23cd44d86a1853cfc80ffdc6b382cd1aa72fc301e972"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. One pair of shorts costs $16.50. One pair of pants costs $22.50 and one pair of shoes costs $42. How many dollars did Mishka spend on all the clothing items?",
+        "reference": "3 * (16.50 + 22.50 + 42) = $<<3*(16.50+22.50+42)=243>>243\nMishka spent $243 on clothing.\n#### 243",
+        "answer": "To find the total amount Mishka spent, we need to calculate the cost for each type of item and then sum them up.\n\n1.  **Shorts**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $16.50\n    *   Total cost for shorts: $3 \\times 16.50 = 49.50$\n\n2.  **Pants**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $22.50\n    *   Total cost for pants: $3 \\times 22.50 = 67.50$\n\n3.  **Shoes**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $42.00\n    *   Total cost for shoes: $3 \\times 42.00 = 126.00$\n\n4.  **Total Cost**:\n    *   Sum: $49.50 + 67.50 + 126.00$\n    *   $49.50 + 67.50 = 117.00$\n    *   $117.00 + 126.00 = 243.00$\n\nThe total amount spent is 243.\n\n\\boxed{243}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice cream with 15 servings of ice cream per carton at a cost of $4.00 per carton.  After 60 days, how much will she spend on ice cream?",
+        "reference": "Each container of ice cream has 15 servings and she eats 1 serving a night so after 60 days she will need 60/15 = 4 containers of ice cream\nIf each carton costs $4.00 and she needs 4 containers then it will cost her 4*4 = $<<4*4=16.00>>16.00\n#### 16",
+        "answer": "To find the total cost, we first determine the total number of servings Cynthia needs over 60 days.\nShe eats 1 serving per night for 60 days:\n$$ \\text{Total servings} = 60 \\text{ days} \\times 1 \\text{ serving/day} = 60 \\text{ servings} $$\n\nNext, we determine how many cartons she needs. Each carton contains 15 servings:\n$$ \\text{Number of cartons} = \\frac{60 \\text{ servings}}{15 \\text{ servings/carton}} = 4 \\text{ cartons} $$\n\nFinally, we calculate the total cost. Each carton costs $4.00:\n$$ \\text{Total cost} = 4 \\text{ cartons} \\times \\$4.00/\\text{carton} = \\$16.00 $$\n\nThe numerical answer is 16.\n\n\\boxed{16}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Henry made two stops during his 60-mile bike trip. He first stopped after 20 miles. His second stop was 15 miles before the end of the trip. How many miles did he travel between his first and second stops?",
+        "reference": "He traveled 20 miles + 15 miles = <<20+15=35>>35 miles not counting the distance between stops.\nHenry traveled 60 miles - 35 miles = <<60-35=25>>25 miles between his first and second stop.\n#### 25",
+        "answer": "To find the distance Henry traveled between his first and second stops, let's break down the trip:\n\n1.  **Total trip distance**: 60 miles.\n2.  **First stop**: After 20 miles.\n    *   Distance traveled before the first stop = 20 miles.\n3.  **Second stop**: 15 miles before the end of the trip.\n    *   Distance traveled before the second stop = Total distance - Distance remaining = $60 - 15 = 45$ miles.\n4.  **Distance between stops**:\n    *   Subtract the distance of the first stop from the distance of the second stop.\n    *   $45 \\text{ miles} - 20 \\text{ miles} = 25 \\text{ miles}$.\n\n\\boxed{25}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Mishka bought 3 pairs of shorts, 3 pairs of pants, and 3 pairs of shoes. One pair of shorts costs $16.50. One pair of pants costs $22.50 and one pair of shoes costs $42. How many dollars did Mishka spend on all the clothing items?",
+        "reference": "3 * (16.50 + 22.50 + 42) = $<<3*(16.50+22.50+42)=243>>243\nMishka spent $243 on clothing.\n#### 243",
+        "answer": "To find the total amount Mishka spent, we need to calculate the cost for each type of item and then sum them up.\n\n1.  **Shorts**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $16.50\n    *   Total cost for shorts: $3 \\times 16.50 = 49.50$\n\n2.  **Pants**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $22.50\n    *   Total cost for pants: $3 \\times 22.50 = 67.50$\n\n3.  **Shoes**:\n    *   Quantity: 3 pairs\n    *   Price per pair: $42.00\n    *   Total cost for shoes: $3 \\times 42.00 = 126.00$\n\n4.  **Total Cost**:\n    *   Sum of all costs: $49.50 + 67.50 + 126.00$\n    *   $49.50 + 67.50 = 117.00$\n    *   $117.00 + 126.00 = 243.00$\n\nMishka spent a total of 243 dollars.\n\n\\boxed{243}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Cynthia eats one serving of ice cream every night.  She buys cartons of ice cream with 15 servings of ice cream per carton at a cost of $4.00 per carton.  After 60 days, how much will she spend on ice cream?",
+        "reference": "Each container of ice cream has 15 servings and she eats 1 serving a night so after 60 days she will need 60/15 = 4 containers of ice cream\nIf each carton costs $4.00 and she needs 4 containers then it will cost her 4*4 = $<<4*4=16.00>>16.00\n#### 16",
+        "answer": "To find the total cost, we need to determine the total number of servings Cynthia eats and then divide by the number of servings per carton to find the number of cartons needed.\n\n1.  **Calculate total servings needed:**\n    Cynthia eats 1 serving per night for 60 days.\n    Total servings = $1 \\text{ serving/night} \\times 60 \\text{ nights} = 60 \\text{ servings}$.\n\n2.  **Calculate the number of cartons needed:**\n    Each carton contains 15 servings.\n    Number of cartons = $\\frac{\\text{Total servings}}{\\text{Servings per carton}} = \\frac{60}{15} = 4 \\text{ cartons}$.\n\n3.  **Calculate the total cost:**\n    The cost per carton is $4.00.\n    Total cost = $4 \\text{ cartons} \\times \\$4.00/\\text{carton} = \\$16.00$.\n\nThe numerical answer is 16.\n\n\\boxed{16}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Henry made two stops during his 60-mile bike trip. He first stopped after 20 miles. His second stop was 15 miles before the end of the trip. How many miles did he travel between his first and second stops?",
+        "reference": "He traveled 20 miles + 15 miles = <<20+15=35>>35 miles not counting the distance between stops.\nHenry traveled 60 miles - 35 miles = <<60-35=25>>25 miles between his first and second stop.\n#### 25",
+        "answer": "To find the distance Henry traveled between his first and second stops, let's break down the trip:\n\n1.  **Total trip distance**: 60 miles.\n2.  **First stop location**: He stopped after 20 miles. So, the distance from the start to the first stop is 20 miles.\n3.  **Second stop location**: His second stop was 15 miles before the end of the trip.\n    *   Distance from the start to the second stop = Total distance - Distance remaining\n    *   Distance to second stop = $60 - 15 = 45$ miles.\n4.  **Distance between stops**: This is the difference between the location of the second stop and the first stop.\n    *   Distance between stops = (Distance to second stop) - (Distance to first stop)\n    *   Distance between stops = $45 - 20 = 25$ miles.\n\n\\boxed{25}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 232.18
+}

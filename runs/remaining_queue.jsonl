@@ -1,0 +1,14 @@
+{"task": "opsd", "status": "saved", "remote_path": "runs/opsd/20261126-142440-1aa73f", "credits_before": "4.69000000", "credits_after": "4.78000000", "finished_at": "2026-11-26T22:27:06.484443+08:00"}
+{"task": "general-opd", "status": "saved", "remote_path": "runs/general-opd/20261126-142714-9d9074", "credits_before": "4.78000000", "credits_after": "4.81000000", "finished_at": "2026-11-26T22:29:46.966066+08:00"}
+{"task": "medical-opd", "status": "saved", "remote_path": "runs/medical-opd/20261126-142954-a1fe01", "credits_before": "4.81000000", "credits_after": "4.84000000", "finished_at": "2026-11-26T22:32:06.062257+08:00"}
+{"task": "vision-grpo", "status": "failed", "remote_path": null, "credits_before": "4.84000000", "credits_after": "4.84000000", "finished_at": "2026-11-26T22:32:27.211885+08:00"}
+{"task": "alfworld", "status": "failed", "remote_path": null, "credits_before": "4.84000000", "credits_after": "4.84000000", "finished_at": "2026-11-26T22:32:35.492357+08:00"}
+{"task": "tempo", "status": "failed", "remote_path": null, "credits_before": "4.86000000", "credits_after": "4.86000000", "finished_at": "2026-11-26T22:32:43.568923+08:00"}
+{"task": "agentopsd", "status": "saved", "remote_path": "runs/agentopsd/20261126-143327-862869", "credits_before": "4.86000000", "credits_after": "4.93000000", "finished_at": "2026-11-26T22:37:32.900581+08:00"}
+{"task": "spec-o3", "status": "failed", "remote_path": null, "credits_before": "4.93000000", "credits_after": "4.93000000", "finished_at": "2026-11-26T22:38:54.799564+08:00"}
+{"task": "tournament-grpo", "status": "saved", "remote_path": "runs/tournament-grpo/20261126-143902-343f35", "credits_before": "4.93000000", "credits_after": "5.01000000", "finished_at": "2026-11-26T22:42:42.246676+08:00"}
+{"task": "vision-grpo", "status": "failed", "remote_path": null, "credits_before": "5.01000000", "credits_after": "5.20000000", "finished_at": "2026-11-26T22:47:39.274651+08:00"}
+{"task": "alfworld", "status": "saved", "remote_path": "runs/alfworld/20261126-144747-195d80", "credits_before": "5.20000000", "credits_after": "5.32000000", "finished_at": "2026-11-26T22:51:08.238031+08:00"}
+{"task": "tempo", "status": "saved", "remote_path": "runs/tempo/20261126-145115-a9c80d", "credits_before": "5.32000000", "credits_after": "5.35000000", "finished_at": "2026-11-26T22:53:18.732376+08:00"}
+{"task": "spec-o3", "status": "saved", "remote_path": "runs/spec-o3/20261126-145326-6223f8", "credits_before": "5.35000000", "credits_after": "5.82000000", "finished_at": "2026-11-26T23:05:04.602537+08:00"}
+{"task": "vision-grpo", "status": "saved", "remote_path": "runs/vision-grpo/20261126-150531-a85589", "credits_before": "5.89000000", "credits_after": "6.00000000", "finished_at": "2026-11-26T23:11:09.118940+08:00"}

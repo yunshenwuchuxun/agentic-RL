@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261126-210826-c3df84",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261126-210826-c3df84",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 138,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "b1d6f8eda92424dbad56ea3ac1a4b426d51213dc8b3c603478c6de0e7bb18f1d",
+    "dceb7c73dd545bc71d850af9a921d77f290b8db70a1ea173bf9d544beaa0352c",
+    "09a8532e00e3cd9a41779c00b791730f72848bf57e0ea9e380ad034816e7ec31",
+    "cdf3f31e007929771fb5edba6a762f04b0e92ca5416c600cf6e12a9eb428ffac",
+    "e522e401478c016a78b37a5ccb26307ccd8760480518f38d1592fa053a752f11",
+    "a608c8d1fbc71901591609cfecd2842568542d571d81a4fb16ad09a9bc313762",
+    "8f2ecd574d8c8738ec87b6ba3a3af24f9cbf35d832733c98e65546f7ee59725d",
+    "804b6b67ebebc7e3ba16a757d89887fa4dde70770d585a846d498e0906396878"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 0,
+    "examples": [
+      {
+        "question": "Mark took a test yesterday that consisted of 75 questions. He completed the test at a rate of 5 questions per hour. Today, he took another test of 100 questions at the same rate. If Mark had 8 hours to complete the first test and 6 hours to complete the second one, how many questions did he leave incomplete?",
+        "reference": "Questions Mark completed in yesterday’s test: 5*8 = <<5*8=40>>40.\nQuestions Mark completed in today’s test: 5*6 = <<5*6=30>>30.\nQuestions Mark left incomplete in yesterday’s test: 75-40 = <<75-40=35>>35\nQuestions Mark left incomplete in today's test: 100-30 = <<100-30=70>>70\nMissed questions in total 35+70 = <<35+70=105>>105.\n#### 105",
+        "answer": "To find the number of incomplete questions, we need to calculate how many questions Mark completed in each test and subtract that from the total number of questions in each test.\n\n**Step 1: Analyze the first test.**\n- Total questions: 75\n- Rate: 5 questions per hour\n- Time available: 8 hours\n- Questions completed: $5 \\text{ questions/hour} \\times 8 \\text{ hours} = 40$ questions.\n- Questions left incomplete: $75 - 40 = 35$.\n\n**Step 2: Analyze the second test.**\n- Total questions: 100\n- Rate: 5 questions per hour\n- Time available: 6 hours\n- Questions completed: $5 \\text{ questions/hour} \\times 6 \\text{ hours} = 30$ questions.\n- Questions left incomplete: $100 - 30 = 70$.\n\n**Step 3: Calculate the total incomplete questions.**\n- Total incomplete = (Incomplete from first test) + (Incomplete from second test)\n- Total incomplete = $35 + 70 = 105$.\n\n\\boxed{105}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "In a candy machine, there are 22 more than four times the number of pink gumballs as there are blue gumballs. If there are 12 blue gumballs how many pink ones are there?",
+        "reference": "Four times the number of blue gumballs is 12*4=<<12*4=48>>48 gumballs\nThere are 48+22=<<48+22=70>>70 pink gumballs\n#### 70",
+        "answer": "Let $B$ be the number of blue gumballs and $P$ be the number of pink gumballs.\n\nWe are given:\n1. There are 12 blue gumballs: $B = 12$.\n2. The number of pink gumballs is 22 more than four times the number of blue gumballs: $P = 4B + 22$.\n\nSubstitute the value of $B$ into the equation:\n$$P = 4(12) + 22$$\n$$P = 48 + 22$$\n$$P = 70$$\n\nThere are 70 pink gumballs.\n\n\\boxed{70}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Of the 20 available cars for rent, 12 are automatic cars, 4 are manual cars, and the rest are semi-automatic. What percentage of the cars are semi-automatic?",
+        "reference": "12 + 4 = <<12+4=16>>16 cars are either automatic or manual.\nSo, 20 - 16 = <<20-16=4>>4 cars are semi-automatic.\nTherefore, the percentage of semi-automatic cars is 4/20 x 100% = 20%.\n#### 20",
+        "answer": "To find the percentage of semi-automatic cars, follow these steps:\n\n1.  **Identify the total number of cars**: The problem states there are 20 available cars.\n2.  **Identify the number of automatic and manual cars**:\n    *   Automatic cars: 12\n    *   Manual cars: 4\n3.  **Calculate the number of semi-automatic cars**:\n    *   Semi-automatic cars = Total cars - (Automatic cars + Manual cars)\n    *   Semi-automatic cars = $20 - (12 + 4)$\n    *   Semi-automatic cars = $20 - 16 = 4$\n4.  **Calculate the percentage**:\n    *   Percentage = $(\\frac{\\text{Number of semi-automatic cars}}{\\text{Total number of cars}}) \\times 100$\n    *   Percentage = $(\\frac{4}{20}) \\times 100$\n    *   Percentage = $0.2 \\times 100 = 20$\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Mark took a test yesterday that consisted of 75 questions. He completed the test at a rate of 5 questions per hour. Today, he took another test of 100 questions at the same rate. If Mark had 8 hours to complete the first test and 6 hours to complete the second one, how many questions did he leave incomplete?",
+        "reference": "Questions Mark completed in yesterday’s test: 5*8 = <<5*8=40>>40.\nQuestions Mark completed in today’s test: 5*6 = <<5*6=30>>30.\nQuestions Mark left incomplete in yesterday’s test: 75-40 = <<75-40=35>>35\nQuestions Mark left incomplete in today's test: 100-30 = <<100-30=70>>70\nMissed questions in total 35+70 = <<35+70=105>>105.\n#### 105",
+        "answer": "To find the number of questions Mark left incomplete, we need to calculate how many questions he actually answered in each test and subtract that from the total number of questions in each test.\n\n**Step 1: Calculate the number of questions completed in the first test.**\n*   Total questions in the first test: 75\n*   Rate of completion: 5 questions per hour\n*   Time available: 8 hours\n*   Questions completed = Rate $\\times$ Time = $5 \\times 8 = 40$ questions.\n*   Since 40 is less than 75, he did not finish the test.\n*   Questions left incomplete in the first test = Total - Completed = $75 - 40 = 35$.\n\n**Step 2: Calculate the number of questions completed in the second test.**\n*   Total questions in the second test: 100\n*   Rate of completion: 5 questions per hour\n*   Time available: 6 hours\n*   Questions completed = Rate $\\times$ Time = $5 \\times 6 = 30$ questions.\n*   Since 30 is less than 100, he did not finish the test.\n*   Questions left incomplete in the second test = Total - Completed = $100 - 30 = 70$.\n\n**Step 3: Calculate the total number of questions left incomplete.**\n*   Total incomplete = Incomplete from Test 1 + Incomplete from Test 2\n*   Total incomplete = $35 + 70 = 105$.\n\n\\boxed{105}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "In a candy machine, there are 22 more than four times the number of pink gumballs as there are blue gumballs. If there are 12 blue gumballs how many pink ones are there?",
+        "reference": "Four times the number of blue gumballs is 12*4=<<12*4=48>>48 gumballs\nThere are 48+22=<<48+22=70>>70 pink gumballs\n#### 70",
+        "answer": "Let $B$ be the number of blue gumballs and $P$ be the number of pink gumballs.\n\nFrom the problem, we are given:\n1. There are 12 blue gumballs: $B = 12$.\n2. The number of pink gumballs is 22 more than four times the number of blue gumballs: $P = 4B + 22$.\n\nNow, substitute the value of $B$ into the equation for $P$:\n$$P = 4(12) + 22$$\n$$P = 48 + 22$$\n$$P = 70$$\n\nThere are 70 pink gumballs.\n\n\\boxed{70}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Of the 20 available cars for rent, 12 are automatic cars, 4 are manual cars, and the rest are semi-automatic. What percentage of the cars are semi-automatic?",
+        "reference": "12 + 4 = <<12+4=16>>16 cars are either automatic or manual.\nSo, 20 - 16 = <<20-16=4>>4 cars are semi-automatic.\nTherefore, the percentage of semi-automatic cars is 4/20 x 100% = 20%.\n#### 20",
+        "answer": "To find the percentage of semi-automatic cars, we first need to determine the total number of cars and the number of semi-automatic cars.\n\n1.  **Identify the given numbers:**\n    *   Total cars = 20\n    *   Automatic cars = 12\n    *   Manual cars = 4\n\n2.  **Calculate the number of semi-automatic cars:**\n    The problem states that the rest are semi-automatic.\n    $$ \\text{Semi-automatic cars} = \\text{Total cars} - (\\text{Automatic cars} + \\text{Manual cars}) $$\n    $$ \\text{Semi-automatic cars} = 20 - (12 + 4) $$\n    $$ \\text{Semi-automatic cars} = 20 - 16 = 4 $$\n\n3.  **Calculate the percentage:**\n    $$ \\text{Percentage} = \\left( \\frac{\\text{Number of semi-automatic cars}}{\\text{Total cars}} \\right) \\times 100 $$\n    $$ \\text{Percentage} = \\left( \\frac{4}{20} \\right) \\times 100 $$\n    $$ \\text{Percentage} = 0.2 \\times 100 = 20 $$\n\nThe percentage of semi-automatic cars is 20.\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 337.91
+}

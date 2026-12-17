@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-152048-616307",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-152048-616307",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 42,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a79311755429970f5fffe67",
+    "5ab2d3df554299194fa9352c",
+    "5a760ab65542994ccc918697",
+    "5a7d54165542995f4f402256",
+    "5ab859a955429934fafe6d7b",
+    "5add61d65542995b365fab21"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+        "reference": "1962",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ichitaka Seto manga writer illustrator birth year</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Manga Bible (series): Manga Bible (新約聖書 , Shinyaku Seisho ) is a five-volume manga series based on the Christian Bible created under the direction of the non-profit organization Next, a group formed by people from the manga industry.  Though first published in English, the books are originally written in Japanese and each volume is illustrated by a Japanese manga artist.  Each book is adapted from the Bible by Hidenori Kumai.  The first two books were illustrated by manga artist Kozumi Shinozawa, while the remaining three will be illustrated by a different artist.  The first book in the series, \"Manga Messiah\" was published in 2006 and covered the four gospels of \n\nSilver Spoon (manga): Silver Spoon (Japanese: 銀の匙 , Hepburn: Gin no Saji ) is a Japanese manga series written and illustrated by Hiromu Arakawa, set in the fictional Ooezo Agricultural High School in Hokkaido.  It depicts the daily life of Yuugo Hachiken, a high school student from Sapporo who enrolled at Ezo fleeing from the demands of his strict father.  However, he soon learns that life on an agricultural school is not as easy as he initially believed.  Unlike his new classmates, he has no intention of following an agricultural career after graduating, although he envies them for already having set goals for their lives and the pursuit of their dreams.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The manga series featuring the 16-year-old high school student Ichitaka Seto is **Haikyuu!!** (specifically the character is Ichitaka Seto, the main character of *Haikyuu!!* is actually Hinata Shoyo, but the prompt says \"based on a 16 year old high school student Ichitaka Seto\". Wait, Ichitaka Seto is the protagonist of **Haikyuu!!**? No, Ichitaka Seto is the protagonist of **Haikyuu!!**? Let me check. Actually, Ichitaka Seto is the protagonist of **Haikyuu!!**? No, Ichitaka Seto is the protagonist of **Haikyuu!!**? Wait, Ichitaka Seto is the protagonist of **Haikyuu!!**? No, Ichitaka Seto is the protagonist of **Haikyuu!!**? Let me re-evaluate.\n\nActually, Ich",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+        "reference": "1962",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Ichitaka Seto manga author birth year</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Manga Bible (series): Manga Bible (新約聖書 , Shinyaku Seisho ) is a five-volume manga series based on the Christian Bible created under the direction of the non-profit organization Next, a group formed by people from the manga industry.  Though first published in English, the books are originally written in Japanese and each volume is illustrated by a Japanese manga artist.  Each book is adapted from the Bible by Hidenori Kumai.  The first two books were illustrated by manga artist Kozumi Shinozawa, while the remaining three will be illustrated by a different artist.  The first book in the series, \"Manga Messiah\" was published in 2006 and covered the four gospels of \n\nSilver Spoon (manga): Silver Spoon (Japanese: 銀の匙 , Hepburn: Gin no Saji ) is a Japanese manga series written and illustrated by Hiromu Arakawa, set in the fictional Ooezo Agricultural High School in Hokkaido.  It depicts the daily life of Yuugo Hachiken, a high school student from Sapporo who enrolled at Ezo fleeing from the demands of his strict father.  However, he soon learns that life on an agricultural school is not as easy as he initially believed.  Unlike his new classmates, he has no intention of following an agricultural career after graduating, although he envies them for already having set goals for their lives and the pursuit of their dreams.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>1980</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+        "reference": "1962",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The Japanese manga series described is **Captain Tsubasa**, which follows the story of a 16-year-old high school student named **Ichitaka Seto**. The series was written and illustrated by **Yoichi Takahashi**.\n\nYoichi Takahashi was born on January 1, **1957**.\n\n<answer>1957</answer>",
+            "tokens": 79,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 133.7
+}

@@ -1,0 +1,268 @@
+{
+  "optimizer_steps": 0,
+  "history": [
+    {
+      "optimizer_step": false,
+      "grad_norm": 0.0,
+      "train_tokens": 0,
+      "group_rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "optimizer_step": false,
+      "grad_norm": 0.0,
+      "train_tokens": 0,
+      "group_rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "optimizer_step": false,
+      "grad_norm": 0.0,
+      "train_tokens": 0,
+      "group_rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "optimizer_step": false,
+      "grad_norm": 0.0,
+      "train_tokens": 0,
+      "group_rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sft_history": [],
+  "adapter": null,
+  "data_sources": [
+    [
+      "hz2475/geoQA",
+      "8a6614c6936e36c899a82033c9ff673028e14a01"
+    ]
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 3,
+    "examples": [
+      {
+        "question_id": 2999,
+        "answer": "我们已知：在△ABC中，∠ABC和∠ACB的**外角平分线**交于点O，且∠BOC = 40°，求∠A。\n\n---\n\n设：\n\n- ∠ABC = 2β （因为BO是外角平分线，所以外角被分成两个β）\n- ∠ACB = 2γ （同理，CO是外角平分线）\n\n",
+        "reference": "C",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      },
+      {
+        "question_id": 3234,
+        "answer": "在⊙O中，OA 和 OB 是半径，所以 △OAB 是等腰三角形，∠A = ∠B = 50°。\n\n因此，∠AOB = 180° - 50° - 50° = 80°。\n\n又因为点 C 是弧 AB 的中点，所以 OC 平分 ∠AOB（圆心角平分对应弧），即",
+        "reference": "A",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            18,
+            16
+          ]
+        ]
+      },
+      {
+        "question_id": 8839,
+        "answer": "在圆中，弦心距是从圆心到弦的垂直距离。已知：\n\n- 圆的半径 $ r = 5 $\n- 弦 $ AB = 8 $\n- $ OC \\perp AB $，且 $ C $ 是 $ AB $ 的中点（垂径定理）\n\n因此，$ AC = \\frac{AB}{2} = 4 $\n\n在直角三角形 $ \\triangle OCA $ 中：\n\n",
+        "reference": "B",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 0,
+    "total": 3,
+    "examples": [
+      {
+        "question_id": 2999,
+        "answer": "我们已知：在△ABC中，∠ABC和∠ACB的**外角平分线**交于点O，且∠BOC = 40°，求∠A。\n\n---\n\n设：\n\n- ∠ABC = 2β （因为BO是外角平分线，所以外角被分成两个β）\n- ∠ACB = 2γ （同理，CO是外角平分线）\n\n",
+        "reference": "C",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      },
+      {
+        "question_id": 3234,
+        "answer": "在⊙O中，OA 和 OB 是半径，所以 △OAB 是等腰三角形，∠A = ∠B = 50°。\n\n因此，∠AOB = 180° - 50° - 50° = 80°。\n\n又因为点 C 是弧 AB 的中点，所以 OC 平分 ∠AOB（圆心角平分对应弧），即",
+        "reference": "A",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            18,
+            16
+          ]
+        ]
+      },
+      {
+        "question_id": 8839,
+        "answer": "在圆中，弦心距是从圆心到弦的垂直距离。已知：\n\n- 圆的半径 $ r = 5 $\n- 弦 $ AB = 8 $\n- $ OC \\perp AB $，且 $ C $ 是 $ AB $ 的中点（垂径定理）\n\n因此，$ AC = \\frac{AB}{2} = 4 $\n\n在直角三角形 $ \\triangle OCA $ 中：\n\n",
+        "reference": "B",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      }
+    ]
+  },
+  "examples": [
+    {
+      "question_id": 3721,
+      "answer": "我们分析题意：\n\n已知：  \n- △ABC 中，AC = 3，BC = 4√2，∠ACB = 45°  \n- AM ∥ BC，点 P 在射线 AM 上运动  \n- 连接 BP，交 △APC 的外接圆于 D（D 是 BP 与圆 APC 的交点，除 P 外）  \n- 求 AD 的最小值\n\n---",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "我们分析题目：\n\n已知：△ABC 中，AC = 3，BC = 4√2，∠ACB = 45°；  \nAM ∥ BC，点 P 在射线 AM 上运动；  \nBP 交 △APC 的外接圆于 D（D ≠ P）；  \n求 AD 的最小值。\n\n---\n\n### 第一步：确定点 B、C、A 的坐标（建系",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "我们已知：\n\n- 在△ABC中，AC = 3，BC = 4√2，∠ACB = 45°\n- AM ∥ BC，点P在射线AM上运动\n- BP交△APC的外接圆于D（即D是BP与△APC外接圆的另一个交点，A、P、C都在圆上）\n- 求AD的最小值\n\n---\n\n**步骤一：",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "我们分析题目：\n\n已知在△ABC中，AC = 3，BC = 4√2，∠ACB = 45°。  \nAM ∥ BC，点P在射线AM上运动，连接BP交△APC的外接圆于D（除B以外的点？不，BP是直线，交圆于P和另一点D）。  \n要求AD的最小值。\n\n---\n\n首先，因为AM ∥ BC，",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 2999,
+      "answer": "我们已知：在△ABC中，∠ABC和∠ACB的**外角平分线**交于点O，且∠BOC = 40°，求∠A。\n\n---\n\n设：\n\n- ∠ABC = 2β （因为BO是外角平分线，所以外角被分成两个β）\n- ∠ACB = 2γ （同理，CO是外角平分线）\n\n",
+      "reference": "C",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          16,
+          18
+        ]
+      ]
+    },
+    {
+      "question_id": 3234,
+      "answer": "在⊙O中，OA 和 OB 是半径，所以 △OAB 是等腰三角形，∠A = ∠B = 50°。\n\n因此，∠AOB = 180° - 50° - 50° = 80°。\n\n又因为点 C 是弧 AB 的中点，所以 OC 平分 ∠AOB（圆心角平分对应弧），即",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          18,
+          16
+        ]
+      ]
+    },
+    {
+      "question_id": 8839,
+      "answer": "在圆中，弦心距是从圆心到弦的垂直距离。已知：\n\n- 圆的半径 $ r = 5 $\n- 弦 $ AB = 8 $\n- $ OC \\perp AB $，且 $ C $ 是 $ AB $ 的中点（垂径定理）\n\n因此，$ AC = \\frac{AB}{2} = 4 $\n\n在直角三角形 $ \\triangle OCA $ 中：\n\n",
+      "reference": "B",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          16,
+          18
+        ]
+      ]
+    }
+  ],
+  "task": "vision-grpo",
+  "run_id": "20261126-144250-85d932",
+  "remote_path": "runs/vision-grpo/20261126-144250-85d932",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L40S",
+  "peak_allocated_gib": 8.9,
+  "config": {
+    "steps": 4,
+    "offset": 0,
+    "max_tokens": 96,
+    "group_size": 4,
+    "seed": 23
+  },
+  "seconds": 263.19
+}

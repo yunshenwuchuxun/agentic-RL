@@ -1,0 +1,59 @@
+vision-grpo: $24.11 available; wall-time limit 1250s
+✓ Initialized. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-RRS2DHM1QrhN7r0EASQj9b
+✓ Created objects.
+├── ✓ Uploaded /Users/yunshen/code/agentic-RL/modal_labs.py
+├── ✓ Uploaded PythonPackage:grpo, PythonPackage:math_data, 
+│   PythonPackage:modal_runtime, PythonPackage:visual_policy, 
+│   PythonPackage:distillation
+└── ✓ Created Function run_visual.
+Loading Qwen/Qwen3.5-4B on NVIDIA L40S
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[1AFetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+[1AFetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 525.31it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+[1ALoading weights:   0%|          | 0/723 [00:00<?, ?it/s]
+[1ALoading weights:   0%|          | 1/723 [00:00<05:20,  2.25it/s]
+[1ALoading weights:   2%|▏         | 17/723 [00:00<00:17, 40.47it/s]
+[1ALoading weights:   4%|▍         | 32/723 [00:00<00:10, 66.79it/s]
+[1ALoading weights:   6%|▌         | 44/723 [00:00<00:09, 74.93it/s]
+[1ALoading weights:   8%|▊         | 58/723 [00:00<00:07, 85.69it/s]
+[1ALoading weights:  11%|█         | 76/723 [00:01<00:06, 105.96it/s]
+[1ALoading weights:  13%|█▎        | 93/723 [00:01<00:05, 120.59it/s]
+[1ALoading weights:  15%|█▍        | 107/723 [00:01<00:04, 124.73it/s]
+[1ALoading weights:  17%|█▋        | 121/723 [00:01<00:04, 123.42it/s]
+[1ALoading weights:  20%|█▉        | 143/723 [00:01<00:03, 148.26it/s]
+[1ALoading weights:  22%|██▏       | 159/723 [00:01<00:04, 137.19it/s]
+[1ALoading weights:  24%|██▍       | 174/723 [00:01<00:03, 138.13it/s]
+[1ALoading weights:  27%|██▋       | 194/723 [00:01<00:03, 152.83it/s]
+[1ALoading weights:  29%|██▉       | 210/723 [00:01<00:03, 138.66it/s]
+[1ALoading weights:  31%|███▏      | 226/723 [00:02<00:03, 143.90it/s]
+[1ALoading weights:  34%|███▍      | 248/723 [00:02<00:02, 160.58it/s]
+[1ALoading weights:  37%|███▋      | 265/723 [00:02<00:02, 158.59it/s]
+[1ALoading weights:  39%|███▉      | 282/723 [00:02<00:02, 158.04it/s]
+[1ALoading weights:  41%|████▏     | 300/723 [00:02<00:02, 159.18it/s]
+[1ALoading weights:  44%|████▍     | 317/723 [00:02<00:02, 153.32it/s]
+[1ALoading weights:  46%|████▋     | 336/723 [00:02<00:02, 159.12it/s]
+[1ALoading weights:  49%|████▉     | 354/723 [00:02<00:02, 156.02it/s]
+[1ALoading weights:  52%|█████▏    | 373/723 [00:02<00:02, 161.91it/s]
+[1ALoading weights:  54%|█████▍    | 393/723 [00:03<00:01, 168.89it/s]
+[1ALoading weights:  57%|█████▋    | 412/723 [00:03<00:01, 160.65it/s]
+[1ALoading weights:  64%|██████▍   | 465/723 [00:03<00:00, 258.78it/s]
+[1ALoading weights:  78%|███████▊  | 566/723 [00:03<00:00, 455.30it/s]
+[1ALoading weights:  99%|█████████▉| 715/723 [00:03<00:00, 718.06it/s]Loading weights: 100%|██████████| 723/723 [00:03<00:00, 205.16it/s]
+trainable params: 64,929,792 || all params: 4,604,195,328 || trainable%: 1.4102
+vision-grpo fixed evaluation before: 1/3
+vision-grpo group 1: reward=0.500, gradient=7.6178
+vision-grpo group 2: reward=0.500, gradient=7.8476
+vision-grpo group 3: reward=0.167, gradient=3.7143
+vision-grpo group 4: reward=1.000, gradient=0.0000
+vision-grpo group 5: reward=0.500, gradient=14.3391
+vision-grpo group 6: reward=0.167, gradient=9.8350
+Saved vision-grpo results to /Users/yunshen/code/agentic-RL/runs/vision-grpo/20261126-150531-a85589
+Optimizer steps: 5
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/yunshenwuchuxun/main/ap-RRS2DHM1QrhN7r0EASQj9b

@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-023625-938778",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-023625-938778",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 202,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "5c490a76c1618dbbdb4944047a9a72f36948365f4dacc86f7c7873f0a5576c25",
+    "d73099f3011813214b1a6cd8cb49de33235ae6114e3ce021d24520576badaa52",
+    "ca83378f3af35bfa295974bd053805eaba06d9c15ee50b49e14fa7bec86ed020",
+    "844d7a1768c19756c101703fa897d92dd20623ec5286c7dad00f4ef6b78ee939",
+    "533a1de2251946281ae679d11b79aa11ec139bcaf9f50827dde6afc325e24b11",
+    "2c1d56da9abd00d91ab6aab67ac42e928e649c32f6dd81966e0588aed4d76422",
+    "1aba011a8a41172f96e8edb5a9ab4a1d432a675e9aff9e5e4004173c66a01e4a",
+    "5d6ed708fe4546615db9a393deb23d4c485926e7eff5d7bdc4e4ccdd0c03f25d"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Josie grows grapes on her 10-acre farm.  Each acre produces 5 tons of grapes per year, and each ton of grapes makes 2 barrels of wine.  How many barrels of wine does her farm produce per year?",
+        "reference": "If each acre produces 5 tons of grapes per year, then her ten-acre farm produces 10*5=<<10*5=50>>50 tons of grapes per year.\nIf each ton of grapes makes 2 barrels of wine, then 50 tons makes 2*50=<<50*2=100>>100 barrels of wine per year.\n#### 100",
+        "answer": "To find the total number of barrels of wine produced, we can break the problem down into steps:\n\n1.  **Calculate the total tons of grapes produced:**\n    *   Number of acres = 10\n    *   Production per acre = 5 tons\n    *   Total tons = $10 \\text{ acres} \\times 5 \\text{ tons/acre} = 50 \\text{ tons}$\n\n2.  **Calculate the total barrels of wine produced:**\n    *   Total tons of grapes = 50\n    *   Conversion rate = 2 barrels per ton\n    *   Total barrels = $50 \\text{ tons} \\times 2 \\text{ barrels/ton} = 100 \\text{ barrels}$\n\nThe farm produces 100 barrels of wine per year.\n\n\\boxed{100}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Carl’s favorite food is cheese. He ate a sandwich every day this week for lunch and used 2 slices of cheese on each sandwich. He ate cheese and egg omelets for breakfast 3 days in the week using one more slice per omelet than he did per sandwich. He made a big dish of macaroni and cheese to last him several dinners for the week and used 8 slices of cheese in it. How many slices of cheese did he use?",
+        "reference": "His 2-slice sandwiches used 2 * 7 = <<2*7=14>>14 slices of cheese for all 7 days of the week.\nHis cheese and egg omelets used one more slice than his sandwiches, so they used 2 + 1 = <<2+1=3>>3 slices of cheese each.\nHe made 3 omelets, so they used 3 * 3 = <<3*3=9>>9 slices of cheese.\nCarl’s sandwiches, omelets, and macaroni used 14 + 9 + 8 = <<14+9+8=31>>31 slices of cheese in all.\n#### 31",
+        "answer": "To find the total number of slices of cheese Carl used, let's break down the usage for each meal type over the course of the week (7 days).\n\n1.  **Lunch (Sandwiches):**\n    *   He ate a sandwich every day for 7 days.\n    *   He used 2 slices of cheese per sandwich.\n    *   Total for lunch = $7 \\text{ days} \\times 2 \\text{ slices/day} = 14$ slices.\n\n2.  **Breakfast (Omelets):**\n    *   He ate omelets for 3 days.\n    *   The number of slices per omelet is \"one more slice per omelet than he did per sandwich\".\n    *   Slices per sandwich = 2.\n    *   Slices per omelet = $2 + 1 = 3$ slices.\n    *   Total for breakfast = $3 \\text{ days} \\times 3 \\text{ slices/day} = 9$ slices.\n\n3.  **Dinner (Macaroni and Cheese):**\n    *   He made one big dish to last several dinners.\n    *   Total slices used in this dish = 8 slices.\n\n4.  **Total Calculation:**\n    *   Total slices = (Lunch slices) + (Breakfast slices) + (Dinner slices)\n    *   Total slices = $14 + 9 + 8$\n    *   Total slices = $23 + 8 = 31$\n\n\\boxed{31}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Janet had 22 green pens and 10 yellow pens. Then she bought 6 bags of blue pens and 2 bags of red pens. There were 9 pens in each bag of blue and 6 pens in each bag of red. How many pens does Janet have now?",
+        "reference": "Janet previously had 22 + 10 = <<22+10=32>>32 pens.\nThe number of blue pens is 6 × 9 = <<6*9=54>>54.\nThe number of red pens is 2 × 6 = <<2*6=12>>12.\nJanet has 32 + 54 + 12 = <<32+54+12=98>>98 pens now.\n#### 98",
+        "answer": "To find the total number of pens Janet has, let's break down the counts step by step:\n\n1.  **Initial Green Pens**: Janet started with 22 green pens.\n2.  **Initial Yellow Pens**: She had 10 yellow pens.\n3.  **Blue Pens**: She bought 6 bags of blue pens, with 9 pens in each bag.\n    *   Calculation: $6 \\times 9 = 54$ blue pens.\n4.  **Red Pens**: She bought 2 bags of red pens, with 6 pens in each bag.\n    *   Calculation: $2 \\times 6 = 12$ red pens.\n\nNow, sum all the pens together:\n$$ \\text{Total} = (\\text{Green}) + (\\text{Yellow}) + (\\text{Blue}) + (\\text{Red}) $$\n$$ \\text{Total} = 22 + 10 + 54 + 12 $$\n\nLet's add them up:\n*   $22 + 10 = 32$\n*   $32 + 54 = 86$\n*   $86 + 12 = 98$\n\nJanet has 98 pens in total.\n\n\\boxed{98}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Josie grows grapes on her 10-acre farm.  Each acre produces 5 tons of grapes per year, and each ton of grapes makes 2 barrels of wine.  How many barrels of wine does her farm produce per year?",
+        "reference": "If each acre produces 5 tons of grapes per year, then her ten-acre farm produces 10*5=<<10*5=50>>50 tons of grapes per year.\nIf each ton of grapes makes 2 barrels of wine, then 50 tons makes 2*50=<<50*2=100>>100 barrels of wine per year.\n#### 100",
+        "answer": "To find the total number of barrels of wine produced, we can break the problem down into steps:\n\n1.  **Calculate the total tons of grapes produced:**\n    *   Number of acres = 10\n    *   Production per acre = 5 tons\n    *   Total tons = $10 \\text{ acres} \\times 5 \\text{ tons/acre} = 50 \\text{ tons}$\n\n2.  **Calculate the total barrels of wine produced:**\n    *   Total tons of grapes = 50\n    *   Conversion rate = 2 barrels per ton\n    *   Total barrels = $50 \\text{ tons} \\times 2 \\text{ barrels/ton} = 100 \\text{ barrels}$\n\nThe farm produces 100 barrels of wine per year.\n\n\\boxed{100}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Carl’s favorite food is cheese. He ate a sandwich every day this week for lunch and used 2 slices of cheese on each sandwich. He ate cheese and egg omelets for breakfast 3 days in the week using one more slice per omelet than he did per sandwich. He made a big dish of macaroni and cheese to last him several dinners for the week and used 8 slices of cheese in it. How many slices of cheese did he use?",
+        "reference": "His 2-slice sandwiches used 2 * 7 = <<2*7=14>>14 slices of cheese for all 7 days of the week.\nHis cheese and egg omelets used one more slice than his sandwiches, so they used 2 + 1 = <<2+1=3>>3 slices of cheese each.\nHe made 3 omelets, so they used 3 * 3 = <<3*3=9>>9 slices of cheese.\nCarl’s sandwiches, omelets, and macaroni used 14 + 9 + 8 = <<14+9+8=31>>31 slices of cheese in all.\n#### 31",
+        "answer": "To find the total number of slices of cheese Carl used, let's break down the usage for each meal type over the course of the week (7 days).\n\n1.  **Lunch (Sandwiches):**\n    *   He ate a sandwich every day for 7 days.\n    *   He used 2 slices of cheese per sandwich.\n    *   Total for lunch = $7 \\text{ days} \\times 2 \\text{ slices/day} = 14$ slices.\n\n2.  **Breakfast (Omelets):**\n    *   He ate omelets for 3 days.\n    *   The number of slices per omelet is \"one more slice per omelet than he did per sandwich\".\n    *   Slices per sandwich = 2.\n    *   Slices per omelet = $2 + 1 = 3$ slices.\n    *   Total for breakfast = $3 \\text{ days} \\times 3 \\text{ slices/day} = 9$ slices.\n\n3.  **Dinner (Macaroni and Cheese):**\n    *   He made one big dish to last several dinners.\n    *   Total slices used in this dish = 8 slices.\n\n4.  **Total Calculation:**\n    *   Total slices = (Lunch slices) + (Breakfast slices) + (Dinner slices)\n    *   Total slices = $14 + 9 + 8$\n    *   Total slices = $31$\n\n\\boxed{31}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Janet had 22 green pens and 10 yellow pens. Then she bought 6 bags of blue pens and 2 bags of red pens. There were 9 pens in each bag of blue and 6 pens in each bag of red. How many pens does Janet have now?",
+        "reference": "Janet previously had 22 + 10 = <<22+10=32>>32 pens.\nThe number of blue pens is 6 × 9 = <<6*9=54>>54.\nThe number of red pens is 2 × 6 = <<2*6=12>>12.\nJanet has 32 + 54 + 12 = <<32+54+12=98>>98 pens now.\n#### 98",
+        "answer": "To find the total number of pens Janet has, let's break down the counts step by step:\n\n1.  **Initial Green Pens:** 22\n2.  **Initial Yellow Pens:** 10\n3.  **Blue Pens:** She bought 6 bags, and there are 9 pens in each bag.\n    $$6 \\text{ bags} \\times 9 \\text{ pens/bag} = 54 \\text{ blue pens}$$\n4.  **Red Pens:** She bought 2 bags, and there are 6 pens in each bag.\n    $$2 \\text{ bags} \\times 6 \\text{ pens/bag} = 12 \\text{ red pens}$$\n\nNow, sum all the pens together:\n$$22 \\text{ (green)} + 10 \\text{ (yellow)} + 54 \\text{ (blue)} + 12 \\text{ (red)}$$\n\nCalculation:\n$$22 + 10 = 32$$\n$$32 + 54 = 86$$\n$$86 + 12 = 98$$\n\nJanet has 98 pens in total.\n\n\\boxed{98}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10G",
+  "seconds": 363.44
+}

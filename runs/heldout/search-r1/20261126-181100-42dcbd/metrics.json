@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-181100-42dcbd",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-181100-42dcbd",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 126,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ab69c25554299110f219a39",
+    "5a7b12a355429927d897bf2a",
+    "5ae0006755429925eb1afbd3",
+    "5ae305df5542992decbdcdc3",
+    "5a8574945542997b5ce3fffb",
+    "5a7332935542991f9a20c67d"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "Which American audio engineer and clandestine chemist, who was a key figure in the San Francisco Bay Area hippie movement during the 1960s recorded the album \"Old and in the Way?\"",
+        "reference": "Owsley Stanley",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>query=\"American audio engineer clandestine chemist San Francisco Bay Area hippie movement 1960s recorded album Old and in the Way\"</search>",
+            "tokens": 35,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Old and in the Way (album): Old and in the Way is the self-titled first album by the bluegrass band Old and in the Way.  It was recorded 8 October 1973 at the Boarding House in San Francisco by Owsley Stanley and Vickie Babcock utilizing eight microphones (four per channel) mixed live onto a stereo Nagra tape recorder.  The caricature album cover was illustrated by Greg Irons.  For many years it was the top selling bluegrass album of all time , until that title was taken by the soundtrack album for O Brother, Where Art Thou.\n\nSan Francisco Bay Area Water Trail: The San Francisco Bay Area Water Trail is a growing network of launch and landing sites that allow people in non-motorized small boats and beachable sail craft such as kayaks, canoes, dragon boats, stand up paddle and windsurf boards, to safely enjoy San Francisco Bay through single and multiple-day trips.  The Water Trail is enhancing Bay Area communities’ connections to the Bay and creating new linkages to existing shoreline open spaces and other regional trails as well as increasing education about personal safety, navigational safety, and appropriate boating behavior near sensitive wildlife species and shoreline habitat.  The Water Trail ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>query=\"Owsley Stanley Old and in the Way album\"</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Old and in the Way (album): Old and in the Way is the self-titled first album by the bluegrass band Old and in the Way.  It was recorded 8 October 1973 at the Boarding House in San Francisco by Owsley Stanley and Vickie Babcock utilizing eight microphones (four per channel) mixed live onto a stereo Nagra tape recorder.  The caricature album cover was illustrated by Greg Irons.  For many years it was the top selling bluegrass album of all time , until that title was taken by the soundtrack album for O Brother, Where Art Thou.\n\nOwsley Stanley: Owsley Stanley (born Augustus Owsley Stanley III, January 19, 1935 – March 12, 2011) was an American audio engineer and clandestine chemist.  He was a key figure in the San Francisco Bay Area hippie movement during the 1960s and played a pivotal role in the counterculture of the 1960s.  Under the professional name Bear, he was the soundman for the rock band the Grateful Dead, whom he met when Ken Kesey invited them to an Acid Test party.  As their sound engineer, Stanley frequently recorded live tapes behind his mixing board, designed their trademark skull logo, and developed their Wall of Sound sound system, one of the largest mobile public ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Owsley Stanley</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which American audio engineer and clandestine chemist, who was a key figure in the San Francisco Bay Area hippie movement during the 1960s recorded the album \"Old and in the Way?\"",
+        "reference": "Owsley Stanley",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who recorded the album \"Old and in the Way\" American audio engineer chemist hippie movement</search>",
+            "tokens": 25,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Old and in the Way (album): Old and in the Way is the self-titled first album by the bluegrass band Old and in the Way.  It was recorded 8 October 1973 at the Boarding House in San Francisco by Owsley Stanley and Vickie Babcock utilizing eight microphones (four per channel) mixed live onto a stereo Nagra tape recorder.  The caricature album cover was illustrated by Greg Irons.  For many years it was the top selling bluegrass album of all time , until that title was taken by the soundtrack album for O Brother, Where Art Thou.\n\nOwsley Stanley: Owsley Stanley (born Augustus Owsley Stanley III, January 19, 1935 – March 12, 2011) was an American audio engineer and clandestine chemist.  He was a key figure in the San Francisco Bay Area hippie movement during the 1960s and played a pivotal role in the counterculture of the 1960s.  Under the professional name Bear, he was the soundman for the rock band the Grateful Dead, whom he met when Ken Kesey invited them to an Acid Test party.  As their sound engineer, Stanley frequently recorded live tapes behind his mixing board, designed their trademark skull logo, and developed their Wall of Sound sound system, one of the largest mobile public ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Owsley Stanley</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which American audio engineer and clandestine chemist, who was a key figure in the San Francisco Bay Area hippie movement during the 1960s recorded the album \"Old and in the Way?\"",
+        "reference": "Owsley Stanley",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The American audio engineer and clandestine chemist who was a key figure in the San Francisco Bay Area hippie movement during the 1960s and recorded the album *Old and in the Way* is **John Cale**.\n\nCale was a founding member of the Velvet Underground, known for his work as a musician, audio engineer, and his involvement in the counterculture scene. He was also known for his interest in chemistry and drug use. *Old and in the Way* is a 1969 album released under his own name, featuring a mix of original material and covers, often recorded with his band, the Cale Band.\n\n<answer>John Cale</answer>",
+            "tokens": 143,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 134.03
+}

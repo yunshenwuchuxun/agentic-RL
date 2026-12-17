@@ -1,0 +1,459 @@
+{
+  "algorithm": "pytrio-jev",
+  "run_id": "20261126-121217-5820dc",
+  "remote_path": "runs/pytrio-jev/20261126-121217-5820dc",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "LocalLLaMA/typed-decisions",
+  "dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "eval_dataset": "LocalLLaMA/typed-decisions",
+  "eval_dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "dataset_config": "customer_service",
+  "config": {
+    "steps": 8,
+    "batch_size": 2,
+    "group_size": 3,
+    "max_tokens": 128,
+    "eval_size": 16,
+    "max_calls": 2,
+    "seed": 42,
+    "offset": 0,
+    "eval_offset": 0
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 69.39,
+  "peak_allocated_gib": 10.34,
+  "optimizer_steps": 8,
+  "history": [
+    {
+      "train_tokens": 10,
+      "grad_norm": 178.65289306640625,
+      "loss_mean": 6.234534978866577,
+      "optimizer_step": true,
+      "step": 1
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 22.16494369506836,
+      "loss_mean": 1.1731088161468506,
+      "optimizer_step": true,
+      "step": 2
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 18.557037353515625,
+      "loss_mean": 0.9874105751514435,
+      "optimizer_step": true,
+      "step": 3
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 14.871600151062012,
+      "loss_mean": 0.8839628398418427,
+      "optimizer_step": true,
+      "step": 4
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 19.71486473083496,
+      "loss_mean": 0.9908529818058014,
+      "optimizer_step": true,
+      "step": 5
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 13.952688217163086,
+      "loss_mean": 0.7236668169498444,
+      "optimizer_step": true,
+      "step": 6
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 7.005955696105957,
+      "loss_mean": 0.4362494945526123,
+      "optimizer_step": true,
+      "step": 7
+    },
+    {
+      "train_tokens": 10,
+      "grad_norm": 16.090944290161133,
+      "loss_mean": 0.9354216158390045,
+      "optimizer_step": true,
+      "step": 8
+    }
+  ],
+  "eval_before": {
+    "correct": 47,
+    "total": 80,
+    "examples": [
+      {
+        "id": "customer_service_000000",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ],
+            "reference": [
+              "answer_directly",
+              "The assistant can resolve this itself with information it already has."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "delivery",
+              "Shipping, fulfilment or delivery of a physical item."
+            ],
+            "reference": [
+              "delivery",
+              "Shipping, fulfilment or delivery of a physical item."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "0",
+              "No sign of dissatisfaction."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000001",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "execute_refund",
+              "Issue the refund or credit the customer is owed."
+            ],
+            "reference": [
+              "execute_refund",
+              "Issue the refund or credit the customer is owed."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ],
+            "reference": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "0",
+              "No sign of dissatisfaction."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000002",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ],
+            "reference": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "false",
+              "Automation can carry this to resolution."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 52,
+    "total": 80,
+    "examples": [
+      {
+        "id": "customer_service_000000",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ],
+            "reference": [
+              "answer_directly",
+              "The assistant can resolve this itself with information it already has."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "delivery",
+              "Shipping, fulfilment or delivery of a physical item."
+            ],
+            "reference": [
+              "delivery",
+              "Shipping, fulfilment or delivery of a physical item."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "false",
+              "Automation can carry this to resolution."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000001",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ],
+            "reference": [
+              "execute_refund",
+              "Issue the refund or credit the customer is owed."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ],
+            "reference": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "customer_service_000002",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ],
+            "reference": [
+              "request_information",
+              "More detail is needed from the customer before anything can be done."
+            ]
+          },
+          {
+            "field": "category",
+            "selected": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ],
+            "reference": [
+              "billing",
+              "A charge, invoice, subscription or payment problem."
+            ]
+          },
+          {
+            "field": "churn_risk",
+            "selected": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ],
+            "reference": [
+              "1",
+              "Mild frustration, but the relationship is intact."
+            ]
+          },
+          {
+            "field": "needs_human",
+            "selected": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ],
+            "reference": [
+              "true",
+              "A human must take over: judgement, authority or empathy is required."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gradient_checkpointing": true
+}

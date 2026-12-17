@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261127-022451-dd0d02",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261127-022451-dd0d02",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 247,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "58ec0a5922910f99687099ea3c69127578a6d153d419fb33ccc0b97dab9b347a",
+    "b4110915c4beff03f995acf9b94910203b330c7bd8f1f601d986a205221518d0",
+    "48dde2ddd9ccb1a5cda675f6f4123aaefe679323ef29c9db53d86a7c4acf84c6",
+    "545e9626d38336a62e0d259d6ae110468924a9c5edd4e3e2035e824b840f4945",
+    "58585cbaa8c1c89597af0ac775c1a89afa12e5610960ea70243fed1968a85dea",
+    "376e72006cfcb39505f7834e5b7cdf0c4c3c57093612787dc6294b8cfb322997"
+  ],
+  "eval_before": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "Isabelle bought party supplies for her little sister’s birthday party. She spent $12 on ingredients for the cake, $43 on birthday presents, $15 on decorations, $4 on invitations, and $22 on goodie bags for the party guests. She split the cost evenly three ways with her two parents. How many dollars did each person pay?",
+        "reference": "Isabelle spent 12 + 43 + 15 + 4 + 22 = $<<12+43+15+4+22=96>>96 on party supplies.\nThe cost was evenly split 3 ways, so each person paid 96 / 3 = $<<96/3=32>>32.\n#### 32",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\ntotal_cost = 12 + 43 + 15 + 4 + 22\nnum_people = 3\ncost_per_person = total_cost / num_people\nprint(cost_per_person)\n</python>",
+            "tokens": 48,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "32.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total cost is $12 + $43 + $15 + $4 + $22 = $96. Splitting this evenly among 3 people results in $96 / 3 = $32 per person.\n\n\\boxed{32}",
+            "tokens": 58,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 3,
+    "examples": [
+      {
+        "question": "Isabelle bought party supplies for her little sister’s birthday party. She spent $12 on ingredients for the cake, $43 on birthday presents, $15 on decorations, $4 on invitations, and $22 on goodie bags for the party guests. She split the cost evenly three ways with her two parents. How many dollars did each person pay?",
+        "reference": "Isabelle spent 12 + 43 + 15 + 4 + 22 = $<<12+43+15+4+22=96>>96 on party supplies.\nThe cost was evenly split 3 ways, so each person paid 96 / 3 = $<<96/3=32>>32.\n#### 32",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate total cost\ntotal_cost = 12 + 43 + 15 + 4 + 22\n# Calculate number of people\nnum_people = 3\n# Calculate cost per person\ncost_per_person = total_cost / num_people\nprint(cost_per_person)\n</python>",
+            "tokens": 65,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "32.0",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The total cost is $12 + $43 + $15 + $4 + $22 = $96. Splitting this evenly among 3 people results in $96 / 3 = $32.\n\n\\boxed{32}",
+            "tokens": 56,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Isabelle bought party supplies for her little sister’s birthday party. She spent $12 on ingredients for the cake, $43 on birthday presents, $15 on decorations, $4 on invitations, and $22 on goodie bags for the party guests. She split the cost evenly three ways with her two parents. How many dollars did each person pay?",
+        "reference": "Isabelle spent 12 + 43 + 15 + 4 + 22 = $<<12+43+15+4+22=96>>96 on party supplies.\nThe cost was evenly split 3 ways, so each person paid 96 / 3 = $<<96/3=32>>32.\n#### 32",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find out how much each person paid, we first need to calculate the total amount Isabelle spent on party supplies.\n\n1.  **Calculate the total cost:**\n    *   Ingredients: $12\n    *   Presents: $43\n    *   Decorations: $15\n    *   Invitations: $4\n    *   Goodie bags: $22\n\n    Total Cost = $12 + $43 + $15 + $4 + $22\n    Total Cost = $55 + $15 + $4 + $22\n    Total Cost = $70 + $4 + $22\n    Total Cost = $74 + $22\n    Total Cost = $96\n\n2.  **Determine the number of people sharing the cost:**\n    Isabelle is splitting the cost with her two parents.\n    Number of people = Isabelle",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 247.73
+}

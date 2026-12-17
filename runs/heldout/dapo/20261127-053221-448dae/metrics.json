@@ -1,0 +1,150 @@
+{
+  "algorithm": "dapo",
+  "run_id": "20261127-053221-448dae",
+  "checkpoint": "runs/dapo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/dapo/20261127-053221-448dae",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 298,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "67ab79f900374ccf522331a8ad660c723bfba7d83e1fd2bc80cd21e955803058",
+    "76764db74f4754da8b490a1f9f13d2741d32a91246614610812100533a5eb7f6",
+    "5f3fce9a3c8d45b6a44b025d770c761f5b3b1fd8a7ca8e293225bd1fa992b3c7",
+    "edbdd8ce45b0d49d57d357018eeb307f3eebd2b034f2b3ca65fae673f357d55e",
+    "df302425eee3d4fd6c4985e1e3e0600a9467b9a74bb25519a071db0615b4a9e0",
+    "786a70bb2d54eaae94486155e9e835bc7ba4431450575880b878d164d9f0dd7c",
+    "68e00b7603b159caa262248722196d76a82b7590711babea8434feb47ea6ba4a",
+    "7f7b27200812d09d4263c7d6907df13abe778e15ead59902a2c4ceeeebbbb715"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "Carmen goes to an auction to win an antique desk. She accepts the opening bid of $200 and continues bidding until she wins. The bids on the desk rise by $50 each time and 3 other people each bid once. Carmen bids after each of the 3 other people and eventually wins. How much money, in dollars, does the desk cost her?",
+        "reference": "3 other people are bidding on the desk so there are 3 bids * $50 per bid = $<<3*50=150>>150 added to the cost of the desk by other people.\nCarmen also has to bid against each person, so she also adds 3 bids * $50 per bid = $<<3*50=150>>150 to the overall cost.\nSo in these bids, there has been a total of $150 + $150 = $<<150+150=300>>300 added to the initial cost of the desk.\nThe desk therefore costs $200 opening bid + $300 added cost = $<<200+300=500>>500.\n#### 500",
+        "answer": "To find the total cost of the desk, let's break down the bidding sequence step by step.\n\n1.  **Opening Bid**: Carmen starts with the opening bid of **$200**.\n2.  **Other Bidders**: There are 3 other people, and each bids once.\n    *   Person 1 bids: $200 + $50 = $250.\n    *   Person 2 bids: $250 + $50 = $300.\n    *   Person 3 bids: $300 + $50 = $350.\n3.  **Carmen's Bids**: Carmen bids after each of the 3 other people.\n    *   After Person 1: Carmen bids $350 + $50 = $400.\n    *   After Person 2: Carmen bids $400 + $50 = $450.\n    *   After Person 3: Carmen bids $450 + $50 = $500.\n\nThe problem states that Carmen \"eventually wins.\" Since she bids after every other person and the bids increase by $50 each time, the final bid made by Carmen is the winning bid.\n\nThe sequence of bids is:\n1.  $200 (Carmen)\n2.  $250 (Other 1)\n3.  $300 (Other 2)\n4.  $350 (Other 3)\n5.  $400 (Carmen)\n6.  $450 (Other 1 - wait, the problem says \"3 other people each bid once\". This implies a sequence of 3 distinct people, not repeating the same person. Let",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "John hires a driving service to get him to work each day.  His work is 30 miles away and he has to go there and back each day.  He goes to work 5 days a week for 50 weeks a year.  He gets charged $2 per mile driven and he also gives his driver a $150 bonus per month.  How much does he pay a year for driving?",
+        "reference": "He has to travel 30*2=<<30*2=60>>60 miles per day\nThat means he travels 60*5=<<60*5=300>>300 miles per week\nSo he pays 300*2=$<<300*2=600>>600 per week\nThat means he pays $600*50=$<<600*50=30000>>30000 a year for miles driven\nHe also gives $150*12=$<<150*12=1800>>1800 a year as a bonus to his driver\nSo he pays $30000+$1800=$<<30000+1800=31800>>31,800 a year\n#### 31800",
+        "answer": "To find the total annual cost, we need to calculate the cost for driving miles and the cost for the monthly bonus separately, then sum them up.\n\n**Step 1: Calculate the total number of miles driven per year.**\n*   Distance to work: 30 miles\n*   Round trip distance: $30 \\text{ miles} \\times 2 = 60 \\text{ miles}$\n*   Days per week: 5\n*   Weeks per year: 50\n*   Total miles per year: $60 \\text{ miles/day} \\times 5 \\text{ days/week} \\times 50 \\text{ weeks/year} = 15,000 \\text{ miles}$\n\n**Step 2: Calculate the cost for driving miles.**\n*   Rate per mile: $2\n*   Total driving cost: $15,000 \\text{ miles} \\times \\$2/\\text{mile} = \\$30,000$\n\n**Step 3: Calculate the total cost for the monthly bonus.**\n*   Bonus per month: $150\n*   Months per year: 12\n*   Total bonus cost: $150 \\times 12 = \\$1,800$\n\n**Step 4: Calculate the total annual cost.**\n*   Total cost = Total driving cost + Total bonus cost\n*   Total cost = $30,000 + $1,800 = $31,800\n\n\\boxed{31800}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "On Tuesday, Peter wants to exercise for twice the amount of time he did on Monday and Sunday combined. On Sunday he exercised for 23 minutes. On Monday he exercised for 16 minutes. How many minutes does he have to exercise on Tuesday to reach his goal?",
+        "reference": "On Sunday and Monday he exercised a total of 39 minutes because 23 + 16 = <<23+16=39>>39\nOn Tuesday he has to exercise for 78 minutes because 39 x 2 = <<39*2=78>>78\n#### 78",
+        "answer": "To find out how many minutes Peter needs to exercise on Tuesday, we follow these steps:\n\n1.  **Calculate the total time exercised on Sunday and Monday:**\n    *   Sunday: 23 minutes\n    *   Monday: 16 minutes\n    *   Combined time = $23 + 16 = 39$ minutes.\n\n2.  **Calculate the target time for Tuesday:**\n    *   The goal is twice the combined amount.\n    *   Target time = $2 \\times 39 = 78$ minutes.\n\n\\boxed{78}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 8,
+    "truncated": 4,
+    "examples": [
+      {
+        "question": "Carmen goes to an auction to win an antique desk. She accepts the opening bid of $200 and continues bidding until she wins. The bids on the desk rise by $50 each time and 3 other people each bid once. Carmen bids after each of the 3 other people and eventually wins. How much money, in dollars, does the desk cost her?",
+        "reference": "3 other people are bidding on the desk so there are 3 bids * $50 per bid = $<<3*50=150>>150 added to the cost of the desk by other people.\nCarmen also has to bid against each person, so she also adds 3 bids * $50 per bid = $<<3*50=150>>150 to the overall cost.\nSo in these bids, there has been a total of $150 + $150 = $<<150+150=300>>300 added to the initial cost of the desk.\nThe desk therefore costs $200 opening bid + $300 added cost = $<<200+300=500>>500.\n#### 500",
+        "answer": "To find the total cost of the desk, let's break down the bidding process step by step.\n\n1.  **Initial State**:\n    *   Opening bid: $200.\n    *   Carmen accepts this bid.\n    *   Current price: $200.\n\n2.  **Bidding Rounds**:\n    *   There are 3 other people.\n    *   Each of the 3 other people bids once.\n    *   Carmen bids after each of the 3 other people.\n    *   This means there are 3 rounds of bidding involving the other people and Carmen.\n    *   The bid increases by $50 each time.\n\n3.  **Sequence of Bids**:\n    *   **Round 1**:\n        *   Other Person 1 bids: $200 + $50 = $250.\n        *   Carmen bids: $250 + $50 = $300. (Carmen wins this round).\n    *   **Round 2**:\n        *   Other Person 2 bids: $300 + $50 = $350.\n        *   Carmen bids: $350 + $50 = $400. (Carmen wins this round).\n    *   **Round 3**:\n        *   Other Person 3 bids: $400 + $50 = $450.\n        *   Carmen bids: $450 + $50 = $500. (Carmen wins this round).\n\n4.  **Total Cost**:\n    *   The problem states Carmen \"eventually wins\" after these interactions. Since she bids after each of the 3 other people and wins, the final bid she places",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "John hires a driving service to get him to work each day.  His work is 30 miles away and he has to go there and back each day.  He goes to work 5 days a week for 50 weeks a year.  He gets charged $2 per mile driven and he also gives his driver a $150 bonus per month.  How much does he pay a year for driving?",
+        "reference": "He has to travel 30*2=<<30*2=60>>60 miles per day\nThat means he travels 60*5=<<60*5=300>>300 miles per week\nSo he pays 300*2=$<<300*2=600>>600 per week\nThat means he pays $600*50=$<<600*50=30000>>30000 a year for miles driven\nHe also gives $150*12=$<<150*12=1800>>1800 a year as a bonus to his driver\nSo he pays $30000+$1800=$<<30000+1800=31800>>31,800 a year\n#### 31800",
+        "answer": "To calculate the total annual cost, we need to break down the expenses into two parts: the cost based on miles driven and the monthly bonus.\n\n**Step 1: Calculate the total miles driven per year.**\n*   Distance to work: 30 miles\n*   Round trip distance: $30 \\text{ miles} \\times 2 = 60 \\text{ miles}$\n*   Days per week: 5\n*   Weeks per year: 50\n*   Total miles per year = $60 \\text{ miles/day} \\times 5 \\text{ days/week} \\times 50 \\text{ weeks/year}$\n*   Total miles per year = $300 \\times 50 = 15,000 \\text{ miles}$\n\n**Step 2: Calculate the cost based on miles.**\n*   Rate per mile: $2\n*   Mileage cost = $15,000 \\text{ miles} \\times \\$2/\\text{mile} = \\$30,000$\n\n**Step 3: Calculate the total bonus cost per year.**\n*   Monthly bonus: $150\n*   Weeks per year: 50\n*   Days per week: 5\n*   Total months per year = $50 \\text{ weeks} \\times 5 \\text{ days/week} / 5 \\text{ days/week} = 50 \\text{ months}$ (Since he works 5 days a week for 50 weeks, this implies a full 50-month period where the bonus is paid for each month of employment).\n*   Total bonus cost = $150 \\times 50 = \\$7,500$\n\n**Step 4: Calculate",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "On Tuesday, Peter wants to exercise for twice the amount of time he did on Monday and Sunday combined. On Sunday he exercised for 23 minutes. On Monday he exercised for 16 minutes. How many minutes does he have to exercise on Tuesday to reach his goal?",
+        "reference": "On Sunday and Monday he exercised a total of 39 minutes because 23 + 16 = <<23+16=39>>39\nOn Tuesday he has to exercise for 78 minutes because 39 x 2 = <<39*2=78>>78\n#### 78",
+        "answer": "To find out how many minutes Peter needs to exercise on Tuesday, we follow these steps:\n\n1.  **Calculate the total time exercised on Sunday and Monday:**\n    *   Sunday: 23 minutes\n    *   Monday: 16 minutes\n    *   Combined time = $23 + 16 = 39$ minutes\n\n2.  **Calculate the target time for Tuesday:**\n    *   The goal is twice the combined time from Monday and Sunday.\n    *   Tuesday time = $2 \\times 39$\n    *   Tuesday time = $78$ minutes\n\n\\boxed{78}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 283.23
+}

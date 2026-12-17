@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-190043-467523",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261126-190043-467523",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 58,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "92f2d98be649fba50e5e505aa5f7c10a19c95fee4c992f52b0ddb2abfa293dfc",
+    "647821b44f949ee263abd388fe3734251e02bf9de21bef6d6d58c711eef32b8d",
+    "97d5219c26d5f213d15d38a29da0327a429a3e1defe4b80b945bd3c78c273b8e",
+    "53d5c3c6c081dc8b1074463a29c313de0684581c634cd19bdfa17474f0899a62",
+    "b8ef5dec533b9ddba8774b4d1a36a370d8bba70e5962bb515cc895c3bb88103a",
+    "09a1f6f4ccc6a195576515c83ba810036e3563e2b2ed1881c13c90f5ffc37f1a",
+    "b5dd77cc4ccd0cca4520096ab6de91066bd8cf94a356a9389f4c7dd76750d8ee",
+    "78eb7e05b9b667acd8b52f673e2506b36ef073f7b26e85eb1a9ad2dae04df331"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Stephen placed an online order for groceries.  His final bill came to $40.00.  Because this was through a delivery vendor, they tacked on a 25% fee to his final total and charged him $3.00 in delivery fees.  Stephen also added a $4.00 tip.  After the extra fees, what was the final price of Stephen's groceries?",
+        "reference": "He spent $40.00 on groceries but they charged him a 25% fee so that's 40*.25 = $10.00\nThere is also a $3.00 delivery fee and a $4.00 tip for an extra $3 + $4 = $<<3+4=7.00>>7.00 in fees\nHis groceries were $40.00, there's a $10.00 fee plus another $7.00 in delivery/tip fees for a final total of $40 + $10 + $7 = $<<40+10+7=57.00>>57.00\n#### 57",
+        "answer": "To find the final price of Stephen's groceries, we need to sum up all the costs involved:\n\n1.  **Grocery Bill**: $40.00\n2.  **Delivery Fee**: $3.00\n3.  **Tip**: $4.00\n\nThe problem states that the $40.00 is the final bill before the extra fees. The delivery fee and the tip are added on top of this amount.\n\nCalculation:\n$$40.00 + 3.00 + 4.00 = 47.00$$\n\nThe final price is $47.00.\n\n\\boxed{47}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "A raspberry bush has 6 clusters of 20 fruit each and 67 individual fruit scattered across the bush. How many raspberries are there total?",
+        "reference": "First find the number of fruit in clusters: 20 fruit/cluster * 6 clusters = <<20*6=120>>120 fruit\nThen add the number of individual fruit to find the total number of fruit: 120 fruit + 67 fruit = <<120+67=187>>187 fruit\n#### 187",
+        "answer": "To find the total number of raspberries, we need to calculate the number of raspberries in the clusters and add the number of scattered raspberries.\n\n1.  **Calculate raspberries in clusters:**\n    There are 6 clusters, and each cluster has 20 fruit.\n    $6 \\times 20 = 120$ raspberries.\n\n2.  **Add the scattered raspberries:**\n    There are 67 individual fruit scattered.\n    $120 + 67 = 187$ raspberries.\n\nTotal raspberries = 187.\n\n\\boxed{187}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A basket contains 25 oranges among which 1 is bad, 20% are unripe, 2 are sour and the rest are good. How many oranges are good?",
+        "reference": "20% of 25 oranges is (20/100)*25 = <<(20/100)*25=5>>5 oranges\nThe total number of bad, unripe and sour oranges is therefore 1+5+2 = <<1+5+2=8>>8 oranges\nThe rest which is 25-8 = <<25-8=17>>17 oranges are good\n#### 17",
+        "answer": "To find the number of good oranges, we need to subtract the counts of the other categories from the total number of oranges.\n\n1.  **Total oranges**: 25\n2.  **Bad oranges**: 1\n3.  **Unripe oranges**: 20% of 25.\n    Calculation: $0.20 \\times 25 = 5$.\n4.  **Sour oranges**: 2\n\nThe problem states that the rest are good. So, we sum the known non-good categories and subtract from the total:\n$$ \\text{Good oranges} = \\text{Total} - (\\text{Bad} + \\text{Unripe} + \\text{Sour}) $$\n$$ \\text{Good oranges} = 25 - (1 + 5 + 2) $$\n$$ \\text{Good oranges} = 25 - 8 $$\n$$ \\text{Good oranges} = 17 $$\n\n\\boxed{17}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Stephen placed an online order for groceries.  His final bill came to $40.00.  Because this was through a delivery vendor, they tacked on a 25% fee to his final total and charged him $3.00 in delivery fees.  Stephen also added a $4.00 tip.  After the extra fees, what was the final price of Stephen's groceries?",
+        "reference": "He spent $40.00 on groceries but they charged him a 25% fee so that's 40*.25 = $10.00\nThere is also a $3.00 delivery fee and a $4.00 tip for an extra $3 + $4 = $<<3+4=7.00>>7.00 in fees\nHis groceries were $40.00, there's a $10.00 fee plus another $7.00 in delivery/tip fees for a final total of $40 + $10 + $7 = $<<40+10+7=57.00>>57.00\n#### 57",
+        "answer": "To find the final price of Stephen's groceries, we need to add the initial bill amount to the delivery fee and the tip.\n\n1.  **Initial Bill**: $40.00\n2.  **Delivery Fee**: $3.00\n3.  **Tip**: $4.00\n\nThe problem states that the delivery vendor added a 25% fee to the final total (which resulted in the $3.00 charge) and then charged the delivery fees. It also mentions Stephen added a $4.00 tip. The question asks for the \"final price\" after these extra fees.\n\nCalculation:\n$$ \\text{Final Price} = \\text{Initial Bill} + \\text{Delivery Fee} + \\text{Tip} $$\n$$ \\text{Final Price} = 40.00 + 3.00 + 4.00 $$\n$$ \\text{Final Price} = 47.00 $$\n\n\\boxed{47}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "A raspberry bush has 6 clusters of 20 fruit each and 67 individual fruit scattered across the bush. How many raspberries are there total?",
+        "reference": "First find the number of fruit in clusters: 20 fruit/cluster * 6 clusters = <<20*6=120>>120 fruit\nThen add the number of individual fruit to find the total number of fruit: 120 fruit + 67 fruit = <<120+67=187>>187 fruit\n#### 187",
+        "answer": "To find the total number of raspberries, we need to calculate the number of raspberries in the clusters and add the number of scattered raspberries.\n\n1.  **Calculate raspberries in clusters:**\n    There are 6 clusters, and each cluster has 20 fruit.\n    $6 \\times 20 = 120$ raspberries.\n\n2.  **Add the scattered raspberries:**\n    There are 67 individual fruit scattered.\n    $120 + 67 = 187$ raspberries.\n\nTotal raspberries = 187.\n\n\\boxed{187}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A basket contains 25 oranges among which 1 is bad, 20% are unripe, 2 are sour and the rest are good. How many oranges are good?",
+        "reference": "20% of 25 oranges is (20/100)*25 = <<(20/100)*25=5>>5 oranges\nThe total number of bad, unripe and sour oranges is therefore 1+5+2 = <<1+5+2=8>>8 oranges\nThe rest which is 25-8 = <<25-8=17>>17 oranges are good\n#### 17",
+        "answer": "To find the number of good oranges, we need to subtract the counts of the other categories from the total number of oranges.\n\n1.  **Total oranges**: 25\n2.  **Bad oranges**: 1\n3.  **Unripe oranges**: 20% of 25.\n    Calculation: $0.20 \\times 25 = 5$.\n4.  **Sour oranges**: 2\n\nThe problem states that the rest are good. So, we sum the known non-good categories and subtract from the total:\n$$ \\text{Good oranges} = \\text{Total} - (\\text{Bad} + \\text{Unripe} + \\text{Sour}) $$\n$$ \\text{Good oranges} = 25 - (1 + 5 + 2) $$\n$$ \\text{Good oranges} = 25 - 8 $$\n$$ \\text{Good oranges} = 17 $$\n\n\\boxed{17}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L40S",
+  "seconds": 170.7
+}

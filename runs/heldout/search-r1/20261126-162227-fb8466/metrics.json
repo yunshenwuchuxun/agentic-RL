@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-162227-fb8466",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-162227-fb8466",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 66,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a8361b65542992ef85e22a0",
+    "5ae7ba7a5542993210983f12",
+    "5ac2acff55429921a00ab02b",
+    "5aba7cfe554299232ef4a2fd",
+    "5ae5aba0554299546bf82f17",
+    "5ae1f4cb554299234fd0436d"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+        "reference": "International Boxing Hall of Fame",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Vince Phillips junior welterweight title organization Hall of Fame</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Vince Phillips: Vincent Edwards \"Vince\" Phillips (born July 23, 1963) is an American former professional boxer who competed from 1989 to 2007.  He held the IBF junior welterweight title from 1997 to 1999, notably scoring an upset victory against then-undefeated Kostya Tszyu to become champion.\n\nJeff Malcolm: Jeff \"Flash\" Malcolm (born 9 May 1956 in Cowra, New South Wales), is an Australian professional boxer who fought from 1971 until 2002.  He won the Australian light welterweight title, New South Wales (Australia) State lightweight title, Australasian light welterweight title, South Pacific light welterweight title, Queensland (Australia) State welterweight title, International Boxing Council (IBC) welterweight title, South Pacific welterweight title, World Boxing Federation (WBF) Intercontinental welterweight title, WBF welterweight title, Pan Asian Boxing Association (PABA) welterweight title, World Boxing Association (WBA) Fedelatin welterwe",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>IBF Hall of Fame</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "International Boxing Federation: The International Boxing Federation (IBF) is one of four major organizations recognized by the International Boxing Hall of Fame (IBHOF) which sanction world championship boxing bouts, alongside the World Boxing Association (WBA), World Boxing Council (WBC) and World Boxing Organization (WBO).\n\nJeff Malcolm: Jeff \"Flash\" Malcolm (born 9 May 1956 in Cowra, New South Wales), is an Australian professional boxer who fought from 1971 until 2002.  He won the Australian light welterweight title, New South Wales (Australia) State lightweight title, Australasian light welterweight title, South Pacific light welterweight title, Queensland (Australia) State welterweight title, International Boxing Council (IBC) welterweight title, South Pacific welterweight title, World Boxing Federation (WBF) Intercontinental welterweight title, WBF welterweight title, Pan Asian Boxing Association (PABA) welterweight title, World Boxing Association (WBA) Fedelatin welterwe",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The International Boxing Federation (IBF).</answer>",
+            "tokens": 13,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+        "reference": "International Boxing Hall of Fame",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who is Vince Phillips? What boxing organization did he hold a junior welterweight title with? Is that organization recognized by a larger Hall of Fame?</search>",
+            "tokens": 35,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Vince Phillips: Vincent Edwards \"Vince\" Phillips (born July 23, 1963) is an American former professional boxer who competed from 1989 to 2007.  He held the IBF junior welterweight title from 1997 to 1999, notably scoring an upset victory against then-undefeated Kostya Tszyu to become champion.\n\nJeff Malcolm: Jeff \"Flash\" Malcolm (born 9 May 1956 in Cowra, New South Wales), is an Australian professional boxer who fought from 1971 until 2002.  He won the Australian light welterweight title, New South Wales (Australia) State lightweight title, Australasian light welterweight title, South Pacific light welterweight title, Queensland (Australia) State welterweight title, International Boxing Council (IBC) welterweight title, South Pacific welterweight title, World Boxing Federation (WBF) Intercontinental welterweight title, WBF welterweight title, Pan Asian Boxing Association (PABA) welterweight title, World Boxing Association (WBA) Fedelatin welterwe",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>International Boxing Hall of Fame</answer>",
+            "tokens": 12,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+        "reference": "International Boxing Hall of Fame",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Vince Phillips held the **World Boxing Council (WBC)** junior welterweight title. The WBC is one of the four major sanctioning bodies in professional boxing, and it is recognized by the **International Boxing Hall of Fame** (located in Hoboken, New Jersey).\n\n<answer>International Boxing Hall of Fame</answer>",
+            "tokens": 70,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 175.3
+}

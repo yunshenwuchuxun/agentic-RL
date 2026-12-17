@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-193322-8ec989",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-193322-8ec989",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 168,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a7a1cd85542990783324e65",
+    "5ae0a59a55429945ae9593e2",
+    "5a8b987f5542997f31a41d7a",
+    "5a8739a05542994775f607ab",
+    "5ae67dba55429908198fa5f0",
+    "5a7b3f4d5542992d025e67bb"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "What was the 58th quadrennial American presidential election held after the 2016 Michigan Democratic primary?",
+        "reference": "United States presidential election of 2016",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>58th quadrennial American presidential election</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "United States presidential election, 2016: The United States presidential election of 2016 was the 58th quadrennial American presidential election, held on Tuesday, November 8, 2016.  In a surprise victory, the Republican ticket of businessman Donald Trump and Indiana Governor Mike Pence defeated the Democratic ticket of former First Lady, U.S. Senator of New York and Secretary of State Hillary Clinton and U.S. Senator from Virginia Tim Kaine.  Trump took office as the 45th President, and Pence as the 48th Vice President, on January 20, 2017.  Concurrent with the presidential election, Senate, House, and many gubernatorial and state and local elections were also held on November 8.\n\nUnited States presidential election, 2012: The United States presidential election of 2012 was the 57th quadrennial American presidential election.  It was held on Tuesday, November 6, 2012.  The Democratic nominee, incumbent President Barack Obama, and his running mate, Vice President Joe Biden, were elected to a second term, defeating the Republican nominee, former Governor of Massachusetts Mitt Romney and his running mate, Representative and future House Speaker Paul Ryan of Wisconsin.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>2016</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What was the 58th quadrennial American presidential election held after the 2016 Michigan Democratic primary?",
+        "reference": "United States presidential election of 2016",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>58th quadrennial American presidential election</search>",
+            "tokens": 16,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "United States presidential election, 2016: The United States presidential election of 2016 was the 58th quadrennial American presidential election, held on Tuesday, November 8, 2016.  In a surprise victory, the Republican ticket of businessman Donald Trump and Indiana Governor Mike Pence defeated the Democratic ticket of former First Lady, U.S. Senator of New York and Secretary of State Hillary Clinton and U.S. Senator from Virginia Tim Kaine.  Trump took office as the 45th President, and Pence as the 48th Vice President, on January 20, 2017.  Concurrent with the presidential election, Senate, House, and many gubernatorial and state and local elections were also held on November 8.\n\nUnited States presidential election, 2012: The United States presidential election of 2012 was the 57th quadrennial American presidential election.  It was held on Tuesday, November 6, 2012.  The Democratic nominee, incumbent President Barack Obama, and his running mate, Vice President Joe Biden, were elected to a second term, defeating the Republican nominee, former Governor of Massachusetts Mitt Romney and his running mate, Representative and future House Speaker Paul Ryan of Wisconsin.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>The 58th quadrennial American presidential election was the United States presidential election of 2016, held on November 8, 2016.</answer>",
+            "tokens": 42,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What was the 58th quadrennial American presidential election held after the 2016 Michigan Democratic primary?",
+        "reference": "United States presidential election of 2016",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The 58th quadrennial American presidential election was held in **2020**.\n\nHere is the breakdown of the timeline:\n1.  **The 2016 Election**: The 57th quadrennial election took place in November 2016.\n2.  **The 2016 Michigan Democratic Primary**: This occurred in March 2016, before the general election.\n3.  **The Next Election**: The subsequent quadrennial election occurred four years later, in November 2020. This was the 58th quadrennial election, where Donald Trump defeated Joe Biden.\n\n<answer>2020</answer>",
+            "tokens": 154,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 165.42
+}

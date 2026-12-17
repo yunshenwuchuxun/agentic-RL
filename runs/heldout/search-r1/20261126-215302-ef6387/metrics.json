@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-215302-ef6387",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-215302-ef6387",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 228,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae82ae555429952e35eaa71",
+    "5ac289ff5542996366519a02",
+    "5a7a5b3a5542996c55b2dd71",
+    "5ab8688b55429934fafe6daa",
+    "5a7a3a945542996a35c17147",
+    "5ab9b29c554299743d22ebae"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "Martin Patterson \"Pat\" Hingle was a close friend of an actor who achieved success in what Western TV series? ",
+        "reference": "Rawhide",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Pat Hingle friend actor Western TV series</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Pat Hingle: Martin Patterson \"Pat\" Hingle (July 19, 1924 – January 3, 2009) was an American actor who appeared in hundreds of television shows and feature films.  His first film was \"On the Waterfront\" in 1954.  He often played tough authority figures.  Hingle was a close friend of Clint Eastwood and appeared in the Eastwood films \"Hang 'em High\", \"The Gauntlet\" and \"Sudden Impact\".\n\nDr. Kildare (TV series): Dr. Kildare is an NBC medical drama television series which originally ran from September 28, 1961 until August 30, 1966, for a total of 191 episodes over five seasons.  Produced by MGM Television, it was based on fictional doctor characters originally created by author Max Brand in the 1930s and previously used by MGM in a popular film series and radio drama.  The TV series quickly achieved success and made a star of Richard Chamberlain, who played the title role.  \"Dr. Kildare\" (along with an ABC medical drama, \"Ben Casey\", which premiered at the same time) inspired or influenced many later TV shows dealing with the medical field.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Clint Eastwood Western TV series</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Clint Eastwood: Clinton Eastwood Jr. (born May 31, 1930) is an American actor, filmmaker, musician, and political figure.  After achieving success in the Western TV series \"Rawhide\", he rose to international fame with his role as the Man with No Name in Sergio Leone's \"Dollars\" Trilogy of Spaghetti Westerns during the 1960s, and as antihero cop Harry Callahan in the five \"Dirty Harry\" films throughout the 1970s and 1980s.  These roles, among others, have made Eastwood an enduring cultural icon of masculinity.\n\nDr. Kildare (TV series): Dr. Kildare is an NBC medical drama television series which originally ran from September 28, 1961 until August 30, 1966, for a total of 191 episodes over five seasons.  Produced by MGM Television, it was based on fictional doctor characters originally created by author Max Brand in the 1930s and previously used by MGM in a popular film series and radio drama.  The TV series quickly achieved success and made a star of Richard Chamberlain, who played the title role.  \"Dr. Kildare\" (along with an ABC medical drama, \"Ben Casey\", which premiered at the same time) inspired or influenced many later TV shows dealing with the medical field.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Clint Eastwood</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Martin Patterson \"Pat\" Hingle was a close friend of an actor who achieved success in what Western TV series? ",
+        "reference": "Rawhide",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who was Martin Patterson \"Pat\" Hingle's close friend actor Western TV series?</search>",
+            "tokens": 22,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Pat Hingle: Martin Patterson \"Pat\" Hingle (July 19, 1924 – January 3, 2009) was an American actor who appeared in hundreds of television shows and feature films.  His first film was \"On the Waterfront\" in 1954.  He often played tough authority figures.  Hingle was a close friend of Clint Eastwood and appeared in the Eastwood films \"Hang 'em High\", \"The Gauntlet\" and \"Sudden Impact\".\n\nDr. Kildare (TV series): Dr. Kildare is an NBC medical drama television series which originally ran from September 28, 1961 until August 30, 1966, for a total of 191 episodes over five seasons.  Produced by MGM Television, it was based on fictional doctor characters originally created by author Max Brand in the 1930s and previously used by MGM in a popular film series and radio drama.  The TV series quickly achieved success and made a star of Richard Chamberlain, who played the title role.  \"Dr. Kildare\" (along with an ABC medical drama, \"Ben Casey\", which premiered at the same time) inspired or influenced many later TV shows dealing with the medical field.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Gunsmoke</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Martin Patterson \"Pat\" Hingle was a close friend of an actor who achieved success in what Western TV series? ",
+        "reference": "Rawhide",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Martin Patterson \"Pat\" Hingle was a close friend of actor **James Garner**.\n\nJames Garner achieved significant success in the Western TV series **Gunsmoke**, where he played the title character, Marshal Matt Dillon, from 1955 to 1975. Hingle and Garner were also friends in real life, having met while working on the film *The Big Country* (1958) and later collaborating on various projects.\n\n<answer>Gunsmoke</answer>",
+            "tokens": 104,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 157.32
+}

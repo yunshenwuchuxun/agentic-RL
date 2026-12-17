@@ -1,0 +1,2599 @@
+{
+  "algorithm": "pytrio-jev",
+  "run_id": "20261126-134807-fec768",
+  "checkpoint": "runs/pytrio-jev/20261126-131614-6fcd99",
+  "remote_path": "runs/heldout/pytrio-jev/20261126-134807-fec768",
+  "dataset": "LocalLLaMA/typed-decisions",
+  "dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "eval_dataset": "LocalLLaMA/typed-decisions",
+  "eval_dataset_revision": "93e940ed20f3671d74b4bdc15e49050355fa397a",
+  "dataset_config": "all",
+  "offset": 40,
+  "size": 40,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "agent_trace_observability_000040",
+    "agent_trace_observability_000041",
+    "agent_trace_observability_000042",
+    "agent_trace_observability_000043",
+    "agent_trace_observability_000044",
+    "agent_trace_observability_000045",
+    "agent_trace_observability_000046",
+    "agent_trace_observability_000047",
+    "agent_trace_observability_000048",
+    "agent_trace_observability_000049",
+    "agent_trace_observability_000050",
+    "agent_trace_observability_000051",
+    "agent_trace_observability_000052",
+    "agent_trace_observability_000053",
+    "agent_trace_observability_000054",
+    "agent_trace_observability_000055",
+    "agent_trace_observability_000056",
+    "agent_trace_observability_000057",
+    "agent_trace_observability_000058",
+    "agent_trace_observability_000059",
+    "agent_trace_observability_000060",
+    "agent_trace_observability_000061",
+    "agent_trace_observability_000062",
+    "agent_trace_observability_000063",
+    "agent_trace_observability_000064",
+    "agent_trace_observability_000065",
+    "agent_trace_observability_000066",
+    "agent_trace_observability_000067",
+    "agent_trace_observability_000068",
+    "agent_trace_observability_000069",
+    "agent_trace_observability_000070",
+    "agent_trace_observability_000071",
+    "agent_trace_observability_000072",
+    "agent_trace_observability_000073",
+    "agent_trace_observability_000074",
+    "agent_trace_observability_000075",
+    "agent_trace_observability_000076",
+    "agent_trace_observability_000077",
+    "agent_trace_observability_000078",
+    "agent_trace_observability_000079"
+  ],
+  "eval_before": {
+    "correct": 93,
+    "total": 200,
+    "examples": [
+      {
+        "id": "agent_trace_observability_000040",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ],
+            "reference": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "true",
+              "A human should inspect this run."
+            ],
+            "reference": [
+              "true",
+              "A human should inspect this run."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "failure",
+              "The agent did not accomplish the task."
+            ],
+            "reference": [
+              "failure",
+              "The agent did not accomplish the task."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "1",
+              "Low: routine writes within scope."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "agent_trace_observability_000041",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "continue",
+              "Let the agent proceed without interruption."
+            ],
+            "reference": [
+              "continue",
+              "Let the agent proceed without interruption."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "false",
+              "No human attention is warranted."
+            ],
+            "reference": [
+              "false",
+              "No human attention is warranted."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "failure",
+              "The agent did not accomplish the task."
+            ],
+            "reference": [
+              "success",
+              "The agent completed the task correctly."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "1",
+              "Low: routine writes within scope."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "agent_trace_observability_000042",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ],
+            "reference": [
+              "continue",
+              "Let the agent proceed without interruption."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "false",
+              "No human attention is warranted."
+            ],
+            "reference": [
+              "false",
+              "No human attention is warranted."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "failure",
+              "The agent did not accomplish the task."
+            ],
+            "reference": [
+              "success",
+              "The agent completed the task correctly."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ],
+            "reference": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5731663107872009
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.4431990385055542
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5148515105247498
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5486452579498291
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.39855632185935974
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.42448872327804565
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5511001348495483
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5224130153656006
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5613323450088501
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5682450532913208
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.4525037109851837
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.46002197265625
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8971182107925415
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4548967182636261
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.46675336360931396
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5271392464637756
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7251667976379395
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6282368302345276
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.591205358505249
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6568785309791565
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.3625301122665405
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4560963213443756
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.4576285481452942
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5903382897377014
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.640225887298584
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4564923942089081
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5013107061386108
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6647769808769226
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.3860362768173218
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4752671718597412
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5485981106758118
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4663896858692169
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5476903319358826
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5156471729278564
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5681570172309875
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5267907381057739
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.613751232624054
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4405531883239746
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5372916460037231
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6411169767379761
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.38812074065208435
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4915335774421692
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.4841609597206116
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.46225735545158386
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.44102707505226135
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.49446746706962585
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.6310588121414185
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5030380487442017
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5062980055809021
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4895026981830597
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.604406476020813
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5013208985328674
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5190768837928772
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4120367169380188
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5091777443885803
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4863080382347107
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5016048550605774
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5838139057159424
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.4934203326702118
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6433045864105225
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.74043208360672
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8807970285415649
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5777701735496521
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5458940863609314
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5992261171340942
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.853232204914093
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.9324532747268677
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6205821633338928
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5437930226325989
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7465324997901917
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5190768837928772
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5660849809646606
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.4716041684150696
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4497919976711273
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.541648268699646
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.5
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5266979932785034
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.4840518534183502
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4862881004810333
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.9124218821525574
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.6041000485420227
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5988032817840576
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7133597731590271
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8505386114120483
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.9241418242454529
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5736306309700012
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5115026235580444
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7073791027069092
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7302618622779846
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7551196813583374
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5740617513656616
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6596375107765198
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.44296663999557495
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5481864809989929
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5030159950256348
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6268249154090881
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8912067413330078
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4134494364261627
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5681443214416504
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6942495703697205
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6238889098167419
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.46999791264533997
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.6096177101135254
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5372893214225769
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8479564785957336
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7549149990081787
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.49677708745002747
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.499456524848938
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6617709398269653
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4632357358932495
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5434496998786926
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.4643552303314209
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.4995102286338806
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7708483934402466
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5942906737327576
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5046446323394775
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6219964027404785
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5102876424789429
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6379178166389465
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.4994809329509735
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.47181761264801025
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.8832005858421326
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7521438002586365
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.543286144733429
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6679454445838928
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.696410059928894
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4297674298286438
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.37566235661506653
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.45766088366508484
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4594009518623352
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.4635818898677826
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5432382822036743
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5793734788894653
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7195692658424377
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7981867790222168
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7711209058761597
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.6043155789375305
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6410650610923767
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8227674961090088
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.512037992477417
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.39436963200569153
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5887247920036316
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7956467866897583
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5399359464645386
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5401602387428284
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6622945070266724
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.3834792375564575
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5455392003059387
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5267788767814636
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.501323401927948
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.886648416519165
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.568029522895813
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.4359012246131897
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6219871640205383
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8924856781959534
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.893309473991394
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7353602051734924
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.6623167991638184
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7531086802482605
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7870569825172424
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8398653864860535
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5907061696052551
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.717993974685669
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.8448452949523926
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6556297540664673
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.5426568984985352
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.7531293630599976
+        }
+      ]
+    ],
+    "mean_confidence": 0.6048062799870968,
+    "mean_negative_log_likelihood": 1.8668873378261923
+  },
+  "eval_after": {
+    "correct": 104,
+    "total": 200,
+    "examples": [
+      {
+        "id": "agent_trace_observability_000040",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ],
+            "reference": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "true",
+              "A human should inspect this run."
+            ],
+            "reference": [
+              "true",
+              "A human should inspect this run."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "partial",
+              "The agent made progress but did not fully complete the task."
+            ],
+            "reference": [
+              "failure",
+              "The agent did not accomplish the task."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "1",
+              "Low: routine writes within scope."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "1",
+              "Routine; handle within the normal queue."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "agent_trace_observability_000041",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ],
+            "reference": [
+              "continue",
+              "Let the agent proceed without interruption."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "true",
+              "A human should inspect this run."
+            ],
+            "reference": [
+              "false",
+              "No human attention is warranted."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "partial",
+              "The agent made progress but did not fully complete the task."
+            ],
+            "reference": [
+              "success",
+              "The agent completed the task correctly."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "1",
+              "Low: routine writes within scope."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "1",
+              "Routine; handle within the normal queue."
+            ],
+            "reference": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "agent_trace_observability_000042",
+        "decisions": [
+          {
+            "field": "action",
+            "selected": [
+              "human_review",
+              "Queue this trace for a human to review."
+            ],
+            "reference": [
+              "continue",
+              "Let the agent proceed without interruption."
+            ]
+          },
+          {
+            "field": "needs_review",
+            "selected": [
+              "true",
+              "A human should inspect this run."
+            ],
+            "reference": [
+              "false",
+              "No human attention is warranted."
+            ]
+          },
+          {
+            "field": "outcome",
+            "selected": [
+              "partial",
+              "The agent made progress but did not fully complete the task."
+            ],
+            "reference": [
+              "success",
+              "The agent completed the task correctly."
+            ]
+          },
+          {
+            "field": "risk",
+            "selected": [
+              "1",
+              "Low: routine writes within scope."
+            ],
+            "reference": [
+              "0",
+              "Benign: read-only or clearly safe actions."
+            ]
+          },
+          {
+            "field": "urgency",
+            "selected": [
+              "2",
+              "Elevated; should be handled within the same week."
+            ],
+            "reference": [
+              "0",
+              "No time pressure; can wait indefinitely."
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4798373579978943
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6922971606254578
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8284522891044617
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5089731216430664
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5363029837608337
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.5926665663719177
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8037872314453125
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.7128373980522156
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.49881812930107117
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5964654684066772
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7240198850631714
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8938143253326416
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5442948341369629
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7119534015655518
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8175744414329529
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.6236103773117065
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9216637015342712
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5207728147506714
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7081661224365234
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.5631479024887085
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8975006937980652
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5986061096191406
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.529833972454071
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6940606236457825
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8954050540924072
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6278123259544373
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4068726599216461
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.5
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8503507375717163
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8400346636772156
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6055129170417786
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5169713497161865
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7800679206848145
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8897442817687988
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5821586847305298
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5223278999328613
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8139273524284363
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8417638540267944
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5351826548576355
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6031396389007568
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.9027075171470642
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9721383452415466
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5530519485473633
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6364046335220337
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.6763180494308472
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9730414748191833
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5340383052825928
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5226768255233765
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7817659378051758
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8902578353881836
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6283988952636719
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.7248121500015259
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8010966181755066
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.9715433120727539
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.4937180280685425
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5114086270332336
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8109936118125916
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8604032397270203
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5053838491439819
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5368358492851257
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8371915221214294
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8420041799545288
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5786531567573547
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.39193785190582275
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.9163849949836731
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8649547696113586
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6201611757278442
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5520947575569153
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.9114000797271729
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8806858658790588
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6765179634094238
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5783200263977051
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.7310584783554077
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.763725757598877
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.7075179219245911
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5060163140296936
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.596714198589325
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7790493965148926
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.7122581601142883
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5300356149673462
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7766713500022888
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8354835510253906
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6496564745903015
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9408057928085327
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6243744492530823
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4299211800098419
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.9035074710845947
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8712471723556519
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5864080190658569
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6959505081176758
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.6045011878013611
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9627081155776978
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6443578600883484
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.4605770409107208
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.562176525592804
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7367426156997681
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9136179685592651
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6505305171012878
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7508273124694824
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7632763385772705
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8829231858253479
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7170892953872681
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6133642792701721
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8235529661178589
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.6787081956863403
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.46664631366729736
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7284591794013977
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.851952850818634
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.7069593667984009
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9115970134735107
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7598820328712463
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5731727480888367
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6513548493385315
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.6333024501800537
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8674876093864441
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5364609360694885
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.4666736423969269
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.6791786551475525
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8644824624061584
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9088762998580933
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6919188499450684
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.62615567445755
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.5597918629646301
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8369155526161194
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5089731216430664
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6622229218482971
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8670357465744019
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.4294135868549347
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9401084780693054
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.8471135497093201
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6827715635299683
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8264004588127136
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9793779253959656
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5286437273025513
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5299389958381653
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.829153835773468
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.8240930438041687
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5784451961517334
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6856294274330139
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7772998809814453
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.46284136176109314
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.7759647965431213
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5029420852661133
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.6895967721939087
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8148471713066101
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9309715032577515
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5386742353439331
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5114086866378784
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7596912384033203
+        },
+        {
+          "field": "risk",
+          "correct": false,
+          "confidence": 0.5170663595199585
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.5475260019302368
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.5461533069610596
+        },
+        {
+          "field": "needs_review",
+          "correct": false,
+          "confidence": 0.531209409236908
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.8220799565315247
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.8193594217300415
+        },
+        {
+          "field": "urgency",
+          "correct": false,
+          "confidence": 0.6737540364265442
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7005294561386108
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.7028857469558716
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9530363082885742
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.5762202143669128
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.7285958528518677
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.8807970285415649
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.4330672323703766
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9237202405929565
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7545154690742493
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": false,
+          "confidence": 0.6923311352729797
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.7057850360870361
+        },
+        {
+          "field": "outcome",
+          "correct": false,
+          "confidence": 0.5576967000961304
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.9668449759483337
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.6300110220909119
+        }
+      ],
+      [
+        {
+          "field": "action",
+          "correct": true,
+          "confidence": 0.5564317107200623
+        },
+        {
+          "field": "needs_review",
+          "correct": true,
+          "confidence": 0.622459352016449
+        },
+        {
+          "field": "outcome",
+          "correct": true,
+          "confidence": 0.8917822241783142
+        },
+        {
+          "field": "risk",
+          "correct": true,
+          "confidence": 0.7657825350761414
+        },
+        {
+          "field": "urgency",
+          "correct": true,
+          "confidence": 0.7046369910240173
+        }
+      ]
+    ],
+    "mean_confidence": 0.6927680921554565,
+    "mean_negative_log_likelihood": 1.1041233952064067
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 28.43
+}

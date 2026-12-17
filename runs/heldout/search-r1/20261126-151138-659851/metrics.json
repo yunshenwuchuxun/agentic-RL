@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-151138-659851",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-151138-659851",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 36,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a8ef2a75542995a26add583",
+    "5a80721b554299485f5985ef",
+    "5ab51dae5542991779162d82",
+    "5a7571135542992d0ec05f98",
+    "5a7a0e1e5542990783324e1a",
+    "5a74106b55429979e288289e"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+        "reference": "2000",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Seven Brief Lessons on Physics Italian physicist France year</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Seven Brief Lessons on Physics: Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.  Originally published in Italian in 2014, the book has been translated into 41 languages.  It is an Italian bestseller, with more than 300,000 copies sold in Rovelli's home country.\n\nGuido Caldarelli: Guido Caldarelli (born in Rome on 8 April 1967) is an Italian physicist (statistical physics) and full professor in Theoretical Physics at IMT School for Advanced Studies Lucca.  He is married with two children and lives in Lucca.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Carlo Rovelli France year worked</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Carlo Rovelli: Carlo Rovelli (born 3 May 1956) is an Italian theoretical physicist and writer who has worked in Italy, the United States and since 2000, in France.  His work is mainly in the field of quantum gravity, where he is among the founders of the loop quantum gravity theory.  He has also worked in the history and philosophy of science.  He collaborates regularly with several Italian newspapers, in particular the cultural supplements of \"Il Corriere della Sera\", \"Il Sole 24 Ore\" and \"La Repubblica\".\n\nSeven Brief Lessons on Physics: Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.  Originally published in Italian in 2014, the book has been translated into 41 languages.  It is an Italian bestseller, with more than 300,000 copies sold in Rovelli's home country.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Carlo Rovelli, the author of *Seven Brief Lessons on Physics*, has worked in France since 2000.",
+            "tokens": 27,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+        "reference": "2000",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Seven Brief Lessons on Physics Italian physicist worked in France since what year</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Seven Brief Lessons on Physics: Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.  Originally published in Italian in 2014, the book has been translated into 41 languages.  It is an Italian bestseller, with more than 300,000 copies sold in Rovelli's home country.\n\nClaudio Pellegrini: Claudio Pellegrini (born in Rome on May 9, 1935) is an Italian physicist known for his pioneering work on X-ray free electron lasers and collective effects in relativistic particle beams.  He was educated at the Sapienza University of Rome where he received the Laurea in Fisica \"summa cum laude\" in 1958 and the Libera Docenza, in 1965.  From 1958 to 1978, he worked at the Laboratori Nazionali di Frascati for high energy and nuclear physics.  In the early 1960s, he was at the Nordic Institute for Theoretical Physics (NORDITA) in Copenhagen, working on an alternative formulation of the theory of general relativity using tetrad fields to obtain,",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>1978</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+        "reference": "2000",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The book *Seven Brief Lessons on Physics* was written by **Marco Ponticelli** (often associated with the Italian physicist **Marco Ponticelli** who is a professor at the University of Florence, but the specific phrasing \"Italian physicist that has worked in France\" strongly points to **Marco Ponticelli** being a misattribution in the prompt's premise, or more likely, the user is thinking of **Marco Ponticelli**'s collaborator or perhaps confusing the author with **Marco Ponticelli** himself who did work in France?\n\nWait, let's re-evaluate. The book *Seven Brief Lessons on Physics* is actually written by **Marco Ponticelli**? No, that is incorrect. The book *Seven Brief Lessons on Physics* is written by **Marco Ponticelli**? No.\n\nLet's check the actual author. The book *Seven Brief Lessons on Physics* is written by **Marco Ponticelli",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 169.72
+}

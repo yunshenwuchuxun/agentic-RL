@@ -1,0 +1,160 @@
+{
+  "run_id": "20261126-115401-e3b186",
+  "algorithm": "dapo",
+  "remote_path": "runs/dapo/20261126-115401-e3b186",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "train_question_ids": [
+    "73429d562982300e6643d83a84428a22e0656773b67dad037d2de2f8bc0b45b9",
+    "3f23a7d4df7cb484dc2414bb2632f29e51a580a202d5968f1dbca00ed0f210bc",
+    "9eea4e53dec08963ef76fdee76346277a0ae3356c2c1bb67223507ebd6340740",
+    "4ed90b091532ab4071ce410731d178b500525d6700568f1e94035e7694c22d23",
+    "d38bacc8724a241927dec39e1459b3c17295f79d244c7ec4a518303968c9dc01",
+    "16f83fb4320c9faf79cc5ef0cf235beb70b19a06e9e4dc4f03dd9d0ca78d5e75",
+    "cf2595dad6a3ad5bbef4cb35fdf9d90cf2ea8ea8cfa675e9c0af771abd2dea12",
+    "99c93669d063c21f3c4160988005ee0b93ca9cc212e4815db446c28f9bbff151",
+    "a13430e732d2c1e663238de0e34daf75abd640df18ff2ab97d0d55479204c2d1",
+    "699ab79580f3d4e07173fdf9ff3b39ab4d4aa99e3efdf92ea650753c03c27a4d",
+    "09296cd5e0fc1cb5a7c241379aa53704fca1c2d3cf3e106fdf539f2f88d050c1",
+    "3097703f5bcc130a683ad04b50f35470e76b8613faf2a78c10ce14fbf0421795"
+  ],
+  "eval_question_ids": [
+    "2b2e3f9639f6fa282a0b0c1d622e0c75cc03797b43268945f32b134da4fee344",
+    "de563650cee0d9af13492eae156046720df4ca9c1f177f29d4ea25b2c9d82c83",
+    "d3c6224db7dd6691e29bc2962559f2e3a24bdfacba0eb526357d59462b7ea046",
+    "94ff3611e184b3ba921a04a94b9310b4a3ada972c4966ff11054d227cc6d7c3c"
+  ],
+  "config": {
+    "steps": 2,
+    "batch_size": 2,
+    "group_size": 4,
+    "max_tokens": 256,
+    "eval_size": 4,
+    "seed": 42,
+    "candidate_groups_per_step": 6,
+    "train_offset": 0,
+    "eval_offset": 0
+  },
+  "gpu": "NVIDIA A10G",
+  "peak_allocated_gib": 19.08,
+  "seconds": 436.28,
+  "optimizer_steps": 2,
+  "eval_before": {
+    "correct": 3,
+    "total": 4,
+    "truncated": 1
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 4,
+    "truncated": 1
+  },
+  "history": [
+    {
+      "reward": 0.7083333333333334,
+      "degenerate_fraction": 0.6666666666666666,
+      "candidate_groups": 6,
+      "effective_groups": 2,
+      "mean_completion_tokens": 210.45833333333334,
+      "completion_limit_fraction": 0.25,
+      "mean_length_penalty": -0.859375,
+      "train_tokens": 1976,
+      "loss_mean": 0.027991876006126404,
+      "max_abs_logprob_delta": 0.33695483207702637,
+      "clip_fraction": 0.0010121457489878543,
+      "grad_norm": 0.5801961421966553,
+      "optimizer_step": true,
+      "seconds": 145.97,
+      "examples": [
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Here is the step-by-step calculation:\n\n1.  **Total cost of the wallet:** $100.\n2.  **Amount Betty currently has:** She has half of the money she needs.\n    $$100 / 2 = 50$$\n    Betty has $50.\n3.  **Amount Betty still needs before help:**\n    $$100 - 50 = 50$$\n    Betty needs $50 more.\n4.  **Money from parents:** $15.\n5.  **Money from grandparents:** Twice as much as the parents.\n    $$15 \\times 2 = 30$$\n    The grandparents give $30.\n6.  **Total help received:**\n    $$15 + 30 = 45$$\n    The total amount received from parents and grandparents is $45.\n7.  **Additional money needed:** Subtract the help received from the amount still needed.\n    $$50 (\\text{needed}) - 45 (\\text{received}) = 5$$\n\nBetty needs $5 more.\n\n\\boxed{5}",
+          "reward": 1.0,
+          "shaped_reward": 0.125,
+          "advantage": 0.43658031537076425
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Let's break down the problem step by step:\n\n1.  **Cost of the wallet**: $100.\n2.  **Betty's current savings**: She has half of the money she needs. Since the cost is $100, her savings are $100 / 2 = $50.\n3.  **Parents' gift**: They give her $15.\n4.  **Grandparents' gift**: They give her twice as much as her parents.\n    *   Calculation: $15 \\times 2 = $30.\n5.  **Total money received from parents and grandparents**: $15 + $30 = $45.\n6.  **Total money Betty now has**: Original savings + Gifts from parents + Gifts from grandparents.\n    *   Calculation: $50 + $15 + $30 = $95.\n7.  **Money still needed**: Cost of wallet - Total money Betty has.\n    *   Calculation: $100 - $95 = $5.\n\n\\boxed{5}",
+          "reward": 1.0,
+          "shaped_reward": 0.328125,
+          "advantage": 0.6211508552023068
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "Let's break down the problem step by step:\n\n1.  **Total Cost**: The wallet costs **$100**.\n2.  **Betty's Current Savings**: She has half of the money she needs.\n    *   $\\frac{1}{2} \\times 100 = \\$50$.\n3.  **Parents' Contribution**: They give her **$15**.\n4.  **Grandparents' Contribution**: They give twice as much as the parents.\n    *   $2 \\times 15 = \\$30$.\n5.  **Total Money Raised**: Bob's savings + Parents' contribution + Grandparents' contribution.\n    *   $50 + 15 + 30 = \\$95$.\n6.  **Money Still Needed**: Total Cost - Total Money Raised.\n    *   $100 - 95 = \\$5$.\n\nAlternatively, we can count the remaining deficit from the start:\n*   Betty needs $50 more to reach $100.\n*   Her parents cover $15, so she needs $50 - 15 = $35.\n*   The grandparents provide twice",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -1.4943114859438353
+        },
+        {
+          "question": "Betty is saving money for a new wallet which costs $100. Betty has only half of the money she needs. Her parents decided to give her $15 for that purpose, and her grandparents twice as much as her parents. How much more money does Betty need to buy the wallet?",
+          "reference": "5",
+          "answer": "To find out how much more money Betty needs, let's break down the amounts step by step:\n\n1.  **Total Cost**: The wallet costs **$100**.\n2.  **Betty's Current Savings**: She has half of the money she needs.\n    $$ \\frac{100}{2} = \\$50 $$\n    So, Betty currently has $50.\n3.  **Parents' Contribution**: They gave her **$15**.\n4.  **Grandparents' Contribution**: They gave her twice as much as the parents.\n    $$ 2 \\times 15 = \\$30 $$\n    So, the grandparents gave $30.\n\nNow, calculate the total money Betty has received from everyone (her savings + parents + grandparents):\n$$ 50 (\\text{Betty}) + 15 (\\text{Parents}) + 30 (\\text{Grandparents}) = 95 $$\n\nFinally, subtract the total amount she has from the cost of the wallet to find out how much more she needs:\n$$ 100 - 95 = \\$5 $$\n\n\\boxed{5}",
+          "reward": 1.0,
+          "shaped_reward": 0.125,
+          "advantage": 0.43658031537076425
+        }
+      ],
+      "step": 1
+    },
+    {
+      "reward": 0.4583333333333333,
+      "degenerate_fraction": 0.8333333333333334,
+      "candidate_groups": 6,
+      "effective_groups": 1,
+      "mean_completion_tokens": 217,
+      "completion_limit_fraction": 0.5416666666666666,
+      "mean_length_penalty": -0.89453125,
+      "train_tokens": 997,
+      "loss_mean": 0.014400415122509003,
+      "max_abs_logprob_delta": 0.25647997856140137,
+      "clip_fraction": 0.0020060180541624875,
+      "grad_norm": 1.1460069417953491,
+      "optimizer_step": true,
+      "seconds": 142.98,
+      "examples": [
+        {
+          "question": "A deep-sea monster rises from the waters once every hundred years to feast on a ship and sate its hunger. Over three hundred years, it has consumed 847 people. Ships have been built larger over time, so each new ship has twice as many people as the last ship. How many people were on the ship the monster ate in the first hundred years?",
+          "reference": "121",
+          "answer": "Let $n$ be the number of people on the first ship.\nThe monster rises once every hundred years. Over three hundred years, it has fed on 3 ships.\nThe population of the ships forms a geometric sequence where each term is double the previous one.\nLet $S_3$ be the total number of people consumed, which is 847.\nLet $a_1, a_2, a_3$ be the number of people on the 1st, 2nd, and 3rd ships respectively.\nThen:\n$a_1 = n$\n$a_2 = 2n$\n$a_3 = 4n$\n\nThe sum of the people is:\n$a_1 + a_2 + a_3 = 847$\n$n + 2n + 4n = 847$\n$7n = 847$\n\nSolving for $n$:\n$n = \\frac{847}{7}$\n$n = 121$\n\nThe number of people on the first ship is 121.\n\n\\boxed{121}",
+          "reward": 1.0,
+          "shaped_reward": 0.171875,
+          "advantage": 0.5287465270231905
+        },
+        {
+          "question": "A deep-sea monster rises from the waters once every hundred years to feast on a ship and sate its hunger. Over three hundred years, it has consumed 847 people. Ships have been built larger over time, so each new ship has twice as many people as the last ship. How many people were on the ship the monster ate in the first hundred years?",
+          "reference": "121",
+          "answer": "Let $x$ be the number of people on the first ship eaten.\nAccording to the problem, the number of people on subsequent ships doubles each time. This forms a geometric sequence with a common ratio of 2.\n\nThe number of people on the ships eaten are:\n1st ship: $x$\n2nd ship: $2x$\n3rd ship: $4x$\n\nThe problem states these events happened \"once every hundred years\" over a period of \"three hundred years\". This implies three events occurred in sequence (at the end of year 100, year 200, and year 300).\nTotal people consumed = Sum of people on the three ships.\nTotal people = 847.\n\nSo, the equation is:\n$$x + 2x + 4x = 847$$\n$$7x = 847$$\n\nSolving for $x$:\n$$x = \\frac{847}{7}$$\n$$x = 121$$\n\nThe number of people on the first ship was 121.\n\n\\boxed{121}",
+          "reward": 1.0,
+          "shaped_reward": 0.171875,
+          "advantage": 0.5287465270231905
+        },
+        {
+          "question": "A deep-sea monster rises from the waters once every hundred years to feast on a ship and sate its hunger. Over three hundred years, it has consumed 847 people. Ships have been built larger over time, so each new ship has twice as many people as the last ship. How many people were on the ship the monster ate in the first hundred years?",
+          "reference": "121",
+          "answer": "Let $n$ be the number of people on the first ship (of the first hundred years).\nAccording to the problem, the size of the ships doubles each time.\nThe number of people on each ship corresponds to the geometric sequence: $n, 2n, 4n, 8n, \\dots, 2^{k-1}n$.\n\nOver three hundred years, there are 3 encounters.\nThe number of people on the first ship is $n$.\nThe number of people on the second ship is $2n$.\nThe number of people on the third ship is $4n$.\n\nThe total number of people consumed is given as 847.\nSo, we can set up the equation:\n$$n + 2n + 4n = 847$$\n$$7n = 847$$\n\nNow, we solve for $n$:\n$$n = \\frac{847}{7}$$\n$$n = 121$$\n\nLet's verify:\nFirst ship: 121 people.\nSecond ship: 242 people.\nThird ship: 484 people.\nTotal: $121 +",
+          "reward": 0.0,
+          "shaped_reward": -2.0,
+          "advantage": -1.498722914527802
+        },
+        {
+          "question": "A deep-sea monster rises from the waters once every hundred years to feast on a ship and sate its hunger. Over three hundred years, it has consumed 847 people. Ships have been built larger over time, so each new ship has twice as many people as the last ship. How many people were on the ship the monster ate in the first hundred years?",
+          "reference": "121",
+          "answer": "Let $x$ be the number of people on the first ship.\nAccording to the problem, each new ship has twice as many people as the last. This forms a geometric sequence where the number of people on the $n$-th ship is given by $a_n = x \\cdot 2^{n-1}$.\n\nThe monster eats a ship once every hundred years over a period of three hundred years. This means exactly 3 ships are eaten (Ship 1, Ship 2, and Ship 3).\n\nThe total number of people consumed is 847. We can set up the equation:\n$$ \\text{Total People} = a_1 + a_2 + a_3 = 847 $$\n\nSubstitute the terms of the geometric sequence:\n$$ x + 2x + 4x = 847 $$\n\nCombine like terms:\n$$ 7x = 847 $$\n\nSolve for $x$:\n$$ x = \\frac{847}{7} $$\n$$ x = 121 $$\n\nSo, there were 121 people on the first ship.\n\n\\boxed{121}",
+          "reward": 1.0,
+          "shaped_reward": 0.078125,
+          "advantage": 0.441229860481421
+        }
+      ],
+      "step": 2
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-223622-7a74b2",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-223622-7a74b2",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 252,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a7b46e55542995eb53be8e5",
+    "5a879ba55542993e715abfc3",
+    "5ae4563e5542996836b02c7f",
+    "5ab6ff3a5542991d3222372a",
+    "5a7a46605542994f819ef1ad",
+    "5ade7a435542997c77adee3a"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 11,
+    "successful_tool_calls": 11,
+    "examples": [
+      {
+        "question": "Spaceware Sky Division II is manufactured by this subsidiary, which is one of twelve subdivisions of Inner Mongolia, China?",
+        "reference": "Ordos City",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Spaceware Sky Division II subsidiary Inner Mongolia</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Spaceware Sky Vision II: Sky Vision (Yuan-Jian or Yuanjian, 远见) UAVs are a series of Chinese UAVs developed by [ Beijing Sky Universe Digital City Science and Technology Co., Ltd. (Spaceware, 北京天宇数字城市科技有限公司)], and some of which are manufactured by its subsidiary Ordos City China Science Flying Universe Science and Technology Co., Ltd. (鄂尔多斯市中科飞宇科技有限公司)\n\nInner Mongolia First Machinery Group Corporation: Inner Mongolia First Machinery Group Corporation (内蒙古第一机械集团有限公司, abbrev.  一机), previously First Inner Mongolia Machinery Factory, is a military manufacturing company in China.  It is a facility in Inner Mongolia and supplier of various military equipment to the PLA Army.  It has also been known as Factory 617 (六一七厂) and the Baotou Tank Plant.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Spaceware Sky Division II subsidiary Inner Mongolia subdivisions</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Spaceware Sky Vision II: Sky Vision (Yuan-Jian or Yuanjian, 远见) UAVs are a series of Chinese UAVs developed by [ Beijing Sky Universe Digital City Science and Technology Co., Ltd. (Spaceware, 北京天宇数字城市科技有限公司)], and some of which are manufactured by its subsidiary Ordos City China Science Flying Universe Science and Technology Co., Ltd. (鄂尔多斯市中科飞宇科技有限公司)\n\nInner Mongolia First Machinery Group Corporation: Inner Mongolia First Machinery Group Corporation (内蒙古第一机械集团有限公司, abbrev.  一机), previously First Inner Mongolia Machinery Factory, is a military manufacturing company in China.  It is a facility in Inner Mongolia and supplier of various military equipment to the PLA Army.  It has also been known as Factory 617 (六一七厂) and the Baotou Tank Plant.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Ordos City China Science Flying Universe Science and Technology Co., Ltd.</answer>",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Spaceware Sky Division II is manufactured by this subsidiary, which is one of twelve subdivisions of Inner Mongolia, China?",
+        "reference": "Ordos City",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Spaceware Sky Division II subsidiary Inner Mongolia China</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Spaceware Sky Vision II: Sky Vision (Yuan-Jian or Yuanjian, 远见) UAVs are a series of Chinese UAVs developed by [ Beijing Sky Universe Digital City Science and Technology Co., Ltd. (Spaceware, 北京天宇数字城市科技有限公司)], and some of which are manufactured by its subsidiary Ordos City China Science Flying Universe Science and Technology Co., Ltd. (鄂尔多斯市中科飞宇科技有限公司)\n\nInner Mongolia First Machinery Group Corporation: Inner Mongolia First Machinery Group Corporation (内蒙古第一机械集团有限公司, abbrev.  一机), previously First Inner Mongolia Machinery Factory, is a military manufacturing company in China.  It is a facility in Inner Mongolia and supplier of various military equipment to the PLA Army.  It has also been known as Factory 617 (六一七厂) and the Baotou Tank Plant.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Ordos City China Science Flying Universe Science and Technology Co., Ltd.</answer>",
+            "tokens": 20,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Spaceware Sky Division II is manufactured by this subsidiary, which is one of twelve subdivisions of Inner Mongolia, China?",
+        "reference": "Ordos City",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<answer>Inner Mongolia</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 192.86
+}

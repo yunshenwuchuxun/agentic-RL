@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-021725-01f07f",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-021725-01f07f",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 194,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "236ac935eabcc13702d06d3ca0ccf84046b3a0134d51f20b58d7565ab4791532",
+    "f63234bab7641eca3157f7f439feee626542fd2bf3c83731cb5e1425d30955b9",
+    "a77ce578740f0707125d98c2883d3be1120dcb5266d42dc530976a1978396633",
+    "47ddcefbf8e739751cb692d151dbf11326232f22d4b102b4ac9df8eee5b7fe75",
+    "bd4992524c6e0423e384132ac3bc4f10ae5c68a0dab570ae97cb6350ef3ea70b",
+    "7ca0e77eaa61c65b9b498c2f10a0bd23bba77a585128144380f1e653d3cbc6dc",
+    "8c508389106306ae864c1ef86595aa13980751f2f0220e3110b444ca2953a570",
+    "6425d55456f47c925810a56d3d85e30c8538941882ef7a575345683559233540"
+  ],
+  "eval_before": {
+    "correct": 8,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Violetta wants to buy new crayons. She needs them in 5 different colors and prepared $20 for this purchase. One crayon costs $2. How much change will she get?",
+        "reference": "Violetta is going to pay 5 * 2 = $<<5*2=10>>10 for the crayons she wants.\nIf she pays $20, she will get 20 - 10 = $<<20-10=10>>10 of change.\n#### 10",
+        "answer": "To find the amount of change Violetta will get, we first calculate the total cost of the crayons and then subtract that from the amount she prepared.\n\n1.  **Calculate the total cost:**\n    Violetta needs 5 crayons, and each crayon costs $2.\n    $$ \\text{Total Cost} = 5 \\times 2 = 10 $$\n    So, the total cost is $10.\n\n2.  **Calculate the change:**\n    Violetta prepared $20.\n    $$ \\text{Change} = \\text{Amount Prepared} - \\text{Total Cost} $$\n    $$ \\text{Change} = 20 - 10 = 10 $$\n\nThe change she will get is 10.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A pen costs as much as a pencil and eraser combined. A pencil costs $1.20 and an eraser costs $0.30. How much will 8 pens cost?",
+        "reference": "A pen costs $1.20 + $0.30 = $<<1.20+0.30=1.50>>1.50.\nSo, 8 pens cost $1.50 x 8 = $<<8*1.5=12>>12.\n#### 12",
+        "answer": "First, determine the cost of a single pen.\nThe problem states: \"A pen costs as much as a pencil and eraser combined.\"\nCost of a pencil = $1.20\nCost of an eraser = $0.30\n\nCost of one pen = Cost of pencil + Cost of eraser\nCost of one pen = $1.20 + $0.30 = $1.50\n\nNext, calculate the cost of 8 pens.\nTotal cost = 8 * Cost of one pen\nTotal cost = 8 * $1.50\nTotal cost = $12.00\n\nThe numerical answer is 12.\n\n\\boxed{12}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "200 pounds of carrots are to be distributed to 40 restaurants in a certain city. Each restaurant is to receive 2 pounds of carrots. How many pounds of carrots will not be used?",
+        "reference": "The restaurants need 40 * 2 = <<40*2=80>>80 lbs. of carrots.\nSo 200 - 80 = <<200-80=120>>120 lbs. of carrots will not be used.\n#### 120",
+        "answer": "To find out how many pounds of carrots will not be used, we first calculate the total amount of carrots distributed to the restaurants.\n\n1.  **Calculate the total distributed:**\n    There are 40 restaurants, and each receives 2 pounds.\n    $$40 \\text{ restaurants} \\times 2 \\text{ pounds/restaurant} = 80 \\text{ pounds}$$\n\n2.  **Calculate the remaining amount:**\n    Subtract the distributed amount from the initial total.\n    $$200 \\text{ pounds (total)} - 80 \\text{ pounds (distributed)} = 120 \\text{ pounds}$$\n\nThe number of pounds of carrots that will not be used is 120.\n\n\\boxed{120}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 7,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Violetta wants to buy new crayons. She needs them in 5 different colors and prepared $20 for this purchase. One crayon costs $2. How much change will she get?",
+        "reference": "Violetta is going to pay 5 * 2 = $<<5*2=10>>10 for the crayons she wants.\nIf she pays $20, she will get 20 - 10 = $<<20-10=10>>10 of change.\n#### 10",
+        "answer": "To find out how much change Violetta will get, we follow these steps:\n\n1.  **Calculate the total cost**:\n    Violetta needs 5 crayons, and each crayon costs $2.\n    $$ \\text{Total Cost} = 5 \\times 2 = 10 $$\n    So, the total cost is $10.\n\n2.  **Calculate the change**:\n    Violetta prepared $20 for the purchase.\n    $$ \\text{Change} = \\text{Amount Prepared} - \\text{Total Cost} $$\n    $$ \\text{Change} = 20 - 10 = 10 $$\n\nThe change she will get is 10.\n\n\\boxed{10}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "A pen costs as much as a pencil and eraser combined. A pencil costs $1.20 and an eraser costs $0.30. How much will 8 pens cost?",
+        "reference": "A pen costs $1.20 + $0.30 = $<<1.20+0.30=1.50>>1.50.\nSo, 8 pens cost $1.50 x 8 = $<<8*1.5=12>>12.\n#### 12",
+        "answer": "First, let's determine the cost of a single pen.\nThe problem states:\n- Cost of a pencil = $1.20\n- Cost of an eraser = $0.30\n- Cost of a pen = Cost of a pencil + Cost of an eraser\n\nSo, the cost of one pen is:\n$1.20 + $0.30 = $1.50\n\nNext, we need to find the total cost for 8 pens.\nTotal cost = Number of pens $\\times$ Cost per pen\nTotal cost = $8 \\times 1.50$\n\nCalculation:\n$8 \\times 1.50 = 12.00$\n\nThe numerical answer is 12.\n\n\\boxed{12}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "200 pounds of carrots are to be distributed to 40 restaurants in a certain city. Each restaurant is to receive 2 pounds of carrots. How many pounds of carrots will not be used?",
+        "reference": "The restaurants need 40 * 2 = <<40*2=80>>80 lbs. of carrots.\nSo 200 - 80 = <<200-80=120>>120 lbs. of carrots will not be used.\n#### 120",
+        "answer": "To find out how many pounds of carrots will not be used, we first calculate the total amount of carrots distributed to the restaurants.\n\n1.  **Calculate the total distributed:**\n    There are 40 restaurants, and each receives 2 pounds.\n    $$40 \\text{ restaurants} \\times 2 \\text{ pounds/restaurant} = 80 \\text{ pounds}$$\n\n2.  **Calculate the remaining amount:**\n    Subtract the distributed amount from the initial total.\n    $$200 \\text{ pounds (total)} - 80 \\text{ pounds (distributed)} = 120 \\text{ pounds}$$\n\nThe amount of carrots not used is 120.\n\n\\boxed{120}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "seconds": 268.48
+}

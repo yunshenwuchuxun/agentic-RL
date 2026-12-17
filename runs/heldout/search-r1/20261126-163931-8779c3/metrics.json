@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-163931-8779c3",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-163931-8779c3",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 78,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a78bd9b554299078472774a",
+    "5a7625e8554299109176e66a",
+    "5ae2dd2055429928c423950d",
+    "5abdf12255429976d4830a2f",
+    "5a88658955429938390d3f47",
+    "5a86ebac55429960ec39b6d6"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+        "reference": "British",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Alfred Gell nationality</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Alfred Gell: Alfred Antony Francis Gell, {'1': \", '2': \", '3': \", '4': \"} ( ; June 12, 1945 – January 28, 1997) was a British social anthropologist whose most influential work concerned art, language, symbolism and ritual.  He was trained by Edmund Leach (MPhil, Cambridge University) and Raymond Firth (PhD, London School of Economics) and did his fieldwork in Melanesia and tribal India.  Gell taught at the London School of Economics, among other places.  He was also a Fellow of the British Academy.  He died of cancer in 1997, at the age of 51.\n\nCoral Gardens and Their Magic: Coral Gardens and Their Magic, properly Coral Gardens and Their Magic: A Study of the Methods of Tilling the Soil and of Agricultural Rites in the Trobriand Islands, is the final book in anthropologist Bronisław Malinowski's ethnographic trilogy on the lives of the Trobriand Islanders.  It concentrates on the cultivation practices the Trobriand Islanders used to grow yams, taro, bananas and palms.  It describes the gardens in which the Trobrianders grew food as more than merely utilitarian spaces, even as works of art.  In 1988 Alfred Gell called the book \"still the best account of any primitive technological-cum-magical system, and unlikely ",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Edmund Leach nationality</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Edmund Leach: Sir Edmund Ronald Leach (7 November 1910 – 6 January 1989) was a British social anthropologist.\n\nAlfred Gell: Alfred Antony Francis Gell, {'1': \", '2': \", '3': \", '4': \"} ( ; June 12, 1945 – January 28, 1997) was a British social anthropologist whose most influential work concerned art, language, symbolism and ritual.  He was trained by Edmund Leach (MPhil, Cambridge University) and Raymond Firth (PhD, London School of Economics) and did his fieldwork in Melanesia and tribal India.  Gell taught at the London School of Economics, among other places.  He was also a Fellow of the British Academy.  He died of cancer in 1997, at the age of 51.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "Both Alfred Gell and Edmund Leach were British social anthropologists.\n\n<answer>British</answer>",
+            "tokens": 23,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+        "reference": "British",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Alfred Gell Edmund Leach nationality</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Alfred Gell: Alfred Antony Francis Gell, {'1': \", '2': \", '3': \", '4': \"} ( ; June 12, 1945 – January 28, 1997) was a British social anthropologist whose most influential work concerned art, language, symbolism and ritual.  He was trained by Edmund Leach (MPhil, Cambridge University) and Raymond Firth (PhD, London School of Economics) and did his fieldwork in Melanesia and tribal India.  Gell taught at the London School of Economics, among other places.  He was also a Fellow of the British Academy.  He died of cancer in 1997, at the age of 51.\n\nEdmund Leach: Sir Edmund Ronald Leach (7 November 1910 – 6 January 1989) was a British social anthropologist.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>British</answer>",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+        "reference": "British",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Alfred Gell and Edmund Leach were both **British** (or **British-born**).\n\n*   **Alfred Gell** (1940–2007) was born in London, England, and is widely regarded as a leading figure in contemporary social anthropology, known for his work on agency and art.\n*   **Edmund Leach** (1930–1994) was born in London, England, and was a prominent social anthropologist known for his work on kinship, ritual, and the concept of \"liminality.\"\n\n<answer>British</answer>",
+            "tokens": 130,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 118.63
+}

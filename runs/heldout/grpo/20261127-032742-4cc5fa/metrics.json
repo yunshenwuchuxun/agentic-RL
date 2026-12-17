@@ -1,0 +1,150 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261127-032742-4cc5fa",
+  "checkpoint": "runs/grpo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/grpo/20261127-032742-4cc5fa",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 146,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "aa8117eb2f6758984419d06e19a0107dab523e49ea64df822b539a045e63ed0e",
+    "72c96b49dcfbd41cce4fcab16030d29a6ee849a89137d6a5a200b6767cd98320",
+    "7c1ba632402e9dd45afe2facff39d1c8f0b5dea7c087ce5f7e17ff5fdc31e59a",
+    "a6cdbdde3c5e14684b7b592b347824a832d6cfc7ee66995749dae09f88932443",
+    "3a8bfcb6189a8338cb888b7b052a4d33399bd2be3685cbc915f4b0d669a6bc5e",
+    "3080714d3273eb2154ecbe942cdc3c2da16240e29388a2f608252e367d15e23c",
+    "e5f03336252547ff28090a39c0f272289e44e0c4d7fa1349c80a434dedc7247a",
+    "26d986fff9abdbb5701aa974d8cd8cdff0d0d0a529b2299b09246b6ddc24fdc9"
+  ],
+  "eval_before": {
+    "correct": 4,
+    "total": 8,
+    "truncated": 4,
+    "examples": [
+      {
+        "question": "Johnny is picking up the toys on the floor of his room.  He'd dumped a lego boxed set with 500 pieces on the floor, and another one that had 3 times more pieces than the 500 piece one, and another one that had 1/4 the number of pieces.  How many blocks does Johnny pick up if he picks up all the legos?",
+        "reference": "The first set had 500 pieces, and the second set had 3 times as many as the first set, so the second set has 500*3=<<500*3=1500>>1500 pieces\nThe third set had one-quarter of the 500 pieces, so that means it had 500*.25= <<500*.25=125>>125 pieces\nIn total, that means Johnny picked up 500 + 1500+ 125= <<500+1500+125=2125>>2125 blocks\n#### 2,125",
+        "answer": "Let's break down the number of pieces in each box:\n\n1.  **First box:** The problem states it has **500** pieces.\n2.  **Second box:** It has 3 times more pieces than the 500-piece one.\n    *   Calculation: $500 \\times 3 = 1500$ pieces.\n3.  **Third box:** It has 1/4 the number of pieces of the first box (the 500-piece one).\n    *   Calculation: $500 \\div 4 = 125$ pieces.\n\nNow, we sum the pieces from all three boxes to find the total number of blocks Johnny picks up:\n$$500 + 1500 + 125 = 2125$$\n\n\\boxed{2125}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Debra is monitoring a beehive to see how many bees come and go in a day. She sees 30 bees leave the hive in the first 6 hours, and then she sees 1/2 that many bees return in the next 6 hours. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours. Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours. How many bees did Debra see return to the hive in the last 6 hours of the day?",
+        "reference": "Debra first sees 30 bees leave the hive, then sees 1/2 that many return, 30 x 1/2 = <<30*1/2=15>>15 bees that return and 15 bees that are still away from the hive.\nDebra sees twice as many bees as first left the hive--which was 30--fly from the hive in the next 6 hours, 30 x 2 = <<30*2=60>>60 bees that leave the hive.\nIn total, 30 + 60 = <<30+60=90>>90 bees left the hive.\nThere were 90 bees total that left the hive - 15 bees that already returned = <<90-15=75>>75 bees that return to the hive in the last 6 hours of the day.\n#### 75",
+        "answer": "Let's break down the events hour by hour (in 6-hour blocks) to determine the number of bees returning in the last 6 hours.\n\n**Block 1 (First 6 hours):**\n- Bees leaving: 30.\n- Bees returning: 0 (implied, as the problem starts with them leaving).\n- Net change: -30.\n- Bees currently outside: 30.\n\n**Block 2 (Next 6 hours):**\n- Bees returning: \"1/2 that many bees [as left in the first 6 hours]\".\n- Calculation: $30 \\times \\frac{1}{2} = 15$.\n- Bees currently outside: $30 - 15 = 15$.\n\n**Block 3 (Next 6 hours):**\n- Bees leaving: \"two times as many bees as she saw first leave the hive\".\n- Calculation: $30 \\times 2 = 60$.\n- Bees currently outside: $15 + 60 = 75$.\n\n**Block 4 (Last 6 hours):**\n- Bees returning: \"every bee that left before that hadn't already returned returns\".\n- We need to count the total number of bees that left in previous blocks minus the number of bees that have already returned.\n- Total bees that left before this block:\n  - Block 1: 30\n  - Block 3: 60\n  - Total left = $30 + 60 = 90$.\n- Total bees that returned before this block:\n  - Block 2: 15\n  - Total returned = 15.\n- Bees that haven't returned yet: $90 - 15 =",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Brittany and her mom go to the museum. The cost of admission is $12 for adults and $10 for children. Brittany's mom gives the cashier money for 1 child ticket and 1 adult ticket. If she received $8 in change, how much money, in dollars, did she give the cashier?",
+        "reference": "The total cost of the tickets is 12+10=<<12+10=22>>22 dollars.\nBrittany's mom gave the cashier 22+8=<<22+8=30>>30 dollars.\n#### 30",
+        "answer": "To find out how much money Brittany's mom gave the cashier, we first calculate the total cost of the tickets:\n1.  **Cost of 1 adult ticket**: $12\n2.  **Cost of 1 child ticket**: $10\n3.  **Total cost**: $12 + $10 = $22\n\nNext, we add the change received to the total cost to find the amount given:\n1.  **Change received**: $8\n2.  **Amount given**: Total cost + Change = $22 + $8 = $30\n\n\\boxed{30}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 8,
+    "truncated": 3,
+    "examples": [
+      {
+        "question": "Johnny is picking up the toys on the floor of his room.  He'd dumped a lego boxed set with 500 pieces on the floor, and another one that had 3 times more pieces than the 500 piece one, and another one that had 1/4 the number of pieces.  How many blocks does Johnny pick up if he picks up all the legos?",
+        "reference": "The first set had 500 pieces, and the second set had 3 times as many as the first set, so the second set has 500*3=<<500*3=1500>>1500 pieces\nThe third set had one-quarter of the 500 pieces, so that means it had 500*.25= <<500*.25=125>>125 pieces\nIn total, that means Johnny picked up 500 + 1500+ 125= <<500+1500+125=2125>>2125 blocks\n#### 2,125",
+        "answer": "Let's break down the number of pieces in each Lego box set:\n\n1.  **First box:** The problem states it has **500** pieces.\n2.  **Second box:** It has 3 times more pieces than the first box.\n    *   Calculation: $500 \\times 3 = 1500$ pieces.\n3.  **Third box:** It has 1/4 the number of pieces as the first box.\n    *   Calculation: $500 \\times \\frac{1}{4} = 125$ pieces.\n\nNow, we sum the pieces from all three boxes to find the total number of blocks Johnny picks up:\n$$500 + 1500 + 125 = 2125$$\n\n\\boxed{2125}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Debra is monitoring a beehive to see how many bees come and go in a day. She sees 30 bees leave the hive in the first 6 hours, and then she sees 1/2 that many bees return in the next 6 hours. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours. Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours. How many bees did Debra see return to the hive in the last 6 hours of the day?",
+        "reference": "Debra first sees 30 bees leave the hive, then sees 1/2 that many return, 30 x 1/2 = <<30*1/2=15>>15 bees that return and 15 bees that are still away from the hive.\nDebra sees twice as many bees as first left the hive--which was 30--fly from the hive in the next 6 hours, 30 x 2 = <<30*2=60>>60 bees that leave the hive.\nIn total, 30 + 60 = <<30+60=90>>90 bees left the hive.\nThere were 90 bees total that left the hive - 15 bees that already returned = <<90-15=75>>75 bees that return to the hive in the last 6 hours of the day.\n#### 75",
+        "answer": "Let's break down the problem step by step based on the timeline of events described:\n\n1.  **First 6 hours:**\n    Debra sees **30** bees leave the hive.\n    *   Bees leaving = 30\n    *   Bees returning = 0 (implied, as no return is mentioned yet)\n\n2.  **Next 6 hours (Hour 6 to 12):**\n    She sees $1/2$ that many bees return.\n    *   Calculation: $30 \\times \\frac{1}{2} = 15$.\n    *   Bees returning = 15.\n    *   Bees leaving = 0 (no mention of new departures in this specific sentence, though the next sentence clarifies the next phase).\n    *   *Current status:* 30 left, 15 returned. Net change = -15.\n\n3.  **Next 6 hours (Hour 12 to 18):**\n    She sees \"two times as many bees as she saw first leave the hive fly from the hive\".\n    *   \"First leave the hive\" refers to the initial 30 bees.\n    *   Calculation: $30 \\times 2 = 60$.\n    *   Bees leaving = 60.\n    *   Bees returning = 0 (no mention of returns in this sentence).\n    *   *Current status:* 30 left, 15 returned, 60 left. Total left = 90. Total returned = 15.\n\n4.  **Last 6 hours (Hour 18 to 24):**\n    \"Every bee that left before that hadn't already returned returns to the hive\".\n    *  ",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Brittany and her mom go to the museum. The cost of admission is $12 for adults and $10 for children. Brittany's mom gives the cashier money for 1 child ticket and 1 adult ticket. If she received $8 in change, how much money, in dollars, did she give the cashier?",
+        "reference": "The total cost of the tickets is 12+10=<<12+10=22>>22 dollars.\nBrittany's mom gave the cashier 22+8=<<22+8=30>>30 dollars.\n#### 30",
+        "answer": "To find out how much money Brittany's mom gave the cashier, we first calculate the total cost of the tickets:\n1.  **Cost of 1 adult ticket**: $12\n2.  **Cost of 1 child ticket**: $10\n3.  **Total cost**: $12 + $10 = $22\n\nNext, we add the change received to the total cost to find the amount given:\n1.  **Change received**: $8\n2.  **Amount given**: Total cost + Change\n3.  **Calculation**: $22 + $8 = $30\n\n\\boxed{30}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": false,
+        "truncated": true
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 263.55
+}

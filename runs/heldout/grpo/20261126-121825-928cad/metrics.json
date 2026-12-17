@@ -1,0 +1,78 @@
+{
+  "algorithm": "grpo",
+  "run_id": "20261126-121825-928cad",
+  "checkpoint": "runs/grpo/20261126-114125-5aced9",
+  "remote_path": "runs/heldout/grpo/20261126-121825-928cad",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 4,
+  "size": 4,
+  "max_tokens": 256,
+  "eval_question_ids": [
+    "d28df8f7b843b4df5e4f44d0f267a8d90f9bd47e0ccb23c848b1462f4abffd88",
+    "f76242d8ac82991c0a510d65901528f165ea57ae3b2653ff9be9c0d0c6c79fae",
+    "6e9d9c1d48eaa2d8bf8146d69832151bf2840b741813d8e5a8a34c3b68844533",
+    "6710fc83e60aca754f988ee29df093f21bef44b7019c137c6320573c88e04fa3"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 4,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate meals. In the morning, she gives her flock of chickens 15 cups of feed.  In the afternoon, she gives her chickens another 25 cups of feed.  How many cups of feed does she need to give her chickens in the final meal of the day if the size of Wendi's flock is 20 chickens?",
+        "reference": "If each chicken eats 3 cups of feed per day, then for 20 chickens they would need 3*20=<<3*20=60>>60 cups of feed per day.\nIf she feeds the flock 15 cups of feed in the morning, and 25 cups in the afternoon, then the final meal would require 60-15-25=<<60-15-25=20>>20 cups of chicken feed.\n#### 20",
+        "answer": "To find the number of cups of feed needed for the final meal, we first determine the total amount of feed required for the entire day and then subtract the amounts already given in the morning and afternoon.\n\n1.  **Calculate the total daily feed requirement:**\n    *   Number of chickens: 20\n    *   Feed per chicken per day: 3 cups\n    *   Total cups needed = $20 \\text{ chickens} \\times 3 \\text{ cups/chicken} = 60 \\text{ cups}$.\n\n2.  **Calculate the feed already given:**\n    *   Morning feed: 15 cups\n    *   Afternoon feed: 25 cups\n    *   Total given so far = $15 + 25 = 40 \\text{ cups}$.\n\n3.  **Calculate the feed needed for the final meal:**\n    *   Feed needed = Total required - Total given\n    *   Feed needed = $60 - 40 = 20 \\text{ cups}$.\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5, but every second glass costs only 60% of the price. Kylar wants to buy 16 glasses. How much does he need to pay for them?",
+        "reference": "The discount price of one glass is 60/100 * 5 = $<<60/100*5=3>>3.\nIf every second glass is cheaper, that means Kylar is going to buy 16 / 2 = <<16/2=8>>8 cheaper glasses.\nSo for the cheaper glasses, Kylar is going to pay 8 * 3 = $<<8*3=24>>24.\nAnd for the regular-priced glasses, Kylar will pay 8 * 5 = $<<8*5=40>>40.\nSo in total Kylar needs to pay 24 + 40 = $<<24+40=64>>64 for the glasses he wants to buy.\n#### 64",
+        "answer": "To find the total cost, let's break down the pricing structure:\n1.  **Price of a single glass**: $5.\n2.  **Discounted price**: Every second glass costs 60% of the original price.\n    *   $5 \\times 0.60 = $3$.\n3.  **Number of glasses**: 16.\n\nSince the glasses are bought in pairs (1 full price, 1 discounted price), we can divide the total number of glasses by 2 to find the number of pairs:\n$$16 \\div 2 = 8 \\text{ pairs}$$\n\nNow, calculate the cost for one pair:\n$$\\$5 + \\$3 = \\$8$$\n\nFinally, multiply the cost of one pair by the number of pairs:\n$$8 \\text{ pairs} \\times \\$8/\\text{pair} = \\$64$$\n\n\\boxed{64}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together if Seattle has 20 sheep?",
+        "reference": "If Seattle has 20 sheep, Charleston has 4 * 20 sheep = <<20*4=80>>80 sheep\nToulouse has twice as many sheep as Charleston, which is 2 * 80 sheep = <<2*80=160>>160 sheep\nTogether, the three has 20 sheep + 160 sheep + 80 sheep = <<20+160+80=260>>260 sheep\n#### 260",
+        "answer": "Let's break down the problem step by step based on the information provided:\n\n1.  **Seattle**: The problem states that Seattle has **20** sheep.\n2.  **Charleston**: Charleston has 4 times as many sheep as Seattle.\n    *   Calculation: $20 \\times 4 = 80$ sheep.\n3.  **Toulouse**: Toulouse has twice as many sheep as Charleston.\n    *   Calculation: $80 \\times 2 = 160$ sheep.\n\nNow, we need to find the total number of sheep for all three cities combined:\n*   Total = (Sheep in Seattle) + (Sheep in Charleston) + (Sheep in Toulouse)\n*   Total = $20 + 80 + 160$\n*   Total = $100 + 160$\n*   Total = $260$\n\n\\boxed{260}",
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 4,
+    "truncated": 2,
+    "examples": [
+      {
+        "question": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, mealworms and vegetables to help keep them healthy.  She gives the chickens their feed in three separate meals. In the morning, she gives her flock of chickens 15 cups of feed.  In the afternoon, she gives her chickens another 25 cups of feed.  How many cups of feed does she need to give her chickens in the final meal of the day if the size of Wendi's flock is 20 chickens?",
+        "reference": "If each chicken eats 3 cups of feed per day, then for 20 chickens they would need 3*20=<<3*20=60>>60 cups of feed per day.\nIf she feeds the flock 15 cups of feed in the morning, and 25 cups in the afternoon, then the final meal would require 60-15-25=<<60-15-25=20>>20 cups of chicken feed.\n#### 20",
+        "answer": "To find the number of cups of feed needed for the final meal, we first determine the total amount of feed required for the entire day and then subtract the amounts already given in the morning and afternoon.\n\n1.  **Calculate the total daily feed requirement:**\n    *   Number of chickens: 20\n    *   Feed per chicken per day: 3 cups\n    *   Total cups needed = $20 \\text{ chickens} \\times 3 \\text{ cups/chicken} = 60 \\text{ cups}$.\n\n2.  **Calculate the feed already given:**\n    *   Morning feed: 15 cups\n    *   Afternoon feed: 25 cups\n    *   Total given so far = $15 + 25 = 40 \\text{ cups}$.\n\n3.  **Calculate the remaining feed for the final meal:**\n    *   Remaining feed = Total needed - Total given\n    *   Remaining feed = $60 - 40 = 20 \\text{ cups}$.\n\n\\boxed{20}",
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "question": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5, but every second glass costs only 60% of the price. Kylar wants to buy 16 glasses. How much does he need to pay for them?",
+        "reference": "The discount price of one glass is 60/100 * 5 = $<<60/100*5=3>>3.\nIf every second glass is cheaper, that means Kylar is going to buy 16 / 2 = <<16/2=8>>8 cheaper glasses.\nSo for the cheaper glasses, Kylar is going to pay 8 * 3 = $<<8*3=24>>24.\nAnd for the regular-priced glasses, Kylar will pay 8 * 5 = $<<8*5=40>>40.\nSo in total Kylar needs to pay 24 + 40 = $<<24+40=64>>64 for the glasses he wants to buy.\n#### 64",
+        "answer": "To find the total cost, let's break down the pricing structure and the number of glasses Kylar wants to buy.\n\n1.  **Total glasses:** 16\n2.  **Pricing rule:**\n    *   The 1st glass costs $5.\n    *   Every second glass (2nd, 4th, 6th, etc.) costs 60% of the regular price.\n    *   Regular price = $5.\n    *   Discounted price = $5 \\times 0.60 = $3.\n\n3.  **Categorize the glasses:**\n    *   **Odd-numbered glasses (1st, 3rd, 5th...):** These are the regular-priced glasses.\n    *   **Even-numbered glasses (2nd, 4th, 6th...):** These are the discounted glasses.\n\n4.  **Count the glasses in each category:**\n    *   Since there are 16 glasses in total, there are 16 odd numbers and 16 even numbers in the sequence 1 to 16? No, that's incorrect.\n    *   The sequence is 1, 2, ",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together if Seattle has 20 sheep?",
+        "reference": "If Seattle has 20 sheep, Charleston has 4 * 20 sheep = <<20*4=80>>80 sheep\nToulouse has twice as many sheep as Charleston, which is 2 * 80 sheep = <<2*80=160>>160 sheep\nTogether, the three has 20 sheep + 160 sheep + 80 sheep = <<20+160+80=260>>260 sheep\n#### 260",
+        "answer": "Let's break down the problem step by step:\n\n1.  **Seattle**: The problem states Seattle has **20** sheep.\n2.  **Charleston**: Charleston has 4 times as many sheep as Seattle.\n    *   Calculation: $20 \\times 4 = 80$ sheep.\n3.  **Toulouse**: Toulouse has twice as many sheep as Charleston.\n    *   Calculation: $80 \\times 2 = 160$ sheep.\n\nNow, we need to find the total number of sheep for all three cities:\n*   Total = (Sheep in Seattle) + (Sheep in Charleston) + (Sheep in Toulouse)\n*   Total = $20 + 80 + 160$\n*   Total = $100 + 160$\n*   Total = $260$\n\n\\boxed{260}",
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA L4",
+  "seconds": 196.92
+}

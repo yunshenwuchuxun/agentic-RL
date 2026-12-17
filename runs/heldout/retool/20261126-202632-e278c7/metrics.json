@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-202632-e278c7",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-202632-e278c7",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 127,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "3170174688bb66f77a62769e7bcd7dfbf1f6aa4280b7d5a55e61a5b6f8e63d4b",
+    "02ab543616687a352fa9409dc82fc2d21437b3297a6cfd0060feaf1c96c3f789",
+    "883512359703bdbc7e311e6da14ba2907fd2bb0fc50a077602ba081145d88afa",
+    "1c64800ffb2c7c83b5645657552e2a22c4cce32e533e2fa4f8248eb55492e0f9",
+    "a6720346b356d04d2a6c04422f30e2800b27ed5b53869828023ceeefbb5cae5f",
+    "66ea530a01475c04b52a5ad759ef39be291984788dc2d876ea45576d452babcf"
+  ],
+  "eval_before": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "After transferring to a new school, Amy made 20 more friends than Lily. If Lily made 50 friends, how many friends do Lily and Amy have together?",
+        "reference": "If Lily made 50 friends, Amy made 50+20 =<<50+20=70>>70 friends.\nTogether, they made 70+50 = <<70+50=120>>120 friends at the new school.\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>lily_friends = 50\namy_friends = lily_friends + 20\ntotal_friends = lily_friends + amy_friends\nprint(total_friends)</python>",
+            "tokens": 35,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "120",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{120}",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 5,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "After transferring to a new school, Amy made 20 more friends than Lily. If Lily made 50 friends, how many friends do Lily and Amy have together?",
+        "reference": "If Lily made 50 friends, Amy made 50+20 =<<50+20=70>>70 friends.\nTogether, they made 70+50 = <<70+50=120>>120 friends at the new school.\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\nlily_friends = 50\namy_friends = lily_friends + 20\ntotal_friends = lily_friends + amy_friends\nprint(total_friends)\n</python>",
+            "tokens": 38,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "120",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{120}",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "After transferring to a new school, Amy made 20 more friends than Lily. If Lily made 50 friends, how many friends do Lily and Amy have together?",
+        "reference": "If Lily made 50 friends, Amy made 50+20 =<<50+20=70>>70 friends.\nTogether, they made 70+50 = <<70+50=120>>120 friends at the new school.\n#### 120",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of friends Lily and Amy have together, we follow these steps:\n\n1.  **Determine the number of friends Lily has:**\n    The problem states that Lily made 50 friends.\n    $$Lily = 50$$\n\n2.  **Determine the number of friends Amy has:**\n    Amy made 20 more friends than Lily.\n    $$Amy = Lily + 20$$\n    $$Amy = 50 + 20 = 70$$\n\n3.  **Calculate the total number of friends together:**\n    Add the number of friends Lily has to the number of friends Amy has.\n    $$Total = Lily + Amy$$\n    $$Total = 50 + 70 = 120$$\n\n\\boxed{120}",
+            "tokens": 175,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 261.1
+}

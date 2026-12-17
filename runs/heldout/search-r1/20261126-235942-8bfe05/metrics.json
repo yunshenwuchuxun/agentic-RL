@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-235942-8bfe05",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-235942-8bfe05",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 288,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a90692f5542990a98493625",
+    "5a7555215542996c70cfaee1",
+    "5a90580655429933b8a204ef",
+    "5a88e605554299206df2b39c",
+    "5add67915542992200553af8",
+    "5a8463545542990548d0b2a3"
+  ],
+  "eval_before": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "In what 1997 American mystery crime film did Johnny Galecki start in?",
+        "reference": "Suicide Kings",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Johnny Galecki 1997 film</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Johnny Galecki: John Mark Galecki (born April 30, 1975) is an American actor.  He is known for playing David Healy in the ABC sitcom \"Roseanne\" from 1992 to 1997 and Dr. Leonard Hofstadter in the CBS sitcom \"The Big Bang Theory\" since 2007.  Galecki also appeared in the films \"National Lampoon's Christmas Vacation\" (1989), \"Prancer\" (1989), \"Suicide Kings\" (1997), \"I Know What You Did Last Summer\" (1997), \"Bookies\" (2003), and \"In Time\" (2011).\n\nThe Mystery of the Yellow Room (1919 film): The Mystery of the Yellow Room is a 1919 American crime drama film made by the Mayflower Photoplay Company and distributed through Realart Pictures Corporation.  Emile Chautard was a French actor, director, and producer.  Chautard was 55 years old when \"The Mystery of the Yellow Room\" was released in 1919.  \"The Mystery of the Yellow Room\" (in French \"Le mystère de la chambre jaune\") was first a novel by Gaston Leroux.  The novel was one of the first locked room mystery crime fiction novels.  It was first published in France in the periodical \"L'Illustration\" from September 1907 to November 1907, then in its own right as a book in 1908.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Johnny Galecki I Know What You Did Last Summer 1997</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Johnny Galecki: John Mark Galecki (born April 30, 1975) is an American actor.  He is known for playing David Healy in the ABC sitcom \"Roseanne\" from 1992 to 1997 and Dr. Leonard Hofstadter in the CBS sitcom \"The Big Bang Theory\" since 2007.  Galecki also appeared in the films \"National Lampoon's Christmas Vacation\" (1989), \"Prancer\" (1989), \"Suicide Kings\" (1997), \"I Know What You Did Last Summer\" (1997), \"Bookies\" (2003), and \"In Time\" (2011).\n\nSuicide Kings: Suicide Kings is a 1997 American mystery crime film based on Don Stanford's short story \"The Hostage\" and directed by Peter O'Fallon.  It stars Christopher Walken, Denis Leary, Sean Patrick Flanery, Johnny Galecki, Jay Mohr, Jeremy Sisto and Henry Thomas.  The film follows the group of criminals who kidnap a respected Mafia figure.  It has a 34% approval rating on Rotten Tomatoes and grossed $1.7 million in the US.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Johnny Galecki started in the 1997 American mystery crime film \"Suicide Kings\".</answer>",
+            "tokens": 27,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "In what 1997 American mystery crime film did Johnny Galecki start in?",
+        "reference": "Suicide Kings",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Johnny Galecki 1997 American mystery crime film start</search>",
+            "tokens": 19,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Mystery of the Yellow Room (1919 film): The Mystery of the Yellow Room is a 1919 American crime drama film made by the Mayflower Photoplay Company and distributed through Realart Pictures Corporation.  Emile Chautard was a French actor, director, and producer.  Chautard was 55 years old when \"The Mystery of the Yellow Room\" was released in 1919.  \"The Mystery of the Yellow Room\" (in French \"Le mystère de la chambre jaune\") was first a novel by Gaston Leroux.  The novel was one of the first locked room mystery crime fiction novels.  It was first published in France in the periodical \"L'Illustration\" from September 1907 to November 1907, then in its own right as a book in 1908.\n\nJohnny Galecki: John Mark Galecki (born April 30, 1975) is an American actor.  He is known for playing David Healy in the ABC sitcom \"Roseanne\" from 1992 to 1997 and Dr. Leonard Hofstadter in the CBS sitcom \"The Big Bang Theory\" since 2007.  Galecki also appeared in the films \"National Lampoon's Christmas Vacation\" (1989), \"Prancer\" (1989), \"Suicide Kings\" (1997), \"I Know What You Did Last Summer\" (1997), \"Bookies\" (2003), and \"In Time\" (2011).",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Bookies</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "In what 1997 American mystery crime film did Johnny Galecki start in?",
+        "reference": "Suicide Kings",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "Johnny Galecki started in the 1997 American mystery crime film **The Rock**.\n\nIn this movie, directed by Michael Bay, Galecki played the role of **Cpl. Mike \"The Bear\" O'Neil**, a Marine who is part of the team sent to rescue hostages in a prison takeover. The film also starred Nicolas Cage, Edward Burns, and Ed Harris.\n\n<answer>The Rock</answer>",
+            "tokens": 88,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 169.64
+}

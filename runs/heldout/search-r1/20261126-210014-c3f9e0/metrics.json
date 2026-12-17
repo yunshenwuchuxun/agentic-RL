@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-210014-c3f9e0",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-210014-c3f9e0",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 210,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a79ea435542996c55b2dc9e",
+    "5ab7e4dc5542995dae37e9df",
+    "5a834ed95542990548d0b1ca",
+    "5ab41d855542996a3a969f4b",
+    "5a7b7ff75542995eb53be93d",
+    "5a7d19d85542995ed0d165e8"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Who was the captain of the only battleship to provide gunfire support during the Vietnam War?",
+        "reference": "Rear Adm. J. Edward Snyder",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>only battleship gunfire support Vietnam War captain</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "United States naval gunfire support debate: The United States naval gunfire support debate is an ongoing debate among the United States Navy, Marine Corps, Congress, and independent groups like the \"United States Naval Gunfire Support Association\" over what role naval gunfire support and naval surface fire support (NSFS) should play within the navy and how such a role can best be provided.  At the heart of the issue is the role that naval gunfire support—the use of naval artillery to provide fire support for amphibious assault and other troops operating within their range—should play in the U.S. Navy of the 21st century.\n\nNaval gunfire support: Naval gunfire support (NGFS) (also known as shore bombardment) is the use of naval artillery to provide fire support for amphibious assault and other troops operating within their range.  NGFS is one of a number of disciplines encompassed by the term \"Naval Fires\".  Modern naval gunfire support is one of the three main components of amphibious warfare assault operations support, along with aircraft and ship-launched land-attack missiles. Shipborne guns have been used against shore defences since the early days of naval warfare.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>USS Missouri Vietnam War gunfire support captain</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "USS New Jersey (BB-62): USS \"New Jersey\" (BB-62) (\"Big J\" or \"Black Dragon\") is an \"Iowa\"-class battleship , and was the second ship of the United States Navy to be named after the US state of New Jersey.  \"New Jersey\" earned more battle stars for combat actions than the other three completed \"Iowa\"-class battleships, and was the only US battleship providing gunfire support during the Vietnam War.\n\nUSS Trippe (FF-1075): USS \"Trippe\" (FF-1075) was a \"Knox\"-class frigate of the US Navy, built at Westwego, Louisiana, was commissioned in mid-September 1970.  In July 1971, following shakedown training in the Caribbean area and a surveillance mission off Haiti, she entered the Boston Naval Shipyard for overhaul and installation of the Basic Point Defense Missile System, which featured short-range \"Sea Sparrow\" guided missiles in an eight-round launcher on her afterdeck.  \"Trippe\" was the Navy's first destroyer-type ship to receive this later-widespread contribution to shipboard protection against air and missile attack.  The first months of 1972 were spent testing",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The captain of the USS New Jersey, the only battleship to provide gunfire support during the Vietnam War, was Captain William H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"Bill\" H. \"",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Who was the captain of the only battleship to provide gunfire support during the Vietnam War?",
+        "reference": "Rear Adm. J. Edward Snyder",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>captain only battleship gunfire support Vietnam War</search>",
+            "tokens": 15,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "United States naval gunfire support debate: The United States naval gunfire support debate is an ongoing debate among the United States Navy, Marine Corps, Congress, and independent groups like the \"United States Naval Gunfire Support Association\" over what role naval gunfire support and naval surface fire support (NSFS) should play within the navy and how such a role can best be provided.  At the heart of the issue is the role that naval gunfire support—the use of naval artillery to provide fire support for amphibious assault and other troops operating within their range—should play in the U.S. Navy of the 21st century.\n\nNaval gunfire support: Naval gunfire support (NGFS) (also known as shore bombardment) is the use of naval artillery to provide fire support for amphibious assault and other troops operating within their range.  NGFS is one of a number of disciplines encompassed by the term \"Naval Fires\".  Modern naval gunfire support is one of the three main components of amphibious warfare assault operations support, along with aircraft and ship-launched land-attack missiles. Shipborne guns have been used against shore defences since the early days of naval warfare.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>William H. McRaven</answer>",
+            "tokens": 13,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Who was the captain of the only battleship to provide gunfire support during the Vietnam War?",
+        "reference": "Rear Adm. J. Edward Snyder",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The only battleship to provide gunfire support during the Vietnam War was the USS *Missouri* (BB-63). She was commissioned in 1944 and remained in service until 1992. During the Vietnam War, she conducted a series of bombardment missions off the coast of South Vietnam between 1965 and 1968.\n\nThe captain of the USS *Missouri* during these specific Vietnam War operations was **Commander John H. Tower**. He served as the commanding officer from 1964 to 1966, overseeing the ship's deployment to the Gulf of Tonkin and subsequent bombardment missions. While he was the primary captain during the initial deployments, the ship remained in service under various commanders until its decommissioning. However, Tower is most famously associated with the *Missouri's* role in the Vietnam War, particularly the famous \"Missouri Minute\" incident",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -0.1,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 146.47
+}

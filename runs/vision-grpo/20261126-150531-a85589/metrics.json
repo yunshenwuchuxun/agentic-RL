@@ -1,0 +1,416 @@
+{
+  "optimizer_steps": 5,
+  "history": [
+    {
+      "optimizer_step": true,
+      "grad_norm": 7.6177978515625,
+      "train_tokens": 12,
+      "group_rewards": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 7.847624778747559,
+      "train_tokens": 12,
+      "group_rewards": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 3.7142977714538574,
+      "train_tokens": 12,
+      "group_rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "optimizer_step": false,
+      "grad_norm": 0.0,
+      "train_tokens": 0,
+      "group_rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 14.339057922363281,
+      "train_tokens": 12,
+      "group_rewards": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "optimizer_step": true,
+      "grad_norm": 9.834988594055176,
+      "train_tokens": 12,
+      "group_rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sft_history": [],
+  "adapter": "adapter",
+  "data_sources": [
+    [
+      "hz2475/geoQA",
+      "8a6614c6936e36c899a82033c9ff673028e14a01"
+    ]
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 3,
+    "examples": [
+      {
+        "question_id": 2999,
+        "answer": "\\boxed{B}",
+        "reference": "C",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      },
+      {
+        "question_id": 3234,
+        "answer": "\\boxed{A}",
+        "reference": "A",
+        "correct": true,
+        "reward": 1.0,
+        "image_grid_thw": [
+          [
+            1,
+            18,
+            16
+          ]
+        ]
+      },
+      {
+        "question_id": 8839,
+        "answer": "\\boxed{C}",
+        "reference": "B",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 1,
+    "total": 3,
+    "examples": [
+      {
+        "question_id": 2999,
+        "answer": "\\boxed{A}",
+        "reference": "C",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      },
+      {
+        "question_id": 3234,
+        "answer": "\\boxed{A}",
+        "reference": "A",
+        "correct": true,
+        "reward": 1.0,
+        "image_grid_thw": [
+          [
+            1,
+            18,
+            16
+          ]
+        ]
+      },
+      {
+        "question_id": 8839,
+        "answer": "\\boxed{A}",
+        "reference": "B",
+        "correct": false,
+        "reward": 0.0,
+        "image_grid_thw": [
+          [
+            1,
+            16,
+            18
+          ]
+        ]
+      }
+    ]
+  },
+  "examples": [
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{D}",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{A}",
+      "reference": "A",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{A}",
+      "reference": "A",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{C}",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{D}",
+      "reference": "A",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 3721,
+      "answer": "\\boxed{A}",
+      "reference": "A",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{C}",
+      "reference": "D",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{C}",
+      "reference": "D",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{C}",
+      "reference": "D",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{D}",
+      "reference": "D",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{D}",
+      "reference": "D",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 9286,
+      "answer": "\\boxed{D}",
+      "reference": "D",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          26
+        ]
+      ]
+    },
+    {
+      "question_id": 2999,
+      "answer": "\\boxed{A}",
+      "reference": "C",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          16,
+          18
+        ]
+      ]
+    },
+    {
+      "question_id": 3234,
+      "answer": "\\boxed{A}",
+      "reference": "A",
+      "correct": true,
+      "reward": 1.0,
+      "image_grid_thw": [
+        [
+          1,
+          18,
+          16
+        ]
+      ]
+    },
+    {
+      "question_id": 8839,
+      "answer": "\\boxed{A}",
+      "reference": "B",
+      "correct": false,
+      "reward": 0.0,
+      "image_grid_thw": [
+        [
+          1,
+          16,
+          18
+        ]
+      ]
+    }
+  ],
+  "task": "vision-grpo",
+  "run_id": "20261126-150531-a85589",
+  "remote_path": "runs/vision-grpo/20261126-150531-a85589",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "gpu": "NVIDIA L40S",
+  "peak_allocated_gib": 9.93,
+  "config": {
+    "steps": 6,
+    "offset": 0,
+    "max_tokens": 96,
+    "group_size": 6,
+    "seed": 23,
+    "answer_prefix": true,
+    "gradient_checkpointing": true
+  },
+  "seconds": 311.41
+}

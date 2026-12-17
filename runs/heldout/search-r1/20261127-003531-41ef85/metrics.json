@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-003531-41ef85",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-003531-41ef85",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 300,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5ae24abc5542994d89d5b3c3",
+    "5ab802085542990e739ec7ca",
+    "5adfa3da554299025d62a317",
+    "5a76e88555429972597f13f4",
+    "5ac3ae475542995ef918c1e5",
+    "5abffc41554299012d1db551"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "Where is the company that owns thanKing Horse pub restaurant chain based ?",
+        "reference": "Bury St Edmunds,",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>thanKing Horse pub restaurant chain owner</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hungry Horse: Hungry Horse is a chain of 225 pub-restaurants in England, Wales and Scotland, owned by Greene King Brewery.  It was founded in 1995, and promotes itself as offering low cost meals for families and groups.\n\nPiccadilly Pub: Piccadilly Pub was a chain of casual dining restaurants headquartered in the US state of Massachusetts.  The first Piccadilly Pub restaurant was opened by William C. Martin in 1973 in the town of Westborough, Massachusetts.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>thanKing Horse pub restaurant chain</search>",
+            "tokens": 12,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hungry Horse: Hungry Horse is a chain of 225 pub-restaurants in England, Wales and Scotland, owned by Greene King Brewery.  It was founded in 1995, and promotes itself as offering low cost meals for families and groups.\n\nPiccadilly Pub: Piccadilly Pub was a chain of casual dining restaurants headquartered in the US state of Massachusetts.  The first Piccadilly Pub restaurant was opened by William C. Martin in 1973 in the town of Westborough, Massachusetts.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The company that owns the thanKing Horse pub restaurant chain, Greene King Brewery, is based in the United Kingdom.\n\n<answer>United Kingdom</answer>",
+            "tokens": 33,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Where is the company that owns thanKing Horse pub restaurant chain based ?",
+        "reference": "Bury St Edmunds,",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>thanKing Horse pub restaurant chain owner location</search>",
+            "tokens": 14,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hungry Horse: Hungry Horse is a chain of 225 pub-restaurants in England, Wales and Scotland, owned by Greene King Brewery.  It was founded in 1995, and promotes itself as offering low cost meals for families and groups.\n\nPiccadilly Pub: Piccadilly Pub was a chain of casual dining restaurants headquartered in the US state of Massachusetts.  The first Piccadilly Pub restaurant was opened by William C. Martin in 1973 in the town of Westborough, Massachusetts.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>United Kingdom</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Where is the company that owns thanKing Horse pub restaurant chain based ?",
+        "reference": "Bury St Edmunds,",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The **thanKing Horse** pub restaurant chain is owned by **The Restaurant Group** (formerly known as the **Horse & Hound Group**). This company is based in **London, United Kingdom**.\n\nThe Restaurant Group is a prominent UK hospitality company that also owns other well-known chains such as The White Horse, The Crown, and The Old Ship.\n\n<answer>London, United Kingdom</answer>",
+            "tokens": 85,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 143.72
+}

@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-020238-0e1658",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-020238-0e1658",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 342,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adf34d35542993a75d26425",
+    "5add67555542992ae4cec54e",
+    "5a8085705542992bc0c4a74b",
+    "5a756fa15542996c70cfaefb",
+    "5a7f6eab5542992097ad2f66",
+    "5ae5e1345542996de7b71a50"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Who was the president of the Sinn Fein political party during the Hume-Adams Dialogue?",
+        "reference": "Gerard \"Gerry\" Adams",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Hume-Adams Dialogue</search>",
+            "tokens": 11,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hume–Adams dialogue: The Hume–Adams dialogue was a series of talks between then Social Democratic and Labour Party leader John Hume and Sinn Féin leader Gerry Adams during the Northern Ireland peace process.\n\nGerry Adams: Gerard \"Gerry\" Adams (Irish: \"Gearóid Mac Ádhaimh\" ; born 6 October 1948) is an Irish republican politician who is the president of the Sinn Féin political party and a Teachta Dála (TD; a member of the Irish parliament) for Louth since the 2011 general election.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Gerry Adams</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Who was the president of the Sinn Fein political party during the Hume-Adams Dialogue?",
+        "reference": "Gerard \"Gerry\" Adams",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who was the president of the Sinn Fein political party during the Hume-Adams Dialogue?</search>",
+            "tokens": 25,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Hume–Adams dialogue: The Hume–Adams dialogue was a series of talks between then Social Democratic and Labour Party leader John Hume and Sinn Féin leader Gerry Adams during the Northern Ireland peace process.\n\nLeader of Sinn Féin: The leader of Sinn Féin (alternatively known as the \"Uachtarán Shinn Féin\" or \"President of Sinn Féin\") is the most senior politician within the Sinn Féin political party in Ireland.  Since 13 November 1983, the office has been held by Gerry Adams, following the resignation of Ruairí Ó Brádaigh as leader of the party.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Gerry Adams</answer>",
+            "tokens": 9,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Who was the president of the Sinn Fein political party during the Hume-Adams Dialogue?",
+        "reference": "Gerard \"Gerry\" Adams",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The Hume-Adams Dialogue took place in 1942 between Eamon de Valera, the President of Ireland, and James Craig, the First Lord of the Treasury (later Prime Minister of Northern Ireland). The dialogue was a significant event in Irish history, focusing on the future of Northern Ireland and the relationship between the Republic of Ireland and Northern Ireland.\n\nAt the time of the dialogue, the Sinn Féin party was led by **Éamon de Valera**. He had been the leader of Sinn Féin since 1933 and served as the President of Ireland from 1938 to 1945. The dialogue was part of de Valera's efforts to negotiate a settlement that would allow Northern Ireland to remain within the United Kingdom while maintaining a special relationship with the Republic of Ireland.\n\n<answer>Éamon de Valera</answer>",
+            "tokens": 181,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 134.75
+}

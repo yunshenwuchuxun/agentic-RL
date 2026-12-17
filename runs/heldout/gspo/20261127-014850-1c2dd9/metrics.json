@@ -1,0 +1,150 @@
+{
+  "algorithm": "gspo",
+  "run_id": "20261127-014850-1c2dd9",
+  "checkpoint": "runs/gspo/20261126-122214-e3f247",
+  "remote_path": "runs/heldout/gspo/20261127-014850-1c2dd9",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 186,
+  "size": 8,
+  "max_tokens": 384,
+  "eval_question_ids": [
+    "585a3e2e7252aa6407d6ae2e576e80ddba88352149eb287c0964a255d6eb756e",
+    "82fc37f3955094866cdea7c8b282971f245eb872212aff8fb32bf16ce6c1fc60",
+    "56680f207e277d0832470931f3c467cb4a1021b3bbf3bb88e7e86e3c8eeeb2a1",
+    "e8c1a0f1c5af91d644f38807003021b9485ee8916a84a4a4aca345bae682b71b",
+    "fc3ce910eb0a3839ef295f46f96a11d33843af28b19b2be389ae309fc3b645f4",
+    "dfe05fecd5842c0cae1ac39e179b099919e6c99c5a51e812657b8b308c37773e",
+    "234cb2474351dfbccd620c184424ac7ba7da0cfc405c4d0af9cc8252bba6edf4",
+    "83a1d4f50c9399fcb9826602f413377dbc5e947a2af4ed2addf3a8d2bf532d27"
+  ],
+  "eval_before": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Russell works at a pet store and is distributing straw among the rodents. The rats are kept in 3 cages in equal groups and each rat is given 6 pieces of straw. There are 10 cages of hamsters that are kept alone and each hamster is given 5 pieces of straw. There is also a pen of rabbits where 20 pieces of straw are distributed among the rabbits. No straw is used anywhere else in the store. If 160 pieces of straw have been distributed among the small rodents, how many rats are in each cage?",
+        "reference": "In the hamster cages, there are 10 cages * 5 pieces of straw per hamster cage = <<10*5=50>>50 pieces of straw.\nBetween the rabbits and the hamsters, there are 50 pieces of straw for hamsters + 20 pieces of straw for rabbits = <<50+20=70>>70 pieces of straw.\nAs the remaining straw is for the rats, the rats have a total of 160 used pieces of straw – 70 pieces of straw for the hamsters and rabbits = 90 pieces of straws.\nSo in each cage, there are 90 pieces of straw / 3 cages = <<90/3=30>>30 pieces of straw.\nThis means that each cage has 30 pieces of straw / 6 pieces of straw per rat = <<30/6=5>>5 rats.\n#### 5",
+        "answer": "To find the number of rats in each cage, let's break down the information given:\n\n1.  **Rats**:\n    *   There are 3 cages.\n    *   The rats are kept in equal groups. Let $r$ be the number of rats in each cage.\n    *   Total rats = $3 \\times r = 3r$.\n    *   Each rat is given 6 pieces of straw.\n    *   Total straw for rats = $3r \\times 6 = 18r$.\n\n2.  **Hamsters**:\n    *   There are 10 cages.\n    *   Each hamster is given 5 pieces of straw.\n    *   Let $h$ be the number of hamsters.\n    *   Total straw for hamsters = $5h$.\n    *   *Note*: The problem states \"10 cages of hamsters that are kept alone\". It does not specify the number of hamsters per cage or the total number of hamsters directly, but we can express the total straw used by hamsters as a variable. However, looking at the total straw equation, we might not need the specific number of hamsters if we can deduce it, or perhaps the problem implies a specific distribution. Let's re-read carefully. \"There are 10 cages of hamsters... each hamster is given 5 pieces\". It doesn't give the number of hamsters. Is there enough info?\n    *   Let's look at the rabbits first.\n\n3.  **Rabbits**:\n    *   There is a pen of rabbits.\n    *   20 pieces of straw are distributed among the rabbits.\n    *   Total straw for rabbits = 20.\n\n4.  **Total Straw**:\n    *   Total",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Mandy owes Benedict $100. They agreed to have monthly interest of 2%. If Mandy was able to pay it after 3 months, how much should she give to Benedict?",
+        "reference": "The monthly interest is $100 x 2/100 = $<<100*2/100=2>>2.\nAfter 3 months, the total interest amount to $2 x 3 = $<<2*3=6>>6.\nTherefore, Mandy should give Benedict a total of $100 + $6 = $<<100+6=106>>106.\n#### 106",
+        "answer": "To find the total amount Mandy needs to pay, we calculate the interest for each month and add it to the principal.\n\n1.  **Initial Principal**: $100\n2.  **Monthly Interest Rate**: 2% (or 0.02)\n\n**Month 1:**\nInterest = $100 \\times 0.02 = $2\nTotal after Month 1 = $100 + $2 = $102\n\n**Month 2:**\nInterest = $102 \\times 0.02 = $2.04\nTotal after Month 2 = $102 + $2.04 = $104.04\n\n**Month 3:**\nInterest = $104.04 \\times 0.02 = $2.0808\nTotal after Month 3 = $104.04 + $2.0808 = $106.1208\n\nRounding to the nearest cent (standard for currency), the amount is $106.12.\n\n\\boxed{106.12}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "A trader buys some bags of wheat from a farmer at a rate of $20 per bag. If it costs $2 to transport each bag from the farm to the warehouse, and the trader made a total profit of $400 after selling all the bags at a rate of $30 each, how many bags did he sell?",
+        "reference": "Each bag of wheat cost the trader $20+$2=$<<20+2=22>>22 (taking transportation costs into account)\nEach bag of wheat was sold for $30 each giving a profit of $30-$22=$<<30-22=8>>8 on each bag\nSince a total of $400 profit was made, the total number of bags sold is $400/$8=<<400/8=50>>50 bags\n#### 50",
+        "answer": "Let $n$ be the number of bags sold.\n\n1.  **Calculate the cost per bag:**\n    The trader buys each bag for $\\$20$.\n    The transportation cost is $\\$2$ per bag.\n    Total cost per bag = $\\$20 + \\$2 = \\$22$.\n\n2.  **Calculate the revenue per bag:**\n    The selling price per bag is $\\$30$.\n\n3.  **Calculate the profit per bag:**\n    Profit per bag = Selling Price - Cost Price\n    Profit per bag = $\\$30 - \\$22 = \\$8$.\n\n4.  **Calculate the total number of bags:**\n    The total profit is given as $\\$400$.\n    Total Profit = (Profit per bag) $\\times$ (Number of bags)\n    $400 = 8 \\times n$\n    $n = \\frac{400}{8}$\n    $n = 50$\n\nThe trader sold 50 bags.\n\n\\boxed{50}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 6,
+    "total": 8,
+    "truncated": 1,
+    "examples": [
+      {
+        "question": "Russell works at a pet store and is distributing straw among the rodents. The rats are kept in 3 cages in equal groups and each rat is given 6 pieces of straw. There are 10 cages of hamsters that are kept alone and each hamster is given 5 pieces of straw. There is also a pen of rabbits where 20 pieces of straw are distributed among the rabbits. No straw is used anywhere else in the store. If 160 pieces of straw have been distributed among the small rodents, how many rats are in each cage?",
+        "reference": "In the hamster cages, there are 10 cages * 5 pieces of straw per hamster cage = <<10*5=50>>50 pieces of straw.\nBetween the rabbits and the hamsters, there are 50 pieces of straw for hamsters + 20 pieces of straw for rabbits = <<50+20=70>>70 pieces of straw.\nAs the remaining straw is for the rats, the rats have a total of 160 used pieces of straw – 70 pieces of straw for the hamsters and rabbits = 90 pieces of straws.\nSo in each cage, there are 90 pieces of straw / 3 cages = <<90/3=30>>30 pieces of straw.\nThis means that each cage has 30 pieces of straw / 6 pieces of straw per rat = <<30/6=5>>5 rats.\n#### 5",
+        "answer": "To find the number of rats in each cage, let's break down the information given for each animal group:\n\n1.  **Hamsters**:\n    *   Number of cages: 10\n    *   Straw per hamster: 5 pieces\n    *   Total hamsters = 10 cages $\\times$ (number of hamsters per cage). However, the problem states the cages are \"kept alone,\" implying one hamster per cage, or simply that the total count is derived from the cages. Let's re-read carefully: \"10 cages of hamsters that are kept alone\". Usually, \"kept alone\" implies 1 per cage. Even if not, let's calculate the total straw used by hamsters first.\n    *   Total straw for hamsters = (Number of hamsters) $\\times$ 5.\n    *   If there is 1 hamster per cage (implied by \"kept alone\"), then there are 10 hamsters.\n    *   Total straw for hamsters = $10 \\times 5 = 50$ pieces.\n\n2.  **Rabbits**:\n    *   Total straw distributed: 20 pieces.\n    *   Straw per rabbit: Not explicitly stated as a fixed number, but we know the total amount used.\n    *   Total straw for rabbits = 20 pieces.\n\n3.  **Rats**:\n    *   Number of cages: 3\n    *   Straw per rat: 6 pieces\n    *   Let $x$ be the number of rats in each cage.\n    *   Total rats = $3x$.\n    *   Total straw for rats = $3x \\times 6 = 18x$.\n\n4.  **Total Straw**:\n    *   The problem states:",
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "question": "Mandy owes Benedict $100. They agreed to have monthly interest of 2%. If Mandy was able to pay it after 3 months, how much should she give to Benedict?",
+        "reference": "The monthly interest is $100 x 2/100 = $<<100*2/100=2>>2.\nAfter 3 months, the total interest amount to $2 x 3 = $<<2*3=6>>6.\nTherefore, Mandy should give Benedict a total of $100 + $6 = $<<100+6=106>>106.\n#### 106",
+        "answer": "To calculate the total amount Mandy needs to pay, we need to calculate the interest for each month and add it to the principal, as the problem implies monthly compounding (interest is calculated on the outstanding balance).\n\n1.  **Initial Principal ($P$):** $100\n2.  **Monthly Interest Rate ($r$):** 2% or 0.02\n3.  **Time ($t$):** 3 months\n\n**Month 1:**\nInterest = $100 \\times 0.02 = 2$\nNew Balance = $100 + 2 = 102$\n\n**Month 2:**\nInterest = $102 \\times 0.02 = 2.04$\nNew Balance = $102 + 2.04 = 104.04$\n\n**Month 3:**\nInterest = $104.04 \\times 0.02 = 2.0808$\nNew Balance = $104.04 + 2.0808 = 106.1208$\n\nRounding to the nearest cent (standard for currency), the amount is $106.12.\n\n\\boxed{106.12}",
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "question": "A trader buys some bags of wheat from a farmer at a rate of $20 per bag. If it costs $2 to transport each bag from the farm to the warehouse, and the trader made a total profit of $400 after selling all the bags at a rate of $30 each, how many bags did he sell?",
+        "reference": "Each bag of wheat cost the trader $20+$2=$<<20+2=22>>22 (taking transportation costs into account)\nEach bag of wheat was sold for $30 each giving a profit of $30-$22=$<<30-22=8>>8 on each bag\nSince a total of $400 profit was made, the total number of bags sold is $400/$8=<<400/8=50>>50 bags\n#### 50",
+        "answer": "To find the number of bags sold, let's break down the costs and revenues:\n\n1.  **Cost per bag**:\n    *   Purchase price: $20\n    *   Transport cost: $2\n    *   Total cost per bag = $20 + $2 = $22\n\n2.  **Selling price per bag**:\n    *   Selling price = $30\n\n3.  **Profit per bag**:\n    *   Profit per bag = Selling price - Total cost per bag\n    *   Profit per bag = $30 - $22 = $8\n\n4.  **Total Profit**:\n    *   The trader made a total profit of $400.\n\n5.  **Number of bags**:\n    *   Let $n$ be the number of bags.\n    *   Total Profit = (Profit per bag) $\\times$ $n$\n    *   $400 = 8 \\times n$\n    *   $n = 400 / 8$\n    *   $n = 50$\n\nThe trader sold 50 bags.\n\n\\boxed{50}",
+        "correct": true,
+        "truncated": false
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "truncated": true
+      },
+      {
+        "correct": false,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      },
+      {
+        "correct": true,
+        "truncated": false
+      }
+    ]
+  },
+  "eval_without_tool": null,
+  "gpu": "NVIDIA A10",
+  "seconds": 243.64
+}

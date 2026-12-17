@@ -1,0 +1,213 @@
+{
+  "algorithm": "retool",
+  "run_id": "20261126-182311-1a3fab",
+  "checkpoint": "runs/retool/20261126-130218-a1a5a9",
+  "remote_path": "runs/heldout/retool/20261126-182311-1a3fab",
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "eval_dataset": "openai/gsm8k",
+  "eval_dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "offset": 85,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "94c5beec9be8ef681c69764b01b26cb8b78c5c014829904c6496fc1249c9c2c9",
+    "52e0be8f2f464344820ed57a88e7062840e8d02099f40fe4be3dc527f0229c03",
+    "00d8d602ce43bb4c99294d3258c6ac97d2ea978ea9a83131efa7e60725e2fe39",
+    "4240e2d1bb84639f412d72b13419a6ceef1e2e2023fe76db612beb7cc89112d1",
+    "016b7006ad5b0ff11254e7455223b767cc58025364a3a19065e50a18fcd6b790",
+    "ad1d19650dbf3fe69595f5a01df751d8018f2265732c1b0b39401767cc78c54d"
+  ],
+  "eval_before": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 5,
+    "examples": [
+      {
+        "question": "Gene is sewing a quilt out of old souvenir t-shirts. He has one shirt from each vacation he has been on. Every shirt is its own quilt block. Each row is made of blocks from a different year of vacations. He goes on four vacations a year and has been vacationing since he was 23 years old. He is now 34. How many quilt blocks does he have in total?",
+        "reference": "Gene has been on 34 - 23 = <<34-23=11>>11 years of vacations, so he has 11 rows of blocks.\nHe goes on 4 vacations a year, so he has been on 4 * 11 = <<4*11=44>>44 vacations.\nGene has 1 shirt from each vacation, so he has 44 * 1 = <<44*1=44>>44 quilt blocks in all.\n#### 44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate the number of years Gene has been vacationing\nyears_vacationing = 34 - 23\n\n# Calculate the number of vacations per year\nvacations_per_year = 4\n\n# Calculate the total number of quilt blocks\ntotal_blocks = years_vacationing * vacations_per_year\n\nprint(total_blocks)\n</python>",
+            "tokens": 74,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "44",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{44}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 4,
+    "examples": [
+      {
+        "question": "Gene is sewing a quilt out of old souvenir t-shirts. He has one shirt from each vacation he has been on. Every shirt is its own quilt block. Each row is made of blocks from a different year of vacations. He goes on four vacations a year and has been vacationing since he was 23 years old. He is now 34. How many quilt blocks does he have in total?",
+        "reference": "Gene has been on 34 - 23 = <<34-23=11>>11 years of vacations, so he has 11 rows of blocks.\nHe goes on 4 vacations a year, so he has been on 4 * 11 = <<4*11=44>>44 vacations.\nGene has 1 shirt from each vacation, so he has 44 * 1 = <<44*1=44>>44 quilt blocks in all.\n#### 44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<python>\n# Calculate the number of years Gene has been vacationing\nyears_vacationing = 34 - 23\n\n# Calculate the number of vacations per year\nvacations_per_year = 4\n\n# Calculate the total number of vacations (and thus quilt blocks)\ntotal_blocks = years_vacationing * vacations_per_year\n\nprint(total_blocks)\n</python>",
+            "tokens": 79,
+            "preset_prefix": "<python>"
+          },
+          {
+            "role": "tool",
+            "content": "44",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "\\boxed{44}",
+            "tokens": 7,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Gene is sewing a quilt out of old souvenir t-shirts. He has one shirt from each vacation he has been on. Every shirt is its own quilt block. Each row is made of blocks from a different year of vacations. He goes on four vacations a year and has been vacationing since he was 23 years old. He is now 34. How many quilt blocks does he have in total?",
+        "reference": "Gene has been on 34 - 23 = <<34-23=11>>11 years of vacations, so he has 11 rows of blocks.\nHe goes on 4 vacations a year, so he has been on 4 * 11 = <<4*11=44>>44 vacations.\nGene has 1 shirt from each vacation, so he has 44 * 1 = <<44*1=44>>44 quilt blocks in all.\n#### 44",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "To find the total number of quilt blocks, we need to determine the number of years Gene has been vacationing and the number of blocks per year.\n\n1.  **Calculate the number of years vacationed:**\n    Gene started vacationing at age 23 and is now 34.\n    $$ \\text{Years} = 34 - 23 = 11 \\text{ years} $$\n\n2.  **Calculate the number of blocks per year:**\n    The problem states he goes on four vacations a year.\n    $$ \\text{Blocks per year} = 4 $$\n\n3.  **Calculate the total number of blocks:**\n    Since each vacation results in one shirt (one block), and he has been doing this for 11 years:\n    $$ \\text{Total blocks} = \\text{Years} \\times \\text{Blocks per year} $$\n    $$",
+            "tokens": 192,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": -1.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 232.63
+}

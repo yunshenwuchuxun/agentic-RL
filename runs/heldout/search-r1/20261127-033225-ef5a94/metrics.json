@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-033225-ef5a94",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-033225-ef5a94",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 384,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5adbda2755429944faac2385",
+    "5ab67bd355429954757d32f2",
+    "5a90843c5542995651fb517e",
+    "5a8324815542990548d0b184",
+    "5adf4a275542993a75d26498",
+    "5ae4c5595542990ba0bbb123"
+  ],
+  "eval_before": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Which American writer wrote both The Ganymede Takeover (1967) and The Man in the High Castle (1962)?",
+        "reference": "Philip K. Dick",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>The Ganymede Takeover 1967 author</search>",
+            "tokens": 17,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Ganymede Takeover: The Ganymede Takeover is a 1967 science fiction novel by American writers Philip K. Dick and Ray Nelson.  It is an alien invasion novel, and similar to Dick's earlier solo novel \"The Game-Players of Titan\".  Dick later admitted that \"The Ganymede Takeover\" was originally going to be a sequel to his alternate history novel \"The Man in the High Castle\" with the Japanese occupying the United States not Ganymede.\n\nThe Man in the High Castle (TV series): The Man in the High Castle is an American dystopian alternative history television series produced by Amazon Studios, Scott Free Productions, Headline Pictures, Electric Shepherd Productions and Big Light Productions.  The series is loosely based on the 1962 novel of the same name by science fiction author Philip K. Dick.  In the series' alternate version of 1962 America, the Axis powers have won World War II and divided the United States into the Greater Nazi Reich and the Japanese Pacific States.  The series follows characters whose destinies intertwine after coming into contact with a series of propaganda films that show a vastly different",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Philip K. Dick The Man in the High Castle 1962</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Man in the High Castle (TV series): The Man in the High Castle is an American dystopian alternative history television series produced by Amazon Studios, Scott Free Productions, Headline Pictures, Electric Shepherd Productions and Big Light Productions.  The series is loosely based on the 1962 novel of the same name by science fiction author Philip K. Dick.  In the series' alternate version of 1962 America, the Axis powers have won World War II and divided the United States into the Greater Nazi Reich and the Japanese Pacific States.  The series follows characters whose destinies intertwine after coming into contact with a series of propaganda films that show a vastly different\n\nThe Man in the High Castle: The Man in the High Castle (1962) is an alternative history novel by American writer Philip K. Dick.  Set in 1962, fifteen years after an alternative ending to World War II, the novel concerns intrigues between the victorious Axis Powers—primarily, Imperial Japan and Nazi Germany—as they rule over the former United States, as well as daily life under the resulting totalitarian rule.  \"The Man in the High Castle\" won the Hugo Award for Best Novel in 1963.  Beginning in 2015, the book was adapted as a multi-season TV series.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "The American writer who wrote both *The Ganymede Takeover* (1967) and *The Man in the High Castle* (1962) is Philip K. Dick.\n\n<answer>Philip K. Dick</answer>",
+            "tokens": 53,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which American writer wrote both The Ganymede Takeover (1967) and The Man in the High Castle (1962)?",
+        "reference": "Philip K. Dick",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Who wrote The Ganymede Takeover and The Man in the High Castle?</search>",
+            "tokens": 21,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "The Man in the High Castle (TV series): The Man in the High Castle is an American dystopian alternative history television series produced by Amazon Studios, Scott Free Productions, Headline Pictures, Electric Shepherd Productions and Big Light Productions.  The series is loosely based on the 1962 novel of the same name by science fiction author Philip K. Dick.  In the series' alternate version of 1962 America, the Axis powers have won World War II and divided the United States into the Greater Nazi Reich and the Japanese Pacific States.  The series follows characters whose destinies intertwine after coming into contact with a series of propaganda films that show a vastly different\n\nThe Man in the High Castle: The Man in the High Castle (1962) is an alternative history novel by American writer Philip K. Dick.  Set in 1962, fifteen years after an alternative ending to World War II, the novel concerns intrigues between the victorious Axis Powers—primarily, Imperial Japan and Nazi Germany—as they rule over the former United States, as well as daily life under the resulting totalitarian rule.  \"The Man in the High Castle\" won the Hugo Award for Best Novel in 1963.  Beginning in 2015, the book was adapted as a multi-season TV series.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Philip K. Dick</answer>",
+            "tokens": 11,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which American writer wrote both The Ganymede Takeover (1967) and The Man in the High Castle (1962)?",
+        "reference": "Philip K. Dick",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The American writer who wrote both *The Man in the High Castle* (1962) and *The Ganymede Takeover* (1967) is **Philip K. Dick**.\n\n*   *The Man in the High Castle* is a science fiction novel published in 1962 that explores an alternate history where the Axis powers won World War II.\n*   *The Ganymede Takeover* is a 1967 novel that also features an alternate history scenario involving the invasion of Earth by the planet Ganymede.\n\n<answer>Philip K. Dick</answer>",
+            "tokens": 129,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 132.84
+}

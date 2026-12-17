@@ -1,0 +1,214 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261127-002205-be3c4b",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261127-002205-be3c4b",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 294,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a74684655429929fddd8410",
+    "5a835c9f5542992ef85e228a",
+    "5ae7edee554299540e5a56ad",
+    "5a8ee4315542990e94052ba7",
+    "5a8cb288554299585d9e3726",
+    "5adfbca255429942ec259b2c"
+  ],
+  "eval_before": {
+    "correct": 1,
+    "total": 6,
+    "tool_calls": 9,
+    "successful_tool_calls": 9,
+    "examples": [
+      {
+        "question": "Which American music star appeared as a guest in a Will & Grace episode called \"Back Up, Dancer\"?",
+        "reference": "Janet Damita Jo Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Will & Grace \"Back Up, Dancer\" guest star</search>",
+            "tokens": 18,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Back Up, Dancer: \"Back Up, Dancer\" is the second episode of the seventh season of the American television series \"Will & Grace\".  It was written by Tracy Poust and Jon Kinnally and directed by series producer James Burrows.  The episode originally aired on the National Broadcasting Company (NBC) in the United States on September 23, 2004.  Guest stars in \"Back Up, Dancer\" include Will Arnett, Bobby Cannavale, and Janet Jackson.\n\nThe Surreal Life: Fame Games: The Surreal Life: Fame Games is an American reality television series that was originally broadcast on the VH1 cable network.  A spin-off of the VH1 show, \"The Surreal Life\", the show assembles ten alumni of the show's 6 prior seasons to compete in a ten-week competition that takes place in Las Vegas, with the winner taking home a prize of $100,000 provided by the online gaming site Golden Palace.net.  Robin Leach is the host.  The contestants also compete in a game show format elimination round in each episode called \"Back to Reality\" that sees the losers, in the first 3 weeks of the competition, sent to \"the B-List\" which consists of living",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Janet Jackson</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "Which American music star appeared as a guest in a Will & Grace episode called \"Back Up, Dancer\"?",
+        "reference": "Janet Damita Jo Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>Will & Grace episode \"Back Up, Dancer\" guest star American music star</search>",
+            "tokens": 22,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Back Up, Dancer: \"Back Up, Dancer\" is the second episode of the seventh season of the American television series \"Will & Grace\".  It was written by Tracy Poust and Jon Kinnally and directed by series producer James Burrows.  The episode originally aired on the National Broadcasting Company (NBC) in the United States on September 23, 2004.  Guest stars in \"Back Up, Dancer\" include Will Arnett, Bobby Cannavale, and Janet Jackson.\n\nGlee: The Music, The Power of Madonna: Glee: The Music, The Power of Madonna is the debut extended play (EP) by the cast of the musical television series \"Glee\".  It contains eight songs from the season one \"Glee\" episode, \"The Power of Madonna\", which was a tribute episode dedicated to American recording artist Madonna.  She had sold the rights to her entire catalog of music to \"Glee\" in 2009, and producers of the show developed the episode called \"The Power of Madonna\"; the show featured a number of cover versions of Madonna's songs by the cast.  The accompanying EP released with the airing of the show was called \"Glee: The Music, The Power of Madonna\".",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Janet Jackson</answer>",
+            "tokens": 10,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 0,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "Which American music star appeared as a guest in a Will & Grace episode called \"Back Up, Dancer\"?",
+        "reference": "Janet Damita Jo Jackson",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "The Will & Grace episode titled \"Back Up, Dancer\" (Season 4, Episode 10) features a guest appearance by **Jennifer Lopez**. In the episode, she plays a character named \"Jenny,\" who is a dancer and a friend of the main characters. The episode revolves around the group attending a dance competition where Jenny performs.\n\n<answer>Jennifer Lopez</answer>",
+            "tokens": 81,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10G",
+  "seconds": 196.8
+}

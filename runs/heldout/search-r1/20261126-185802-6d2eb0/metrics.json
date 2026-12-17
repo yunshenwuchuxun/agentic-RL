@@ -1,0 +1,225 @@
+{
+  "algorithm": "search-r1",
+  "run_id": "20261126-185802-6d2eb0",
+  "checkpoint": "runs/search-r1/20261126-125430-6c7fd4",
+  "remote_path": "runs/heldout/search-r1/20261126-185802-6d2eb0",
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "eval_dataset": "hotpotqa/hotpot_qa",
+  "eval_dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "dataset_config": "distractor",
+  "offset": 150,
+  "size": 6,
+  "max_tokens": 192,
+  "eval_question_ids": [
+    "5a88d745554299206df2b378",
+    "5ae748d1554299572ea547b0",
+    "5a7a8a9c554299042af8f666",
+    "5adffe7155429906c02daa9e",
+    "5ab642845542995eadeeff8e",
+    "5a906a685542990a9849362e"
+  ],
+  "eval_before": {
+    "correct": 2,
+    "total": 6,
+    "tool_calls": 10,
+    "successful_tool_calls": 10,
+    "examples": [
+      {
+        "question": "What occupation was shared by David Yates and Pietro Germi?",
+        "reference": "director",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>David Yates occupation</search>",
+            "tokens": 9,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "David Yates: David Yates (born (1963--)08 1963 ) is an English filmmaker who has directed feature films, short films, and television productions.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<search>Pietro Germi occupation</search>",
+            "tokens": 10,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "Pietro Germi: Pietro Germi (] ; 14 September 1914 – 5 December 1974) was an Italian actor, screenwriter, and director.  Germi was born in Genoa, Liguria, to a lower-middle-class family.  He was a messenger and briefly attended nautical school before deciding on a career in acting.\n\nDivorce Italian Style: Divorce Italian Style (Italian: \"Divorzio all'italiana\" ) is a 1961 Italian comedy film directed by Pietro Germi.  The screenplay was written by Ennio De Concini, Pietro Germi, Alfredo Giannetti, and Agenore Incrocci; based on the novel \"Un delitto d'onore\" (\"Honour Killing\") by Giovanni Arpino.  It stars Marcello Mastroianni, Daniela Rocca, Stefania Sandrelli, Lando Buzzanca, and Leopoldo Trieste.  The movie won the Academy Award for Best Writing, Story and Screenplay - Written Directly for the Screen; Mastroianni was nominated for Best Actor in a Leading Role (Marcello Mastroianni) and Germi for Best Director.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Both David Yates and Pietro Germi were directors.</answer>",
+            "tokens": 16,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      },
+      {
+        "correct": true,
+        "tool_calls": 2,
+        "successful_tool_calls": 2
+      }
+    ]
+  },
+  "eval_after": {
+    "correct": 3,
+    "total": 6,
+    "tool_calls": 6,
+    "successful_tool_calls": 6,
+    "examples": [
+      {
+        "question": "What occupation was shared by David Yates and Pietro Germi?",
+        "reference": "director",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "<search>David Yates Pietro Germi shared occupation</search>",
+            "tokens": 13,
+            "preset_prefix": ""
+          },
+          {
+            "role": "tool",
+            "content": "David Yates: David Yates (born (1963--)08 1963 ) is an English filmmaker who has directed feature films, short films, and television productions.\n\nPietro Germi: Pietro Germi (] ; 14 September 1914 – 5 December 1974) was an Italian actor, screenwriter, and director.  Germi was born in Genoa, Liguria, to a lower-middle-class family.  He was a messenger and briefly attended nautical school before deciding on a career in acting.",
+            "included_in_loss": false
+          },
+          {
+            "role": "assistant",
+            "content": "<answer>Director</answer>",
+            "tokens": 8,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 1.0,
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": true,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      },
+      {
+        "correct": false,
+        "tool_calls": 1,
+        "successful_tool_calls": 1
+      }
+    ]
+  },
+  "eval_without_tool": {
+    "correct": 4,
+    "total": 6,
+    "tool_calls": 0,
+    "successful_tool_calls": 0,
+    "examples": [
+      {
+        "question": "What occupation was shared by David Yates and Pietro Germi?",
+        "reference": "director",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "David Yates and Pietro Germi were both **film directors**.\n\n*   **David Yates** is a British film director known for directing the *Harry Potter* film series (starting with *Harry Potter and the Prisoner of Azkaban*) and the *James Bond* film *Casino Royale*.\n*   **Pietro Germi** was an Italian film director active during the Italian Neorealism movement, known for films such as *The Garden of the Finzi-Continis* and *The Life of Others*.\n\n<answer>film director</answer>",
+            "tokens": 117,
+            "preset_prefix": ""
+          }
+        ],
+        "reward": 0.0,
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ],
+    "outcomes": [
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": false,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      },
+      {
+        "correct": true,
+        "tool_calls": 0,
+        "successful_tool_calls": 0
+      }
+    ]
+  },
+  "gpu": "NVIDIA A10",
+  "seconds": 130.15
+}
