@@ -1,8 +1,32 @@
-# 在 Modal 上复现 GSM8K GRPO
+# Agentic RL 实验笔记
+
+[系列导读 · 从一道数学题到会用工具的智能体](https://uestc.de5.net/blog/agentic-rl)
+
+这 15 个实验都用 Qwen3.5-4B 在 Modal 上运行。每篇博客从论文或技术资料讲起，再对照代码和实验结果。点击实验名可以查看对应的运行记录。
+
+| 篇次 | 实验记录 | 博客 |
+| --- | --- | --- |
+| 01 | [GRPO](runs/grpo/) | [四份答案，两对两错，模型该向谁学？](https://uestc.de5.net/blog/agentic-rl-grpo) |
+| 02 | [GSPO](runs/gspo/) | [整段回答的概率变了多少？](https://uestc.de5.net/blog/agentic-rl-gspo) |
+| 03 | [DAPO](runs/dapo/) | [全组都答错，还值得再采一轮吗？](https://uestc.de5.net/blog/agentic-rl-dapo) |
+| 04 | [Search-R1](runs/search-r1/) | [搜来的那段话，也要让模型学着写吗？](https://uestc.de5.net/blog/agentic-rl-search-r1) |
+| 05 | [ReTool](runs/retool/) | [Python 已经算对了，模型为什么还会答错？](https://uestc.de5.net/blog/agentic-rl-retool) |
+| 06 | [PyTrio-Jev](runs/pytrio-jev/) | [五个字段都答对，有多难？](https://uestc.de5.net/blog/agentic-rl-pytrio-jev) |
+| 07 | [Tournament-GRPO](runs/tournament-grpo/) | [四份报告怎么决出胜负？](https://uestc.de5.net/blog/agentic-rl-tournament-grpo) |
+| 08 | [General OPD](runs/general-opd/) | [为什么让学生先写，老师再批？](https://uestc.de5.net/blog/agentic-rl-general-opd) |
+| 09 | [OPSD](runs/opsd/) | [同一个模型，怎么教会自己？](https://uestc.de5.net/blog/agentic-rl-opsd) |
+| 10 | [Medical OPD](runs/medical-opd/) | [两道题都得零分，该改哪一步？](https://uestc.de5.net/blog/agentic-rl-medical-opd) |
+| 11 | [ALFWorld](runs/alfworld/) | [找的是闹钟，拿走光盘为什么也得分？](https://uestc.de5.net/blog/agentic-rl-alfworld) |
+| 12 | [TEMPO](runs/tempo/) | [游戏只走了两步，剩下六步怎么算？](https://uestc.de5.net/blog/agentic-rl-tempo) |
+| 13 | [AgentOPSD](runs/agentopsd/) | [教师不赞成拿光盘，为什么学生还在学？](https://uestc.de5.net/blog/agentic-rl-agentopsd) |
+| 14 | [Vision GRPO](runs/vision-grpo/) | [给答案写了半个方框，模型终于开始更新了](https://uestc.de5.net/blog/agentic-rl-vision-grpo) |
+| 15 | [Spec-o3](runs/spec-o3/) | [选对了波长，就能认出这颗星吗？](https://uestc.de5.net/blog/agentic-rl-spec-o3) |
+
+## 在 Modal 上复现 GSM8K GRPO
 
 这是 Datawhale `agentic-rl-lab` 的同步 GRPO 入门实验。模型是 Qwen3.5-4B，数据是 GSM8K，更新的是 LoRA rank 32 适配器。原版的训练调用由 Modal 单卡上的 Transformers、PEFT 和 PyTorch 实现。[上游实验脚本](https://github.com/datawhalechina/agentic-rl-lab/blob/8630864d9f007cb871b096b23d7a2242b2260be4/experiments/grpo/01-demo-sync.py) · [上游实验手册](https://datawhalechina.github.io/agentic-rl-lab/experiments/grpo/)
 
-## 运行
+### 运行
 
 安装并登录 Modal CLI 后，在项目目录运行下面的命令。默认取 GSM8K 训练集的前 12 道题，分 3 步，每题采样 4 条回答，生成上限为 256 tokens。另取测试集前 8 道题做固定设置的前后评测。
 
@@ -16,7 +40,7 @@ modal run modal_train.py
 modal run modal_train.py --steps 10 --batch-size 4 --group-size 8 --max-tokens 512
 ```
 
-## 读代码
+### 读代码
 
 1. 从 `modal_train.py` 的 `main()` 看参数和远程调用，再读 `run()` 中的模型、数据和优化器初始化。
 2. 打开 `grpo.py` 的 `sample_group()`，看如何用当前模型为同一道题生成一组回答并保留采样 logprob。最后一个 `\boxed{...}` 决定 0/1 reward。
